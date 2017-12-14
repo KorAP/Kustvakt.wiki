@@ -16,5 +16,6 @@ http://localhost:8089/api/
 
 # Search services
 [Search GET](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
+
 [Search POST](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-POST)
 
