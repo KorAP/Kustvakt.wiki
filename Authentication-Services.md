@@ -1,6 +1,6 @@
 **Available in:** full version
 
-## Get Authentication Token
+# Get Authentication Token
 Returns a token used for authentication purposes.
 
 
