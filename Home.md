@@ -15,5 +15,5 @@ http://localhost:8089/api/
 [Get authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token)
 
 # Search services
-[Search GET](https://github.com/KorAP/Kustvakt/wiki/Search-Services)
+[Search GET](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
 
