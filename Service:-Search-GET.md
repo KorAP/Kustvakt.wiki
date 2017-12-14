@@ -8,6 +8,7 @@ _Returns query result for the given query according to the other given parameter
 
 **Service URL:** _root/search_
 
+## Parameters
 **Header Parameter (Optional):**
 
 | Name          | Required  | Authentication scheme | Value     |
@@ -27,6 +28,8 @@ _Returns query result for the given query according to the other given parameter
 | page   | no       | startPage parameter for paging (if together with startIndex, startIndex will be used)| Integer     | default: 1 |
 | cq     | no       | search query| String     | e.g. corpusSigle=GOE |
 | cutoff | no       | search query| Boolean    | default: false |
+
+## Examples
 
 **Request example:**
 <pre>
