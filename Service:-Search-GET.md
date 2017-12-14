@@ -1,7 +1,8 @@
-**Available in:** lite and full version
+_Returns query result for the given query according to the other given parameters._
 
-# Search GET
-Returns query result for the given query according to the other given parameters.
+
+
+**Available in:** lite and full version
 
 **Method:** GET
 
