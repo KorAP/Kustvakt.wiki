@@ -1,0 +1,37 @@
+# Authentication Services
+
+**Available in:** full version
+
+## Get Authentication Token
+Returns a token used for authentication purposes.
+
+
+**Method:** GET
+
+**Service URL:** _root/apiToken_
+
+**Header Parameter:**
+
+| Name          | Required  | Authentication scheme | Value     |
+| :------------ | :-------- | :-------------------- | :-------- |
+| Authorization | yes       | Basic                 | Username and password encoded in Base64 |
+
+
+**Request example:**
+<pre>
+curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" http://localhost:8089/api/auth/apiToken
+</pre>
+
+**Output example:**
+<pre>
+{
+    "username": "username",
+    "expires": "2017-12-17T18:46:30.134+01:00",
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3OTAxMz
+       QsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXA
+       uaWRzLW1hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg
+       7e9_tUGxOyFGUlo",
+    "token_type": "API"
+}
+</pre>
+
