@@ -1,7 +1,5 @@
 _Returns query result for the given query according to the other given parameters._
 
-
-
 **Available in:** lite and full version
 
 **Method:** GET
