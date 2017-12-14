@@ -116,16 +116,17 @@ odkTVb3YEKDyJQbdz4nw8CRxod" -d http://localhost:8089/search?q=Wasser&ql=poliqarp
             "subTitle": "Auch ich in Arkadien!",
             "author": "Goethe, Johann Wolfgang von",
             "availability": "ACA-NC",
-            "layerInfos": "corenlp/c=spans corenlp/p=tokens corenlp/s=spans dereko/s=spans 
-                malt/d=rels marmot/m=tokens marmot/p=tokens opennlp/p=tokens opennlp/s=spans 
-                tt/l=tokens tt/p=tokens",
+            "layerInfos": "corenlp/c=spans corenlp/p=tokens corenlp/s=spans 
+                dereko/s=spans malt/d=rels marmot/m=tokens marmot/p=tokens 
+                opennlp/p=tokens opennlp/s=spans tt/l=tokens tt/p=tokens",
             "startMore": true,
             "endMore": true,
             "license": "ACA-NC",
-            "snippet": "<span class=\"context-left\"><span class=\"more\"><\/span>Tirschenreuth 
-                steigt das Land noch. die <\/span><span class=\"match\"><mark>Wasser<\/mark>
-                <\/span><span class=\"context-right\"> fließen einem entgegen, nach der Eger
-                <span class=\"more\"><\/span><\/span>",
+            "snippet": "<span class=\"context-left\"><span class=\"more\">
+                <\/span>Tirschenreuth steigt das Land noch. die <\/span>
+                <span class=\"match\"><mark>Wasser<\/mark><\/span><span 
+                class=\"context-right\"> fließen einem entgegen, nach der 
+                Eger<span class=\"more\"><\/span><\/span>",
             "matchID": "match-GOE/AGI/00000-p234-235",
             "pubDate": "1982",
             "UID": 0
