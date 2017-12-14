@@ -1,4 +1,4 @@
-Returns a token used for authentication purposes.
+_Returns a token used for authentication purposes._
 
 **Available in:** full version
 
