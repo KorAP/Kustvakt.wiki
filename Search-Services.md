@@ -1,8 +1,6 @@
-# Search Services
-
 **Available in:** lite and full version
 
-## Search GET
+# Search GET
 Returns query result for the given query according to the other given parameters.
 
 **Method:** GET
@@ -132,5 +130,3 @@ odkTVb3YEKDyJQbdz4nw8CRxod" -d http://localhost:8089/search?q=Wasser&ql=poliqarp
       ]
 }
 </pre>
-
-
