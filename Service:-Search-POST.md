@@ -16,8 +16,9 @@ _Returns query result for the given JSON query._
 
 **Request example with cURL:**
 <pre>
-curl -d '{"query":{"wrap":{"@type":"koral:term","layer":"orth","match":"match:eq","key":
-"Wasser"},"@type":"koral:token"}}' http://localhost:8089/api/search
+curl -d '{"query":{"wrap":{"@type":"koral:term","layer":"orth",
+"match":"match:eq","key":"Wasser"},"@type":"koral:token"}}' 
+http://localhost:8089/api/search
 </pre>
 
 **Output example:**
