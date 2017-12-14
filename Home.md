@@ -19,3 +19,4 @@ http://localhost:8089/api/
 
 [Search POST](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-POST)
 
+[Match info](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-information)
