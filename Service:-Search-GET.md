@@ -122,11 +122,11 @@ odkTVb3YEKDyJQbdz4nw8CRxod" -d http://localhost:8089/search?q=Wasser&ql=poliqarp
             "startMore": true,
             "endMore": true,
             "license": "ACA-NC",
-            "snippet": "<span class=\"context-left\"><span class=\"more\">
-                <\/span>Tirschenreuth steigt das Land noch. die <\/span>
-                <span class=\"match\"><mark>Wasser<\/mark><\/span><span 
-                class=\"context-right\"> fließen einem entgegen, nach der 
-                Eger<span class=\"more\"><\/span><\/span>",
+            "snippet": "&lt;span class=\"context-left\"&gt;&lt;span class=\"more\"&gt;
+                &lt;\/span&gt;Tirschenreuth steigt das Land noch. die &lt;\/span&gt;
+                &lt;span class=\"match\"&gt;&lt;mark&gt;Wasser&lt;\/mark&gt;&lt;\/span&gt;&lt;span 
+                class=\"context-right\"&gt; fließen einem entgegen, nach der 
+                Eger&lt;span class=\"more\"&gt;&lt;\/span&gt;&lt;\/span&gt;",
             "matchID": "match-GOE/AGI/00000-p234-235",
             "pubDate": "1982",
             "UID": 0
