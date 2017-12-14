@@ -12,7 +12,7 @@ _Returns query result for the given query according to the other given parameter
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | Bearer, Api           | Api token from [Authentication Service](https://github.com/KorAP/Kustvakt/wiki/Authentication-Services#get-authentication-token) |
+| Authorization | yes       | Bearer, Api           | Api token from [get authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
 
 **Query Parameters:**
 
