@@ -19,7 +19,8 @@ Returns a token used for authentication purposes.
 
 **Request example:**
 <pre>
-curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" http://localhost:8089/api/auth/apiToken
+curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" 
+http://localhost:8089/api/auth/apiToken
 </pre>
 
 **Output example:**
