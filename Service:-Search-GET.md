@@ -128,8 +128,7 @@ odkTVb3YEKDyJQbdz4nw8CRxod" -d http://localhost:8089/search?q=Wasser&ql=poliqarp
             "matchID": "match-GOE/AGI/00000-p234-235",
             "pubDate": "1982",
             "UID": 0
-        },
-…
-      ]
+        }    
+    ]
 }
 </pre>
