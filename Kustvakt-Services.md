@@ -1,5 +1,3 @@
-# Kustvakt Services
-
 All services return response entities in JSON.
 
 **Root Service URL**
@@ -12,7 +10,7 @@ http://[host]:[port]/api/
 http://localhost:8089/api/
 </pre>
 
-## List of services
+# List of services
 
 [Authentication services](https://github.com/KorAP/Kustvakt/wiki/Authentication-Services)
 
