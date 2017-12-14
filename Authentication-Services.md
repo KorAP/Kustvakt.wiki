@@ -1,5 +1,3 @@
-# Authentication Services
-
 **Available in:** full version
 
 ## Get Authentication Token
