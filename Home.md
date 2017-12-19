@@ -24,3 +24,11 @@ http://localhost:8089/api/
 # Statistics services
 
 [Get virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:Virtual-Corpus-Statistics)
+
+# Description services
+
+[Resource descriptions](https://github.com/KorAP/Kustvakt/wiki/Service:Resource-Description)
+
+[Foundry descriptions](https://github.com/KorAP/Kustvakt/wiki/Service:-Foundry-Description)
+
+[Layer descriptions of free resources](https://github.com/KorAP/Kustvakt/wiki/Service:Layer-Description)
