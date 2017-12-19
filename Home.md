@@ -15,12 +15,12 @@ http://localhost:8089/api/
 [Get authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token)
 
 # Search services
-[Search with GET method](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
+[Search query with GET method](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
 
-[Search with POST method](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-POST)
+[Search query with POST method](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-POST)
 
 [Get match information](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-information)
 
 # Statistics services
 
-[Get virtual corpus statistics] (https://github.com/KorAP/Kustvakt/wiki/Service:Virtual-Corpus-Statistics)
+[Get virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:Virtual-Corpus-Statistics)
