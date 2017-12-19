@@ -27,8 +27,8 @@ http://localhost:8089/api/
 
 # Description services
 
-[Resource descriptions](https://github.com/KorAP/Kustvakt/wiki/Service:Resource-Description)
+[Get resource descriptions](https://github.com/KorAP/Kustvakt/wiki/Service:Resource-Description)
 
-[Foundry descriptions](https://github.com/KorAP/Kustvakt/wiki/Service:-Foundry-Description)
+[Get foundry descriptions](https://github.com/KorAP/Kustvakt/wiki/Service:-Foundry-Description)
 
-[Layer descriptions of free resources](https://github.com/KorAP/Kustvakt/wiki/Service:Layer-Description)
+[Get layer descriptions of free resources](https://github.com/KorAP/Kustvakt/wiki/Service:Layer-Description)
