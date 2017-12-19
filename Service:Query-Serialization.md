@@ -1,0 +1,45 @@
+_Returns JSON-LD query serialization of the given query._
+
+**Available in:** lite and full version
+
+**Method:** GET
+
+**Service URL:** _root/query_
+
+## Parameters
+**Query Parameters:**
+see [query parameters of the search service with GET method](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET#parameters) 
+
+## Examples
+
+**Request example:**
+<pre>
+http://localhost:8089/api/query?q=[orth=Wasser]&ql=poliqarp
+</pre>
+
+**Output example:**
+<pre>
+{
+    "@context": "http://korap.ids-mannheim.de/ns/koral/0.3/context.jsonld",
+    "query": {
+        "wrap": {
+            "@type": "koral:term",
+            "layer": "orth",
+            "match": "match:eq",
+            "key": "Wasser",
+            "foundry": "opennlp",
+            "rewrites": [{
+                "@type": "koral:rewrite",
+                "src": "Kustvakt",
+                "operation": "operation:injection",
+                "scope": "foundry"
+            }]
+        },
+        "@type": "koral:token"
+    },
+    "meta": {
+        "count": 13,
+        "context": "sentence"
+    }
+}
+</pre>
