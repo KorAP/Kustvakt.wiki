@@ -19,7 +19,7 @@ http://localhost:8089/api/
 
 [Search query with POST method](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-POST)
 
-[Get match information](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-information)
+[Get match annotations](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-information)
 
 # Statistics services
 
