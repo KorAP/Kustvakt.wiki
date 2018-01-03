@@ -1,10 +1,10 @@
-_Creates a virtual corpus based on the given json._
+_Creates a virtual corpus based on the given JSON._
 
 **Available in:** full version
 
 **Method:** POST
 
-**Service URL:** _root/vc/store_
+**Service URL:** _root/vc/create_
 
 ## Parameters
 **Header Parameter:**
@@ -36,5 +36,15 @@ curl -H "Content-Type: application/json"
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
       -d '{"name": "Goethe VC","type": "PRIVATE","createdBy": "username",
       "collectionQuery": "corpusSigle=GOE & creationDate since 1820"}' 
-      http://localhost:8089/api/vc/store
+      http://localhost:8089/api/vc/create
+</pre>
+
+**Request example with Basic authentication (for testing only):**
+
+<pre>
+curl -H "Content-Type: application/json" 
+     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+      -d '{"name": "Goethe VC","type": "PRIVATE","createdBy": "username",
+      "collectionQuery": "corpusSigle=GOE & creationDate since 1820"}' 
+      http://localhost:8089/api/vc/create
 </pre>
