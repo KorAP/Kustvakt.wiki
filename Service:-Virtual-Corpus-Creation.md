@@ -36,5 +36,5 @@ curl -H "Content-Type: application/json"
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
       -d '{"name": "Goethe VC","type": "PRIVATE","createdBy": "username",
       "collectionQuery": "corpusSigle=GOE & creationDate since 1820"}' 
-      http://localhost:8089/api/vc/create
+      http://localhost:8089/api/vc/store
 </pre>
