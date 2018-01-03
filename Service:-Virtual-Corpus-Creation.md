@@ -19,7 +19,7 @@ _Creates a virtual corpus based on the given json._
 | :------------ | :-------- | :-------------------- | :-------- |:---------- |
 | name          | yes       | virtual corpus name   | String    | Goethe VC           |
 | type          | yes       | virtual corpus type   | VirtualCorpusType (enum) | PREDEFINED <br /> PROJECT <br /> PRIVATE <br /> PUBLISHED |
-| collectionQuery | yes     | collection query defining the VC   | String  | corpusSigle=GOE & pubDate since 1982 |
+| collectionQuery | yes     | collection query defining the VC | String  | corpusSigle=GOE & creationDate since 1820 |
 | definition      | no      | a link to a VC definition file   | String    |  |
 | description     | no      | description of the virtual corpus   | String    | collection of Goethe works published since 1982 |
 | status          | no      | the status of the virtual corpus   | String    | e.g. experimental, stable |
@@ -35,6 +35,6 @@ curl -H "Content-Type: application/json"
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
       -d '{"name": "Goethe VC","type": "PRIVATE","createdBy": "username",
-      "collectionQuery": "corpusSigle=GOE & pubDate since 1982"}' 
+      "collectionQuery": "corpusSigle=GOE & creationDate since 1820"}' 
       http://localhost:8089/api/vc/create
 </pre>
