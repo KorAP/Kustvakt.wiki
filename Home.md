@@ -12,7 +12,7 @@ http://localhost:8089/api/
 
 # Authentication Services
 
-[Get authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token)
+[Get an authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token)
 
 # Search services
 [Search query with GET method](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
@@ -24,6 +24,9 @@ http://localhost:8089/api/
 # Statistics services
 
 [Get virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
+
+# Virtual corpus services
+[Create a virtual corpus](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
 
 # Description services
 
