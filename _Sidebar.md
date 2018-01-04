@@ -12,9 +12,13 @@
 
 ## Virtual corpus services
 
-* [Virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
-
 * [Virtual corpus creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
+
+* [Virtual corpus deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Deletion)
+
+* [Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List)
+
+* [Virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
 
 ## Description services
 
