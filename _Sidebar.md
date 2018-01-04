@@ -1,8 +1,8 @@
-# Authentication services
+## Authentication services
 
 * [Authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token)
 
-# Search services
+## Search services
 
 * [Search GET](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
 
@@ -10,13 +10,13 @@
 
 * [Match annotations](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-information)
 
-# Statistics services
+## Statistics services
 
 * [Virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
 
 * [Virtual corpus creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
 
-# Description services
+## Description services
 
 * [Resource description](https://github.com/KorAP/Kustvakt/wiki/Service:-Resource-Description)
 
