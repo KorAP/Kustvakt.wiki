@@ -10,7 +10,7 @@
 
 * [Match annotations](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-information)
 
-## Statistics services
+## Virtual corpus services
 
 * [Virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
 
