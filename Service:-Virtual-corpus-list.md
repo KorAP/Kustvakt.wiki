@@ -28,3 +28,51 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
 curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
       http://localhost:8089/api/vc/user
 </pre>
+
+**Output example:**
+<pre>
+[
+    {
+        "id": 1,
+        "name": "dory VC",
+        "type": "private",
+        "status": "experimental",
+        "description": "test vc",
+        "requiredAccess": "FREE",
+        "createdBy": "dory",
+        "numberOfDoc": 5,
+        "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", \"operands\": 
+          [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", \"match\": \"match:eq\", 
+          \"value\": \"GOE\" }, { \"@type\": \"koral:doc\", \"key\": \"creationDate\", 
+          \"match\": \"match:geq\", \"type\": \"type:date\", \"value\": \"1820\" } ], 
+          \"operation\": \"operation:and\" }}"
+    },
+    {
+        "id": 3,
+        "name": "system VC",
+        "type": "predefined",
+        "status": "experimental",
+        "description": "test vc",
+        "requiredAccess": "ALL",
+        "createdBy": "system",
+        "numberOfDoc": 11,
+        "koralQuery": "{\"collection\":{\"@type\":\"koral:doc\",\"value\":\"GOE\",
+           \"match\":\"match:eq\",\"key\":\"corpusSigle\"}}"
+    },
+    {
+        "id": 2,
+        "name": "group VC",
+        "type": "project",
+        "status": "experimental",
+        "description": "test vc",
+        "requiredAccess": "PUB",
+        "createdBy": "dory",
+        "numberOfDoc": 4,
+        "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", \"operands\": 
+           [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", \"match\": \"match:eq\", 
+           \"value\": \"GOE\" }, { \"@type\": \"koral:doc\", \"key\": \"creationDate\", 
+           \"match\": \"match:leq\", \"type\": \"type:date\", \"value\": \"1810\" } ], 
+           \"operation\": \"operation:and\" }}"
+    }
+]
+</pre>
