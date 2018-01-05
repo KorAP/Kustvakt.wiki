@@ -10,6 +10,8 @@
 
 * [Match annotations](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-information)
 
+* [Query serialization](https://github.com/KorAP/Kustvakt/wiki/Service:-Query-Serialization)
+
 ## Virtual corpus services
 
 * [Virtual corpus creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
