@@ -4,7 +4,7 @@ _Lists all virtual corpora available to a user._
 
 **Method:** GET
 
-**Service URL:** _root/vc/user_
+**Service URL:** _root/vc/list_
 
 ## Parameters
 **Header Parameter:**
@@ -20,13 +20,13 @@ _Lists all virtual corpora available to a user._
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-      http://localhost:8089/api/vc/user
+      http://localhost:8089/api/vc/list
 </pre>
 
 **Request example with Basic authentication (for testing only):**
 <pre>
 curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-      http://localhost:8089/api/vc/user
+      http://localhost:8089/api/vc/list
 </pre>
 
 **Output example:**
