@@ -1,0 +1,68 @@
+_Lists all virtual corpora created by a user._
+
+**Available in:** full version
+
+**Method:** GET
+
+**Service URL:** _root/vc/list/user_
+
+## Parameters
+**Header Parameter:**
+
+| Name          | Required  | Authentication scheme | Value     |
+| :------------ | :-------- | :-------------------- | :-------- |
+| Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
+
+## Examples
+
+**Request example with cURL:**
+<pre>
+curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
+       TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
+       hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
+      http://localhost:8089/api/vc/list/user
+</pre>
+
+**Request example with Basic authentication (for testing only):**
+<pre>
+curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+      http://localhost:8089/api/vc/list/user
+</pre>
+
+**Output example:**
+<pre>
+[
+    {
+        "id": 1,
+        "name": "dory VC",
+        "type": "private",
+        "status": "experimental",
+        "description": "test vc",
+        "requiredAccess": "FREE",
+        "createdBy": "dory",
+        "numberOfDoc": 5,
+        "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", 
+          \"operands\": [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", 
+          \"match\": \"match:eq\", \"value\": \"GOE\" }, { \"@type\": 
+          \"koral:doc\", \"key\": \"creationDate\", \"match\": \"match:geq\", 
+          \"type\": \"type:date\", \"value\": \"1820\" } ], \"operation\": 
+          \"operation:and\" }}"
+    },  
+    {
+        "id": 2,
+        "name": "group VC",
+        "type": "project",
+        "status": "experimental",
+        "description": "test vc",
+        "requiredAccess": "PUB",
+        "createdBy": "dory",
+        "numberOfDoc": 4,
+        "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", 
+          \"operands\": [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", 
+          \"match\": \"match:eq\", \"value\": \"GOE\" }, { \"@type\": 
+          \"koral:doc\", \"key\": \"creationDate\", \"match\": \"match:leq\", 
+          \"type\": \"type:date\", \"value\": \"1810\" } ], \"operation\": 
+          \"operation:and\" }}"
+    }
+]
+</pre>
