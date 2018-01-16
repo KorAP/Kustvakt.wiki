@@ -13,7 +13,7 @@ _Edits an existing virtual corpus based on the given JSON._
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
 
-**Request body:** JSON with attributes, the same as the request body of [Virtual Corpus Creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation#parameters) service.
+**Request body:** JSON object (see the request body of the [Virtual Corpus Creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation#parameters) service).
 
 ## Examples
 
