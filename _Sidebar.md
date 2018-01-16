@@ -18,6 +18,8 @@
 
 * [Virtual corpus deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Deletion)
 
+* [Virtual corpus edit](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Edit)
+
 * [Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List)
 
 * [Owner Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Owner-Virtual-Corpus-List)
