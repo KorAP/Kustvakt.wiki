@@ -24,6 +24,8 @@
 
 * [Owner Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Owner-Virtual-Corpus-List)
 
+* [Virtual corpus search](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Search)
+
 * [Virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
 
 ## Description services
