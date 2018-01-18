@@ -11,13 +11,13 @@ _Returns statistics of a virtual corpus defined by a collection query._
 
 | Name   | Required  | Description | Type       | Example     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
-| collectionQuery     | yes       | a collection query| String     | corpusSigle=GOE |
+| corpusQuery     | yes       | a collection query| String     | corpusSigle=GOE |
 
 ## Examples
 
 **Request example:**
 <pre>
-http://localhost:8089/api/statistics?collectionQuery=corpusSigle=GOE
+http://localhost:8089/api/statistics?corpusQuery=corpusSigle=GOE
 </pre>
 
 **Output example:**
