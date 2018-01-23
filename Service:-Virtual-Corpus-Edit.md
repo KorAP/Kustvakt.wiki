@@ -1,4 +1,4 @@
-_Edits an existing virtual corpus based on the given JSON._
+_Edits an existing virtual corpus (VC) based on the given JSON. VC owner/creator can publish a VC by using this service._
 
 **Available in:** full version
 
