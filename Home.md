@@ -1,4 +1,4 @@
-All Kustvakt services return response entities in JSON.
+All Kustvakt web-services return response entities in JSON.
 
 **Root Service URL**
 <pre>
