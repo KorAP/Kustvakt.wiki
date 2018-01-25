@@ -28,6 +28,14 @@
 
 * [Virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
 
+## Virtual corpus access services
+
+* [Virtual corpus sharing](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Sharing)
+
+* [Virtual corpus access deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-Deletion)
+
+* [Virtual corpus access list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-List)
+
 ## Description services
 
 * [Resource description](https://github.com/KorAP/Kustvakt/wiki/Service:-Resource-Description)
