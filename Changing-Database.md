@@ -1,6 +1,6 @@
 Kustvakt full version uses an Sqlite database by default. For production use, it can be switched with another database, such as MySQL.
 
-# Customizing jdbc.properties
+## Customizing jdbc.properties
 
 Copy ```jdbc.properties``` from ```full/src/main/resources``` to the ```full/``` directory. 
 
@@ -30,7 +30,7 @@ and some user roles defined in ```full/src/main/resources/db/predefined```. You 
 
 You would probably like to git ignore this file to prevent pushing the database password to github.
 
-# Customizing Spring XML configuration
+## Customizing Spring XML configuration
 
 Open ```full/src/main/resource/default-config.xml```.
 
