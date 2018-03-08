@@ -1,3 +1,7 @@
+## Advanced Setting
+
+* [Setting for IDE](https://github.com/KorAP/Kustvakt/wiki/Setting-for-IDE)
+
 ## Authentication services
 
 * [Authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token)
