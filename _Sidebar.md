@@ -1,6 +1,7 @@
 ## Advanced Setting
 
 * [Setting for IDE](https://github.com/KorAP/Kustvakt/wiki/Setting-for-IDE)
+* [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
 
 ## Authentication services
 
