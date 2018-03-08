@@ -76,7 +76,7 @@ Customize the properties in the file according to your mail server.
 	mail.username = username
 	mail.password = password
  
-# Customizing mail template
+## Customizing mail template
 
 Kustvakt uses [Apache Velocity](http://velocity.apache.org/) as the email template engine and searches for templates located at:
 
