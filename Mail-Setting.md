@@ -2,7 +2,7 @@ Kustvakt supports email notification, for instance of membership invitations to 
 The mail setting in Kustvakt is by default configured for using a mail server at localhost post 25. 
 You can setup such a mail server for example by using [Postfix](http://www.postfix.org/).
 
-# Enabling Mail
+## Enabling Mail
 
 In kustvakt.conf or kustvakt-test.conf, set  
 
@@ -29,7 +29,7 @@ To view the mailbox in your system, you can use ```mailx```
 	 O  1 noreply@ids-mannhe Wed Feb 21 18:07   30/1227  Invitation to join
 
 
-# Creating email aliases 
+## Creating email aliases 
 
 Open Postfix main configuration (may required admin privilege).
 
@@ -60,7 +60,7 @@ Restart postfix
 By default, any emails sent to ```test@localhost``` will be available at 
 ```/var/mail/username```.
 
-# Customizing SMTP configuration
+## Customizing SMTP configuration
 
 To connect to an external/remote mail server instead of using local Postfix,
 copy ```full/src/main/resources/properties/mail.properties``` to 
