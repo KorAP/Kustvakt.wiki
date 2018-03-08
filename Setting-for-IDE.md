@@ -1,4 +1,4 @@
-# Installing lombok 
+## Installing lombok 
 
 When working with an IDE, you would probably need to install lombok manually.
 
@@ -11,5 +11,5 @@ java -jar lombok-1.16.6.jar
 
 Restart your IDE and clean your project.
 
-# Running Kustvakt Server
+## Running Kustvakt Server
 In an IDE, you can run ```KustvaktLiteServer``` or ```KustvaktServer``` as a normal Java application.
