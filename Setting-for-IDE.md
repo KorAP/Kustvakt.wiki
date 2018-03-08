@@ -11,11 +11,5 @@ java -jar lombok-1.16.6.jar
 
 Restart your IDE and clean your project.
 
-# Customizing Kustvakt configuration
-
-Copy ```kustvakt.conf``` or ```kustvakt-lite.conf``` from  ```src/main/resources``` to the ```full/``` or ```lite/``` folder. 
-
-Now, you can customize the properties in the configuration file.
-
 # Running Kustvakt Server
 In an IDE, you can run ```KustvaktLiteServer``` or ```KustvaktServer``` as a normal Java application.
