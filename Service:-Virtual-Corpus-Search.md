@@ -7,13 +7,13 @@ _returns a virtual corpus having a specific id._
 **Service URL:** _root/vc/search/{vcId}_
 
 ## Parameters
-**Header Parameter:**
+**Header Parameter**
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
 
-**Path Parameter:**
+**Path Parameter**
 
 | Name          | Required  | Description           |
 | :------------ | :-------- | :-------------------- |
@@ -21,7 +21,7 @@ _returns a virtual corpus having a specific id._
 
 ## Examples
 
-**Request example with cURL:**
+**Request example with cURL**
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
@@ -29,7 +29,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
       http://localhost:8089/api/vc/search/3
 </pre>
 
-**Request example with Basic authentication (for testing only):**
+**Request example with Basic authentication (for testing only)**
 <pre>
 curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
       http://localhost:8089/api/vc/search/3
