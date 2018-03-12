@@ -6,6 +6,8 @@ _Invites users as members of a user-group. If mailing is enabled (see [mail sett
 
 **Service URL:** _root/group/member/invite_
 
+## Parameters
+
 **Header Parameters**
 
 | Name          | Required  | Description | Value     |
@@ -13,7 +15,7 @@ _Invites users as members of a user-group. If mailing is enabled (see [mail sett
 | Authorization | yes       | authentication scheme: Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
 | Content-Type  | yes       | content type of the input data | application/json|
 
-**Request body:** 
+**Request body** 
 
 A JSON object with the following attributes:
 
