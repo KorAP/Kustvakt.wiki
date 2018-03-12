@@ -8,7 +8,7 @@ _Returns annotation data of a specified match_
 
 ## Parameters
 
-**Path parameters:**
+**Path parameters**
 
 | name | required | description | type | example | 
 | :--- | :------- | :---------- | :--- | :------ | 
@@ -17,13 +17,13 @@ _Returns annotation data of a specified match_
 | textId | yes | text id | String | 01784 | 
 | matchId | yes | match id | String | p4145-4146 | 
 
-**Header Parameter (Optional):**
+**Header Parameter (Optional)**
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) service | 
 
-**Query Parameters:**
+**Query Parameters**
 
 | Name   | Required  | Description | Type       | Value     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
@@ -34,18 +34,18 @@ _Returns annotation data of a specified match_
 
 ## Examples
 
-**Request example:**
+**Request example**
 <pre>
 http://localhost:8089/api/search?q=Wasser&ql=poliqarp
 </pre>
 
-**Request example:**
+**Request example**
 
 <pre>
 http://localhost:8089/api/corpus/GOE/AGA/01784/p4145-4146/matchInfo?foundry=opennlp
 </pre>
 
-**Output example:**
+**Output example**
 <pre>
 {
     "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
