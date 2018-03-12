@@ -28,6 +28,8 @@
 
 * [User group member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation)
 
+* [User group member deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Deletion)
+
 ## Virtual corpus services
 
 * [Virtual corpus creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
