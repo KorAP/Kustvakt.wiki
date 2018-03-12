@@ -22,6 +22,8 @@
 
 * [User group creation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Creation)
 
+* [User group deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Deletion)
+
 * [User group list](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List)
 
 ## Virtual corpus services
