@@ -6,6 +6,8 @@ _Creates a user group. The creator of a user group is automatically granted USER
 
 **Service URL:** _root/group/create_
 
+## Parameters
+
 **Header Parameters**
 
 | Name          | Required  | Description | Value     |
@@ -15,7 +17,7 @@ _Creates a user group. The creator of a user group is automatically granted USER
 
 **Request body** 
 
-A JSON with the following attributes:
+A JSON object with the following attributes:
 
 | Name          | Required  | Description           | Type      | 
 | :------------ | :-------- | :-------------------- | :-------- |
