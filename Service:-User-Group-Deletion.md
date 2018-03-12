@@ -7,13 +7,13 @@ _Deletes a user group of a user. Only group owners and system admins can delete 
 **Service URL:** _root/group/delete_
 
 ## Parameters
-**Header Parameter:**
+**Header Parameter**
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
 
-**Query Parameters:**
+**Query Parameter**
 
 | Name   | Required  | Description | Type       | 
 | :----- | :-------- | :-----------| :--------- |
