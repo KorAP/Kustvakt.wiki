@@ -24,8 +24,10 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
 </pre>
 
 **Request example with Basic authentication (for testing only):**
+
+List all virtual corpora created by dory
 <pre>
-curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
       http://localhost:8089/api/vc/list/user
 </pre>
 
