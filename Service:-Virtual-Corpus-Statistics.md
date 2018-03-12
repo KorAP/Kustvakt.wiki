@@ -7,7 +7,7 @@ _Returns statistics of a virtual corpus defined by a collection query._
 **Service URL:** _root/statistics_
 
 ## Parameters
-**Query Parameters:**
+**Query Parameter**
 
 | Name   | Required  | Description | Type       | Example     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
@@ -15,12 +15,12 @@ _Returns statistics of a virtual corpus defined by a collection query._
 
 ## Examples
 
-**Request example:**
+**Request example**
 <pre>
 http://localhost:8089/api/statistics?corpusQuery=corpusSigle=GOE
 </pre>
 
-**Output example:**
+**Output example**
 <pre>
 {
     "documents": 11,
