@@ -32,6 +32,8 @@
 
 * [Approval of member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-Approval-of-User-Group-Member-Invitation)
 
+* [Rejection of member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-Rejection-of-User-Group-Member-Invitation)
+
 ## Virtual corpus services
 
 * [Virtual corpus creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
