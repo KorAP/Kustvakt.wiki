@@ -6,13 +6,15 @@ _Deletes a user-group member. Only user-group admins of a group are allowed to d
 
 **Service URL:** _root/group/member/delete_
 
-**Header Parameter:**
+## Parameters
+
+**Header Parameter**
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
 
-**Query Parameters:**
+**Query Parameters**
 
 | Name          | Required  | Description           | Type      | 
 | :------------ | :-------- | :-------------------- | :-------- |
