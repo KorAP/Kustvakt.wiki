@@ -26,7 +26,7 @@ A JSON object with the following attributes:
 
 ## Examples
 
-**Request example with cURL:**
+**Request example with cURL**
 
 <pre>
 curl -H "Content-Type: application/json" 
@@ -37,7 +37,7 @@ curl -H "Content-Type: application/json"
       http://localhost:8089/api/group/create
 </pre>
 
-**Request example with Basic authentication (for testing only):**
+**Request example with Basic authentication (for testing only)**
 
 <pre>
 curl -H "Content-Type: application/json" 
