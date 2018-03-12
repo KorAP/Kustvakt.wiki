@@ -7,13 +7,17 @@ _Edits an existing virtual corpus (VC) based on the given JSON. VC owner/creator
 **Service URL:** _root/vc/edit_
 
 ## Parameters
-**Header Parameter:**
 
-| Name          | Required  | Authentication scheme | Value     |
+**Header Parameter**
+
+| Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
+| Authorization | yes       | authentication scheme: Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
+| Content-Type  | yes       | content type of the input data | application/json|
 
-**Request body:** JSON object (see the request body of the [Virtual Corpus Creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation#parameters) service).
+**Request body** 
+
+A JSON object (see the request body of the [Virtual Corpus Creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation#parameters) service).
 
 ## Examples
 
