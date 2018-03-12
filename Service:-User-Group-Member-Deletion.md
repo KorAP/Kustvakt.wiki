@@ -2,7 +2,7 @@ _Deletes a user-group member. Only user-group admins of a group are allowed to d
 
 **Available in:** full version
 
-**Method:** POST
+**Method:** DELETE
 
 **Service URL:** _root/group/member/delete_
 
