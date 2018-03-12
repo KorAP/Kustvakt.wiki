@@ -7,17 +7,18 @@ _Returns JSON-LD query serialization of the given query._
 **Service URL:** _root/query_
 
 ## Parameters
-**Query Parameters:**
+**Query Parameters**
+
 see [query parameters of the search service with GET method](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET#parameters) 
 
 ## Examples
 
-**Request example:**
+**Request example**
 <pre>
 http://localhost:8089/api/query?q=[orth=Wasser]&ql=poliqarp
 </pre>
 
-**Output example:**
+**Output example**
 <pre>
 {
     "@context": "http://korap.ids-mannheim.de/ns/koral/0.3/context.jsonld",
