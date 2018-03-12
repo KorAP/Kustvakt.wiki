@@ -6,13 +6,16 @@ _Creates a user group. The creator of a user group is automatically granted USER
 
 **Service URL:** _root/group/create_
 
-**Header Parameter:**
+**Header Parameters**
 
-| Name          | Required  | Authentication scheme | Value     |
+| Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
+| Authorization | yes       | authentication scheme: Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
+| Content-Type  | yes       | content type of the input data | application/json|
 
-**Request body:** JSON with the following attributes:
+**Request body** 
+
+A JSON with the following attributes:
 
 | Name          | Required  | Description           | Type      | 
 | :------------ | :-------- | :-------------------- | :-------- |
