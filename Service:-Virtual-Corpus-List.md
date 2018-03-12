@@ -24,8 +24,10 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
 </pre>
 
 **Request example with Basic authentication (for testing only):**
+
+List virtual corpora available for dory 
 <pre>
-curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
       http://localhost:8089/api/vc/list
 </pre>
 
@@ -41,24 +43,11 @@ curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ='
         "requiredAccess": "FREE",
         "createdBy": "dory",
         "numberOfDoc": 5,
-        "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", 
-          \"operands\": [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", 
-          \"match\": \"match:eq\", \"value\": \"GOE\" }, { \"@type\": 
-          \"koral:doc\", \"key\": \"creationDate\", \"match\": \"match:geq\", 
-          \"type\": \"type:date\", \"value\": \"1820\" } ], \"operation\": 
-          \"operation:and\" }}"
-    },
-    {
-        "id": 3,
-        "name": "system VC",
-        "type": "predefined",
-        "status": "experimental",
-        "description": "test vc",
-        "requiredAccess": "ALL",
-        "createdBy": "system",
-        "numberOfDoc": 11,
-        "koralQuery": "{\"collection\":{\"@type\":\"koral:doc\",\"value\":
-          \"GOE\",\"match\":\"match:eq\",\"key\":\"corpusSigle\"}}"
+        "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", \"operands\": 
+           [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", \"match\": \"match:eq\", 
+           \"value\": \"GOE\" }, { \"@type\": \"koral:doc\", \"key\": \"creationDate\", 
+           \"match\": \"match:geq\", \"type\": \"type:date\", \"value\": \"1820\" } ], 
+           \"operation\": \"operation:and\" }}"
     },
     {
         "id": 2,
@@ -69,12 +58,35 @@ curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ='
         "requiredAccess": "PUB",
         "createdBy": "dory",
         "numberOfDoc": 4,
-        "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", 
-          \"operands\": [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", 
-          \"match\": \"match:eq\", \"value\": \"GOE\" }, { \"@type\": 
-          \"koral:doc\", \"key\": \"creationDate\", \"match\": \"match:leq\", 
-          \"type\": \"type:date\", \"value\": \"1810\" } ], \"operation\": 
-          \"operation:and\" }}"
+        "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", \"operands\": 
+           [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", \"match\": \"match:eq\", 
+           \"value\": \"GOE\" }, { \"@type\": \"koral:doc\", \"key\": \"creationDate\", 
+           \"match\": \"match:leq\", \"type\": \"type:date\", \"value\": \"1810\" } ], 
+           \"operation\": \"operation:and\" }}"
+    },
+    {
+        "id": 3,
+        "name": "system VC",
+        "type": "predefined",
+        "status": "experimental",
+        "description": "test vc",
+        "requiredAccess": "ALL",
+        "createdBy": "system",
+        "numberOfDoc": 11,
+        "koralQuery": "{\"collection\":{\"@type\":\"koral:doc\",\"value\":\"GOE\",
+           \"match\":\"match:eq\",\"key\":\"corpusSigle\"}}"
+    },
+    {
+        "id": 4,
+        "name": "published VC",
+        "type": "published",
+        "status": "experimental",
+        "description": "test vc",
+        "requiredAccess": "ALL",
+        "createdBy": "marlin",
+        "numberOfDoc": 11,
+        "koralQuery": "{\"collection\":{\"@type\":\"koral:doc\",\"value\":\"GOE\",
+           \"match\":\"match:eq\",\"key\":\"corpusSigle\"}}"
     }
 ]
 </pre>
