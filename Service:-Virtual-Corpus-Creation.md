@@ -9,9 +9,10 @@ _Creates a virtual corpus (VC) based on the given JSON. This service allows crea
 ## Parameters
 **Header Parameter:**
 
-| Name          | Required  | Authentication scheme | Value     |
+| Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
+| Authorization | yes       | authentication scheme: Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
+| Content-Type  | yes       | content type of the input data | application/json|
 
 **Request body:** JSON with the following attributes:
 
