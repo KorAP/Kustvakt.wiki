@@ -7,7 +7,7 @@ _Lists all user-groups in which a user is an active or a pending member. Informa
 **Service URL:** _root/group/list_
 
 ## Parameters
-**Header Parameter:**
+**Header Parameter**
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
