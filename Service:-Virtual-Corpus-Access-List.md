@@ -7,13 +7,13 @@ _Lists all virtual corpora access (VCA) available to a VCA admin._
 **Service URL:** _root/vc/access/list_
 
 ## Parameters
-**Header Parameter:**
+**Header Parameter**
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
 
-**Query Parameter:**
+**Query Parameter**
 
 | Name   | Required  | Description | Type       | 
 | :----- | :-------- | :-----------| :--------- |
@@ -21,7 +21,7 @@ _Lists all virtual corpora access (VCA) available to a VCA admin._
 
 ## Examples
 
-**Request example with cURL:**
+**Request example with cURL**
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
@@ -29,7 +29,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
       http://localhost:8089/api/vc/access/list?vcId=2
 </pre>
 
-**Request example with Basic authentication (for testing only):**
+**Request example with Basic authentication (for testing only)**
 
 Lists VCAs to dory group VC
 
