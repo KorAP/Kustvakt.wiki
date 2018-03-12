@@ -26,9 +26,9 @@
 
 * [User group list](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List)
 
-* [User group member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation)
+* [Member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation)
 
-* [User group member deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Deletion)
+* [Member deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Deletion)
 
 ## Virtual corpus services
 
