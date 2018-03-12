@@ -18,6 +18,12 @@
 
 * [Query serialization](https://github.com/KorAP/Kustvakt/wiki/Service:-Query-Serialization)
 
+## User group services 
+
+* [User group creation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Creation)
+
+* [User group list](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List)
+
 ## Virtual corpus services
 
 * [Virtual corpus creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
