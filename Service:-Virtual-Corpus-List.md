@@ -7,7 +7,7 @@ _Lists all virtual corpora available to a user._
 **Service URL:** _root/vc/list_
 
 ## Parameters
-**Header Parameter:**
+**Header Parameter**
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
@@ -15,7 +15,7 @@ _Lists all virtual corpora available to a user._
 
 ## Examples
 
-**Request example with cURL:**
+**Request example with cURL**
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
@@ -23,7 +23,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
       http://localhost:8089/api/vc/list
 </pre>
 
-**Request example with Basic authentication (for testing only):**
+**Request example with Basic authentication (for testing only)**
 
 List virtual corpora available for dory 
 <pre>
@@ -31,7 +31,7 @@ curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA=='
       http://localhost:8089/api/vc/list
 </pre>
 
-**Output example:**
+**Output example**
 <pre>
 [
     {
