@@ -34,6 +34,8 @@
 
 * [Rejection of member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-Rejection-of-User-Group-Member-Invitation)
 
+* [Member role management](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Role-Management)
+
 ## Virtual corpus services
 
 * [Virtual corpus creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
