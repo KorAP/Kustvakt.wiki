@@ -28,6 +28,8 @@
 
 * [User group list (system admin)](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List-(System-Admin))
 
+* [User group retrieval (system admin)](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Retrieval-(System-Admin))
+
 * [Member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation)
 
 * [Member deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Deletion)
