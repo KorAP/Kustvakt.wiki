@@ -52,10 +52,10 @@ curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ='
     "createdBy": "dory",
     "numberOfDoc": 4,
     "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", \"operands\": 
-      [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", \"match\": \"match:eq\", 
-      \"value\": \"GOE\" }, { \"@type\": \"koral:doc\", \"key\": \"creationDate\", 
-      \"match\": \"match:leq\", \"type\": \"type:date\", \"value\": \"1810\" } ], 
-      \"operation\": \"operation:and\" }}"
+    [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", \"match\": \"match:eq\", 
+    \"value\": \"GOE\" }, { \"@type\": \"koral:doc\", \"key\": \"creationDate\", 
+    \"match\": \"match:leq\", \"type\": \"type:date\", \"value\": \"1810\" } ], 
+    \"operation\": \"operation:and\" }}"
 }]
 </pre>
 
