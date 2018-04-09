@@ -1,10 +1,10 @@
-_returns a virtual corpus having a specific id._
+_returns a virtual corpus with the specified id._
 
 **Available in:** full version
 
 **Method:** GET
 
-**Service URL:** _root/vc/search/{vcId}_
+**Service URL:** _root/vc/{vcId}_
 
 ## Parameters
 **Header Parameter**
@@ -26,13 +26,13 @@ _returns a virtual corpus having a specific id._
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-      http://localhost:8089/api/vc/search/3
+      http://localhost:8089/api/vc/3
 </pre>
 
 **Request example with Basic authentication (for testing only)**
 <pre>
 curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-      http://localhost:8089/api/vc/search/3
+      http://localhost:8089/api/vc/3
 </pre>
 
 **Output example:**
