@@ -1,0 +1,68 @@
+_Retrieves a user group by id. This function is limited for system admins._
+
+**Available in:** full version
+
+**Method:** GET
+
+**Service URL:** _root/group/{groupId}_
+
+## Parameters
+**Header Parameter**
+
+| Name          | Required  | Authentication scheme | Value     |
+| :------------ | :-------- | :-------------------- | :-------- |
+| Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
+
+**Path Parameter**
+
+| Name       | Required  | Description | Type       |
+| :--------- | :-------- | :-----------| :--------- |
+| groupId   | yes        | a group id  | String     |
+
+## Examples
+
+**Request example with cURL:**
+<pre>
+curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
+       TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
+       hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
+     'http://localhost:8089/api/group/1'
+</pre>
+
+**Request example with Basic authentication (for testing only):**
+
+<pre>
+curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' 
+     'http://localhost:8089/api/group/1'
+</pre>
+
+**Output example:**
+
+<pre>
+{
+    "id": 1,
+    "name": "marlin group",
+    "owner": "marlin",
+    "status": "ACTIVE",
+    "members": [
+        {
+            "userId": "marlin",
+            "status": "ACTIVE",
+            "roles": [
+                "USER_GROUP_ADMIN",
+                "VC_ACCESS_ADMIN"
+            ]
+        },
+        {
+            "userId": "dory",
+            "status": "ACTIVE",
+            "roles": [
+                "USER_GROUP_ADMIN",
+                "VC_ACCESS_ADMIN"
+            ]
+        }
+    ],
+    "userMemberStatus": null,
+    "userRoles": null
+}
+</pre>
