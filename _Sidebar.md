@@ -26,7 +26,7 @@
 
 * [User group list](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List)
 
-* [User group list (system-admin)](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List-(System-Admin))
+* [User group list (system admin)](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List-(System-Admin))
 
 * [Member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation)
 
@@ -47,6 +47,8 @@
 * [Virtual corpus edit](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Edit)
 
 * [Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List)
+
+* [Virtual corpus list (system admin)](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List-(System-Admin))
 
 * [Owner Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Owner-Virtual-Corpus-List)
 
