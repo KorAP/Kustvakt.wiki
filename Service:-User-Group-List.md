@@ -34,7 +34,7 @@ curl -H 'Authorization: Basic bWFybGluOnBhc3N3b3Jk'
 
 **Output example:**
 
-Since marlin has member status ```PENDING``` and does not have any role in ```dory group```, members of ```dory group``` are not shown.
+Since marlin has member status ```PENDING``` and does not have any role in ```dory group```, members of ```dory group``` are not shown. User in userMemberStatus and userRoles refers to the user requesting the service. In this example, they describe marlin's member status and roles in the corresponding user-groups.
 
 <pre>
 [
