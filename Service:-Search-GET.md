@@ -24,8 +24,8 @@ _Returns query result for the given query according to the other given parameter
 | count  | no       | page length| Integer     | e.g. 25, 50, 100 |
 | offset | no       | startindex parameter for paging| Integer     | default: 0 |
 | page   | no       | startPage parameter for paging (if together with startIndex, startIndex will be used)| Integer     | default: 1 |
-| cq     | no       | search query| String     | e.g. corpusSigle=GOE |
-| cutoff | no       | search query| Boolean    | default: false |
+| cq     | no       | corpus query defining a collection of texts in which the search should be done| String     | e.g. corpusSigle=GOE |
+| cutoff | no       | true to limit search results to one page only, false otherwise| Boolean    | default: false |
 
 ## Examples
 
