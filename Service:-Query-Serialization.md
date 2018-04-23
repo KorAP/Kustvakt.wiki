@@ -1,4 +1,4 @@
-_Returns JSON-LD query serialization of the given query._
+_Returns a JSON-LD query serialization of the given search query. The JSON-LD serialization is a KoralQuery representation of the search query. This service does not run the search query and does not return any query results._
 
 **Available in:** lite and full version
 
