@@ -11,7 +11,7 @@ _returns a virtual corpus with the specified id._
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Get-Authentication-Token) service | 
+| Authorization | yes       | Bearer, Api           | Api token from [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) service | 
 
 **Path Parameter**
 
