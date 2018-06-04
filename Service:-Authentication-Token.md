@@ -1,4 +1,4 @@
-_Returns a token of type API used for authentication purposes._
+_Returns a token of type API used for authentication purposes. Further requests to restricted resources should include an authentication token in the Authorization header. API tokens must be indicated with authentication scheme "Api" in the Authorization header._
 
 **Available in:** full version
 
