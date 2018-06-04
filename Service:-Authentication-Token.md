@@ -1,4 +1,4 @@
-_Returns a token used for authentication purposes._
+_Returns a token of type API used for authentication purposes._
 
 **Available in:** full version
 
