@@ -2,7 +2,7 @@
 
 * [Settings for IDE](https://github.com/KorAP/Kustvakt/wiki/Setting-for-IDE)
 * [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
-* [Mail setting](https://github.com/KorAP/Kustvakt/wiki/Mail-Setting)
+* [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
 
 ## Authentication services
 
