@@ -33,9 +33,9 @@ A JSON object with the following attributes:
 <pre>
 curl -H "Content-Type: application/json" 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d '{"name":"MyOAuth2Client","type":"CONFIDENTIAL","description":"a confidential 
-        web application","url":"http://example.client.com","redirectURI":
-        "http://example.client.com/redirect"}'   
+     -d '{"name":"MyOAuth2Client","type":"CONFIDENTIAL","description":"a 
+        confidential web application","url":"http://example.client.com",
+        "redirectURI":"http://example.client.com/redirect"}'   
      http://localhost:8089/api/oauth2/client/register
 </pre>
 
@@ -43,7 +43,8 @@ Output:
 <pre>
 {
     "client_id": "fCBbQkA2NDA3MzM1Yw==",
-    "client_secret": "KUMaFxs6R1WGud4HM22w3HbmYKHMnNHIiLJ2ihaWtB4N5JxGzZgyqs5GTLutrORj"
+    "client_secret": "KUMaFxs6R1WGud4HM22w3HbmYKHMnNHIiLJ2ihaWtB4N5JxGz
+    Zgyqs5GTLutrORj"
 }
 </pre>
 
@@ -52,9 +53,9 @@ Output:
 <pre>
 curl -H "Content-Type: application/json" 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d '{"name":"My desktop client","type":"PUBLIC","description":"a desktop 
-        client","url":"http://desktop.client.com","redirectURI":
-        "http://desktop.client.com/redirect"}' 
+     -d '{"name":"My desktop client","type":"PUBLIC","description":"a 
+        desktop client","url":"http://desktop.client.com",
+        "redirectURI":"http://desktop.client.com/redirect"}' 
      http://localhost:8089/api/oauth2/client/register
 </pre>
 
