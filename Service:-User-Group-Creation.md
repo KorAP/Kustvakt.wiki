@@ -33,7 +33,7 @@ curl -H "Content-Type: application/json"
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-      -d '{"name": "My group","members": ["marlin", "nemo"]}'
+     -d '{"name": "My group","members": ["marlin", "nemo"]}'
       http://localhost:8089/api/group/create
 </pre>
 
@@ -42,6 +42,6 @@ curl -H "Content-Type: application/json"
 <pre>
 curl -H "Content-Type: application/json" 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-      -d '{"name": "My group","members": ["marlin", "nemo"]}'
+     -d '{"name": "My group","members": ["marlin", "nemo"]}'
       http://localhost:8089/api/group/create
 </pre>
