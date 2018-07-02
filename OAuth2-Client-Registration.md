@@ -1,0 +1,64 @@
+_registers an application as an OAuth2 client. Before starting an authorization, applications have to be registered first. Only registered users are allowed to register applications._
+
+**Available in:** full version
+
+**Method:** POST
+
+**Service URL:** _root/oauth2/client/register_
+
+## Parameters
+**Header Parameters**
+
+| Name          | Required  | Description           | Value     |
+| :------------ | :-------- | :-------------------- | :-------- |
+| Authorization | yes       | authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
+| Content-Type  | yes       | content type of the input data | application/json|
+
+
+**Request body** 
+
+A JSON object with the following attributes:
+
+| Name   | Required  | Description | Type       | Example     |
+| :----- | :-------- | :-----------| :--------- | :-------- |
+| name   | yes       | the application name| String     | MyOAuth2Client |
+| type   | yes       | determines whether the application can store credentials (client secret) or not. Public clients cannot, whilst confidential clients can. [See RFC 6749 Section 2.1](https://tools.ietf.org/html/rfc6749#section-2.1) | OAuth2ClientType     | PUBLIC, CONFIDENTIAL |
+| description   | yes       | description about the application | String     |  |
+| url   | no       | the application URL | String     |  |
+| redirectURI   | no       | the application callback URI where the authorization code are to be sent | String     |  |
+
+## Examples
+
+**Registering a confidential web-application**
+<pre>
+curl -H "Content-Type: application/json" 
+     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+     -d '{"name":"MyOAuth2Client","type":"CONFIDENTIAL","description":"a confidential 
+        web application","url":"http://example.client.com","redirectURI":
+        "http://example.client.com/redirect"}'   
+     http://localhost:8089/api/oauth2/client/register
+</pre>
+
+Output:
+<pre>
+{
+    "client_id": "fCBbQkA2NDA3MzM1Yw==",
+    "client_secret": "KUMaFxs6R1WGud4HM22w3HbmYKHMnNHIiLJ2ihaWtB4N5JxGzZgyqs5GTLutrORj"
+}
+</pre>
+
+
+**Registering a desktop application**
+<pre>
+curl -H "Content-Type: application/json" 
+     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+     -d '{"name":"My desktop client","type":"PUBLIC","description":"a desktop 
+        client","url":"http://desktop.client.com","redirectURI":
+        "http://desktop.client.com/redirect"}' 
+     http://localhost:8089/api/oauth2/client/register
+</pre>
+
+Output:
+<pre>
+{"client_id": "fCBbQkA0YTYwYzYwOQ=="}
+</pre>
