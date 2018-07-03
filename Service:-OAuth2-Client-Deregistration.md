@@ -1,0 +1,54 @@
+_removes an OAuth2 Client from the registry. Deregistration requires client-owner authentication and additionally the client itself to authenticate for confidential clients._
+
+**Available in:** full version
+
+**Method:** DELETE
+
+**Service URL:** _root/oauth2/client/deregister/{client_id}_
+
+## Parameters
+**Header Parameters**
+
+| Name          | Required  | Description           | Value     |
+| :------------ | :-------- | :-------------------- | :-------- |
+| Authorization | yes       | user credentials, authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
+| Content-Type  | no, for public clients <br> yes, for confidential clients       | content type of the input data | application/x-www-form-urlencoded|
+
+**Path Parameter**
+
+| Name       | Required  | Description | Type       |
+| :--------- | :-------- | :-----------| :--------- |
+| client_id   | yes        | the client id  | String     |
+
+**Request body** 
+
+A JSON object with the following attributes:
+
+| Name   | Required  | Description | Type       |
+| :----- | :-------- | :-----------| :--------- |
+| client_secret   | no, for public clients <br> yes, for confidential clients      | the client secret| String     |
+
+## Examples
+
+**Deregistering a public client**
+
+<pre>
+curl --request delete
+     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+     http://localhost:8089/api/oauth2/client/deregister/fCBbQkAxMDEyMmQwOQ==
+</pre>
+
+**Deregistering a confidential client**
+<pre>
+curl --request delete 
+     -H 'Content-Type: application/x-www-form-urlencoded' 
+     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+     -d 'client_secret=peLLQIPj9oSkCMrL2EdJA4UjAZmZSUxlwtW3QprIv4JYvy3plQx8MAM60KSSQ84T'     
+     http://localhost:8089/api/oauth2/client/deregister/fCBbQkA3NmNlYWFkMw==  
+</pre>
+
+
+
+
+
+
