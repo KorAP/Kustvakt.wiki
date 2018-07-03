@@ -4,9 +4,10 @@
 * [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
 * [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
 
-## Authentication services
+## Authentication and Authorization services
 
 * [Authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token)
+* [OAuth2 Client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration)
 
 ## Search services
 
