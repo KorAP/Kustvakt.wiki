@@ -1,4 +1,4 @@
-_Returns statistics of a virtual corpus defined by a collection query._
+_Returns statistics of a virtual corpus defined by a corpus query. If no corpus query is given, returns statistics of the whole corpus index._
 
 **Available in:** lite and full version
 
@@ -11,7 +11,7 @@ _Returns statistics of a virtual corpus defined by a collection query._
 
 | Name   | Required  | Description | Type       | Example     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
-| corpusQuery     | yes       | a collection query| String     | corpusSigle=GOE |
+| corpusQuery     | no       | a corpus query defining a virtual corpus. If not given, statistics of the whole corpus index will be returned. | String     | corpusSigle=GOE |
 
 ## Examples
 
