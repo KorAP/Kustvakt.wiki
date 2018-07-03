@@ -43,7 +43,8 @@ curl --request delete
 curl --request delete 
      -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d 'client_secret=peLLQIPj9oSkCMrL2EdJA4UjAZmZSUxlwtW3QprIv4JYvy3plQx8MAM60KSSQ84T'     
+     -d 'client_secret=peLLQIPj9oSkCMrL2EdJA4UjAZmZSUxlwtW3QprIv4JYvy3plQx8M
+         AM60KSSQ84T'     
      http://localhost:8089/api/oauth2/client/deregister/fCBbQkA3NmNlYWFkMw==  
 </pre>
 
