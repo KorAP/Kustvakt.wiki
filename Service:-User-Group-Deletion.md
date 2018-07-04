@@ -4,7 +4,7 @@ _Deletes a user group of a user. Only group owners and system admins can delete 
 
 **Method:** DELETE
 
-**Service URL:** _root/group/delete_
+**Service URL:** _root/group/delete/{groupId}_
 
 ## Parameters
 **Header Parameter**
@@ -13,7 +13,7 @@ _Deletes a user group of a user. Only group owners and system admins can delete 
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
-**Query Parameter**
+**Path Parameter**
 
 | Name   | Required  | Description | Type       | 
 | :----- | :-------- | :-----------| :--------- |
@@ -27,6 +27,6 @@ curl --request DELETE
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     http://localhost:8089/api/group/delete?groupId=5
+     http://localhost:8089/api/group/delete/5
 </pre>
 
