@@ -30,7 +30,7 @@ curl -v --request delete
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     'http://localhost:8089/api/group/member/delete?groupId=5&memberId=pearl'
+     'http://localhost:8089/api/group/member/delete/5/pearl'
 </pre>
 
 **Request example with Basic authentication (for testing only):**
