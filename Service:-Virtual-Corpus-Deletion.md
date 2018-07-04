@@ -4,7 +4,7 @@ _Deletes a virtual corpus of a user._
 
 **Method:** DELETE
 
-**Service URL:** _root/vc/delete_
+**Service URL:** _root/vc/delete/{vcId}_
 
 ## Parameters
 **Header Parameter**
@@ -13,7 +13,7 @@ _Deletes a virtual corpus of a user._
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
-**Query Parameter**
+**Path Parameter**
 
 | Name   | Required  | Description | Type       | 
 | :----- | :-------- | :-----------| :--------- |
@@ -27,5 +27,5 @@ curl --request DELETE
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     http://localhost:8089/api/vc/delete?vcId=12345
+     http://localhost:8089/api/vc/delete/12345
 </pre>
