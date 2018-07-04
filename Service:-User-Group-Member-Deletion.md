@@ -38,5 +38,5 @@ curl -v --request delete
 <pre>
 curl -v --request delete
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     'http://localhost:8089/api/group/member/delete?groupId=5&memberId=pearl'
+     'http://localhost:8089/api/group/member/delete/5/pearl'
 </pre>
