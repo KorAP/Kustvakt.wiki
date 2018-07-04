@@ -7,8 +7,9 @@
 ## Authentication and Authorization services
 
 * [Authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token)
-* [OAuth2 Client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration)
-* [OAuth2 Client deregistration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Deregistration)
+* [OAuth2 client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration)
+* [OAuth2 client deregistration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Deregistration)
+* [OAuth2 authorization code](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)
 
 ## Search services
 
