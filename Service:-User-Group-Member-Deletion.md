@@ -4,7 +4,7 @@ _Deletes a user-group member. Only user-group admins of a group are allowed to d
 
 **Method:** DELETE
 
-**Service URL:** _root/group/member/delete_
+**Service URL:** _root/group/member/delete/{groupId}/{memberId}_
 
 ## Parameters
 
@@ -14,7 +14,7 @@ _Deletes a user-group member. Only user-group admins of a group are allowed to d
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
-**Query Parameters**
+**Path Parameters**
 
 | Name          | Required  | Description           | Type      | 
 | :------------ | :-------- | :-------------------- | :-------- |
