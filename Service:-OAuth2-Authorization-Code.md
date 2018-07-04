@@ -1,0 +1,59 @@
+_returns an authorization code that should be exchanged with an access token at the token endpoint._ 
+
+_Kalamar as the web user interface of KorAP provides the authorization endpoint and user authentication interface. This service in Kustvakt requires user authentication token in the Authorization header of the request sent by Kalamar. Moreover, client authentication is required for confidential clients._
+
+**Available in:** full version
+
+**Method:** POST
+
+**Service URL:** _root/oauth2/authorize_
+
+## Parameters
+**Header Parameters**
+
+| Name          | Required  | Description           | Value     |
+| :------------ | :-------- | :-------------------- | :-------- |
+| Authorization | yes       | authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
+| Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
+
+**Form parameters as the request body** 
+
+| Name   | Required  | Description | Type       | Example     |
+| :----- | :-------- | :-----------| :--------- | :-------- |
+| response_type   | yes       | The requested type of response. Only code is supported. | String     |  code |
+| client_id   | yes       | The client identifier.| String     |  |
+| client_secret   | _no_, for public clients <br /> _yes_, for confidential clients | The client secret.| String     |  |
+| redirect_uri   | _no_, if it has been registered <br /> _yes_, otherwise       | The callback uri where the authorization code will be sent. It must be identical to the redirect uri registered on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration). | String     |  |
+| scopes   | no       | The requested authorization scopes. If not specified, default scopes are assigned. | String     | username, email  |
+| state   | no, recommended | Any string value encoded in Base64 used to store specific data and/or prevent Cross-Site Request Forgery (CSRF) attacks. It will be returned unmodified and should be verified at the client side. | String     |  |
+
+## Examples
+
+<pre>
+curl --verbose 
+     -H 'Content-Type: application/x-www-form-urlencoded' 
+     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+     -d 'response_type=code&client_id=fCBbQkA2YzIxYmY1Ng==&client_secret=
+         Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV
+         &redirect_uri=http://example.client.com/redirect&scope=username
+         &state=8lv2i7stdgp5u1' 
+     http://localhost:8089/api/oauth2/authorize
+</pre>
+
+## Response
+
+<pre>
+< HTTP/1.1 307 Temporary Redirect
+< Date: Wed, 04 Jul 2018 14:52:05 GMT
+< Location: http://example.client.com/redirect?code=e9f492cce19f78f4ccfa1bd309760250
+&scope=username&state=8lv2i7stdgp5u1
+< Content-Type: application/json;charset=utf-8
+< Content-Length: 0
+< Server: Jetty(9.4.8.v20171121)
+</pre>
+
+
+
+
+
+
