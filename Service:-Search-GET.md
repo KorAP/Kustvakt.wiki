@@ -13,6 +13,8 @@ _Returns query result for the given query according to the other given parameter
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
+<br />
+
 **Query Parameters**
 
 | Name   | Required  | Description | Type       | Value     |
@@ -29,18 +31,19 @@ _Returns query result for the given query according to the other given parameter
 
 ## Examples
 
-**Request example**
+**Request**
 <pre>
 http://localhost:8089/api/search?q=Wasser&ql=poliqarp
 </pre>
 
-**Request example with cURL and authentication token**
+**Request with cURL and authentication token**
 <pre>
 curl -H "Authorization: Bearer 9zJGaHfIY.aNesHjol36R4a2lsBp7KDnlaroIHSlaTIlntelsk
 QWLSjaFNsTZxiodCOgiAVKFxmH1bwmK5D2WCMUs9BV1cRGFK3df85jtlDXeNaNQF3zSL1c9zhSoRE:NvC
 odkTVb3YEKDyJQbdz4nw8CRxod" -d http://localhost:8089/search?q=Wasser&ql=poliqarp
 </pre>
-**Output example**
+
+**Response**
 <pre>
 {
     "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
