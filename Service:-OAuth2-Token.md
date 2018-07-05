@@ -1,0 +1,85 @@
+_returns a JSON object containing an access token, token type and token expiration in seconds._
+
+_This service supports authorization code grant (exchanging authorization code with an access token, see [authorization code service](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)) and password grant. Password grant is only allowed for trusted clients, e.g. Kalamar._
+
+**Available in:** full version
+
+**Method:** POST
+
+**Service URL:** _root/oauth2/token_
+
+## Parameters
+### Header Parameters
+
+| Name          | Required  | Description           | Value     |
+| :------------ | :-------- | :-------------------- | :-------- |
+| Authorization | no        | Client credentials encoded in Base64. Client authentication is required for confidential clients. Client credentials can be either specified in the Authorization header or the request body.  | | 
+| Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
+
+### Form parameters in the request body
+
+| Name   | Required  | Description | Type       | Values     |
+| :----- | :-------- | :-----------| :--------- | :-------- |
+| grant_type   | yes       | The OAuth2 grant type.| String     |  authorization_code, password |
+| client_id   | yes       | The client identifier.| String     |  |
+| client_secret   | no | The client secret. Client authentication is required for confidential clients. Client credentials can be either specified in the Authorization header or the request body. | String     |  |
+
+### Authorization code grant specific form parameters
+
+| Name   | Required  | Description | Type       | 
+| :----- | :-------- | :-----------| :--------- | 
+| code   | yes      | An authorization code.| String     | 
+| redirect_uri   | yes, if included in the authorization request       | The client redirect URI, must be the same as the one registered on client registration.| String     |
+
+### Password grant specific form parameters
+
+| Name   | Required  | Description | Type       | Example    |
+| :----- | :-------- | :-----------| :--------- | :-------- |
+| username   | yes   | username | String     |   |
+| password   | yes   | password | String     |   |
+| scope   | no   | The requested authorization scopes separated by space. If not specified, default scopes are assigned. | String     | username search  |
+
+## Examples
+
+**Authorization code grant with client authentication via Authorization header**
+
+<pre>
+curl -H 'Content-Type: application/x-www-form-urlencoded' 
+     -H 'Authorization: Basic ZkNCYlFrQTJZekl4WW1ZMU5nPT06WjB5VHhXZm9WUF
+         QzQVBta1U4bVFvYzdseUE5THZVbUpRQUR3SGhGTE5JZU9BUm9GMFQ0N2djNGhQW
+         G05ZndIVg=='
+     -d 'grant_type=authorization_code&client_id=fCBbQkA2YzIxYmY1Ng==
+         &redirect_uri=http://example.client.com/redirect
+         &code=f351f1d6e135eff23aab1839e953' 
+     http://localhost:8089/api/oauth2/token
+</pre>
+
+**Password grant with client authentication via request body**
+
+<pre>
+curl -H 'Content-Type: application/x-www-form-urlencoded'     
+     -d 'grant_type=password&client_id=fCBbQkA2YzIxYmY1Ng==&client_secret=
+         Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV
+         &username=dory&password=pwd&scope=username' 
+     http://localhost:8089/api/oauth2/token
+</pre>
+
+## Response
+
+<pre>
+{
+    "access_token": "4dcf8784ccfd26fac9bdb82778fe60e2",
+    "scope": "username",
+    "token_type": "Bearer",
+    "expires_in": 259200
+}
+</pre>
+
+
+
+
+
+## References
+Hardt, D., Ed., "The OAuth 2.0 Authorization Framework", RFC 6749, October 2012.
+
+Parecki, Aaron. "OAuth 2.0 Servers". https://www.oauth.com/
