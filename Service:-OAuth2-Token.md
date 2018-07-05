@@ -9,14 +9,18 @@ _This service supports authorization code grant (exchanging authorization code w
 **Service URL:** _root/oauth2/token_
 
 ## Parameters
-### Header Parameters
+**Header Parameters**
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | no        | Client credentials encoded in Base64. Client authentication is required for confidential clients. Client credentials can be either specified in the Authorization header or the request body.  | | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
 
-### Form parameters in the request body
+<br />
+
+**Request body**
+
+URL-encoded form parameters
 
 | Name   | Required  | Description | Type       | Values     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
@@ -24,14 +28,18 @@ _This service supports authorization code grant (exchanging authorization code w
 | client_id   | yes       | The client identifier.| String     |  |
 | client_secret   | no | The client secret. Client authentication is required for confidential clients. Client credentials can be either specified in the Authorization header or the request body. | String     |  |
 
-### Authorization code grant specific form parameters
+<br />
+
+Authorization code grant specific parameters
 
 | Name   | Required  | Description | Type       | 
 | :----- | :-------- | :-----------| :--------- | 
 | code   | yes      | An authorization code.| String     | 
 | redirect_uri   | yes, if included in the authorization request       | The client redirect URI, must be the same as the one registered on client registration.| String     |
 
-### Password grant specific form parameters
+<br />
+
+Password grant specific parameters
 
 | Name   | Required  | Description | Type       | Example    |
 | :----- | :-------- | :-----------| :--------- | :-------- |
@@ -64,7 +72,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
      http://localhost:8089/api/oauth2/token
 </pre>
 
-## Response
+**Response**
 
 <pre>
 {
