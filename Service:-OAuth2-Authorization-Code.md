@@ -24,7 +24,7 @@ _Kalamar as the web user interface of KorAP provides the authorization endpoint 
 | client_id   | yes       | The client identifier.| String     |  |
 | client_secret   | _no_, for public clients <br /> _yes_, for confidential clients | The client secret.| String     |  |
 | redirect_uri   | _no_, if it has been registered <br /> _yes_, otherwise       | The callback uri where the authorization code will be sent. It must be identical to the redirect uri registered on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration). | String     |  |
-| scopes   | no       | The requested authorization scopes. If not specified, default scopes are assigned. | String     | username, email  |
+| scope   | no       | The requested authorization scopes separated by space. If not specified, default scopes are assigned. | String     | username, email  |
 | state   | no, recommended | Any string value encoded in Base64 used to store specific data and/or prevent Cross-Site Request Forgery (CSRF) attacks. It will be returned unmodified and should be verified at the client side. | String     |  |
 
 ## Examples
@@ -51,3 +51,8 @@ curl --verbose
 < Content-Length: 0
 < Server: Jetty(9.4.8.v20171121)
 </pre>
+
+## References
+Hardt, D., Ed., "The OAuth 2.0 Authorization Framework", RFC 6749, October 2012.
+
+Parecki, Aaron. "OAuth 2.0 Servers". https://www.oauth.com/
