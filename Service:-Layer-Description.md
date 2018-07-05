@@ -6,7 +6,9 @@ _Returns descriptions of all supported annotation layers._
 
 **Service URL:** _root/annotation/layers_
 
-**Output example**
+## Examples
+
+**Response**
 <pre>
 [
     {
