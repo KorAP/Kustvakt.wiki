@@ -15,12 +15,12 @@ _Returns statistics of a virtual corpus defined by a corpus query. If no corpus 
 
 ## Examples
 
-**Request example**
+**Request**
 <pre>
 http://localhost:8089/api/statistics?corpusQuery=corpusSigle=GOE
 </pre>
 
-**Output example**
+**Response**
 <pre>
 {
     "documents": 11,
