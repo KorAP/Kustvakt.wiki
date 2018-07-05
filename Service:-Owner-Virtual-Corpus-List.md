@@ -15,7 +15,7 @@ _Lists all virtual corpora created by a user._
 
 ## Examples
 
-**Request example with cURL**
+**Request with cURL**
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
@@ -23,7 +23,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
       http://localhost:8089/api/vc/list/user
 </pre>
 
-**Request example with Basic authentication (for testing only)**
+**Request with Basic authentication (for testing only)**
 
 List all virtual corpora created by dory
 <pre>
@@ -31,7 +31,7 @@ curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA=='
       http://localhost:8089/api/vc/list/user
 </pre>
 
-**Output example**
+**Response**
 <pre>
 [
     {
