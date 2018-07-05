@@ -1,6 +1,6 @@
-_returns an authorization code that should be exchanged with an access token at the token endpoint._ 
+_redirects the user-agent to the client redirect URI with an authorization code. The authorization code should be exchanged with an access token at the token endpoint._ 
 
-_Kalamar as the web user interface of KorAP provides the authorization endpoint and user authentication interface. This service in Kustvakt requires user authentication token in the Authorization header of the request sent by Kalamar. Moreover, client authentication is required for confidential clients._
+_Kalamar as the web user interface of KorAP provides the authorization endpoint and a user authentication interface. This service requires user authentication token in the Authorization header of the request sent by Kalamar. Moreover, client authentication is required for confidential clients._
 
 **Available in:** full version
 
@@ -51,9 +51,3 @@ curl --verbose
 < Content-Length: 0
 < Server: Jetty(9.4.8.v20171121)
 </pre>
-
-
-
-
-
-
