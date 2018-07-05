@@ -6,7 +6,9 @@ _Returns descriptions of free resources._
 
 **Service URL:** _root/resource/info_
 
-**Output Example**
+## Example
+
+**Response**
 <pre>
 [{
     "resourceId": "WPD15",
