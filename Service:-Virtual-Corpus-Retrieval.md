@@ -13,6 +13,8 @@ _returns a virtual corpus with the specified id._
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
+<br />
+
 **Path Parameter**
 
 | Name          | Required  | Description           |
@@ -21,7 +23,7 @@ _returns a virtual corpus with the specified id._
 
 ## Examples
 
-**Request example with cURL**
+**Request with cURL**
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
@@ -29,13 +31,13 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
       http://localhost:8089/api/vc/3
 </pre>
 
-**Request example with Basic authentication (for testing only)**
+**Request with Basic authentication (for testing only)**
 <pre>
 curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
       http://localhost:8089/api/vc/3
 </pre>
 
-**Output example:**
+**Response**
 <pre>
    {
         "id": 3,
