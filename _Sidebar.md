@@ -18,7 +18,7 @@
 
 * [Search POST](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-POST)
 
-* [Match annotations](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-information)
+* [Match information](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-Information)
 
 * [Query serialization](https://github.com/KorAP/Kustvakt/wiki/Service:-Query-Serialization)
 
