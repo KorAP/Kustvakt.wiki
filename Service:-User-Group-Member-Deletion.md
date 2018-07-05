@@ -14,6 +14,8 @@ _Deletes a user-group member. Only user-group admins of a group are allowed to d
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
+<br />
+
 **Path Parameters**
 
 | Name          | Required  | Description           | Type      | 
@@ -23,7 +25,7 @@ _Deletes a user-group member. Only user-group admins of a group are allowed to d
 
 ## Examples
 
-**Request example with cURL:**
+**Request with cURL**
 
 <pre>
 curl -v --request delete
@@ -33,7 +35,7 @@ curl -v --request delete
      'http://localhost:8089/api/group/member/delete/5/pearl'
 </pre>
 
-**Request example with Basic authentication (for testing only):**
+**Request with Basic authentication (for testing only)**
 
 <pre>
 curl -v --request delete
