@@ -40,7 +40,7 @@ curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA=='
       http://localhost:8089/api/vc/access/list?vcId=2
 </pre>
 
-**Output example:**
+**Response**
 <pre>
 [{
     "accessId": 1,
