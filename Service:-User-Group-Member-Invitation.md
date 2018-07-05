@@ -15,6 +15,8 @@ _Invites users as members of a user-group. Only user-group admins and system adm
 | Authorization | yes       | authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/json|
 
+<br />
+
 **Request body** 
 
 A JSON object with the following attributes:
@@ -26,7 +28,7 @@ A JSON object with the following attributes:
 
 ## Examples
 
-**Request example with cURL:**
+**Request with cURL**
 
 <pre>
 curl -H "Content-Type: application/json" 
@@ -37,7 +39,7 @@ curl -H "Content-Type: application/json"
       http://localhost:8089/api/group/member/invite
 </pre>
 
-**Request example with Basic authentication (for testing only):**
+**Request with Basic authentication (for testing only)**
 
 <pre>
 curl -H "Content-Type: application/json" 
