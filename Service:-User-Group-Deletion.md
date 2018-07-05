@@ -13,6 +13,8 @@ _Deletes a user group of a user. Only group owners and system admins can delete 
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
+<br />
+
 **Path Parameter**
 
 | Name   | Required  | Description | Type       | 
@@ -21,7 +23,7 @@ _Deletes a user group of a user. Only group owners and system admins can delete 
 
 ## Examples
 
-**Request example:**
+**Request**
 <pre>
 curl --request DELETE 
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
