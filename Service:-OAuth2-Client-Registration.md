@@ -63,3 +63,8 @@ Output:
 <pre>
 {"client_id": "fCBbQkA0YTYwYzYwOQ=="}
 </pre>
+
+## References
+Hardt, D., Ed., "The OAuth 2.0 Authorization Framework", RFC 6749, October 2012.
+
+Parecki, Aaron. "OAuth 2.0 Servers". https://www.oauth.com/
