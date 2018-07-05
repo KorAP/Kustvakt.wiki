@@ -13,6 +13,8 @@ _deletes a virtual corpus access (VCA). This service is only available to VCA ad
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
+<br />
+
 **Path Parameter**
 
 | Name   | Required  | Description | Type       | 
@@ -21,7 +23,7 @@ _deletes a virtual corpus access (VCA). This service is only available to VCA ad
 
 ## Examples
 
-**Request example**
+**Request**
 <pre>
 curl --request DELETE 
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
