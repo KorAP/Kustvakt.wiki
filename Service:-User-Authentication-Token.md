@@ -6,20 +6,21 @@ _Returns a token of type API used for authentication purposes. Further requests 
 
 **Service URL:** _root/apiToken_
 
-**Header Parameter:**
+## Parameters
+### Header Parameters
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Basic                 | Username and password encoded in Base64 |
 
 
-**Request example:**
+### Request example:
 <pre>
 curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" 
 http://localhost:8089/api/auth/apiToken
 </pre>
 
-**Output example:**
+### Output example:
 <pre>
 {
     "username": "username",
@@ -31,4 +32,3 @@ http://localhost:8089/api/auth/apiToken
     "token_type": "API"
 }
 </pre>
-
