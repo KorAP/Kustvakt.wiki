@@ -14,8 +14,11 @@ _allows users to share their virtual corpora (VC) with a group of users. This se
 | Authorization | yes       | authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
 
+<br />
 
-**URL-encoded Form Parameters** 
+**Request body** 
+
+URL-encoded Form Parameters
 
 | Name          | Required  | Description         | Type   | 
 | :------------ | :-------- | :------------------ | :----- |
@@ -24,7 +27,7 @@ _allows users to share their virtual corpora (VC) with a group of users. This se
 
 ## Examples
 
-**Request example with cURL**
+**Request with cURL**
 
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
@@ -35,7 +38,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
      http://localhost:8089/api/vc/access/share
 </pre>
 
-**Request example with Basic authentication (for testing only)**
+**Request with Basic authentication (for testing only)**
 
 Sharing marlin VC to marlin group
 
