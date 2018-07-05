@@ -13,6 +13,8 @@ _Lists virtual corpora by creator and type. This service is limited for system a
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
+<br />
+
 **Query Parameters**
 
 | Name       | Required  | Description | Type       | Value     |
@@ -22,7 +24,7 @@ _Lists virtual corpora by creator and type. This service is limited for system a
 
 ## Examples
 
-**Request example with cURL:**
+**Request with cURL**
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
@@ -30,7 +32,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
      'http://localhost:8089/api/vc/list/system-admin?createdBy=dory&type=PROJECT'
 </pre>
 
-**Request example with Basic authentication (for testing only):**
+**Request with Basic authentication (for testing only)**
 
 Retrieve user-groups of pearl with status HIDDEN
 
