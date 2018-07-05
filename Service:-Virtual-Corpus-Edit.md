@@ -15,6 +15,8 @@ _Edits an existing virtual corpus (VC) based on the given JSON. VC owner/creator
 | Authorization | yes       | authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/json|
 
+<br />
+
 **Request body** 
 
 A JSON object (see the request body of the [Virtual Corpus Creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation#parameters) service).
