@@ -17,11 +17,15 @@ _Returns annotation data of a specified match_
 | textId | yes | text id | String | 01784 | 
 | matchId | yes | match id | String | p4145-4146 | 
 
+<br />
+
 **Header Parameter (Optional)**
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
+
+<br />
 
 **Query Parameters**
 
@@ -34,18 +38,16 @@ _Returns annotation data of a specified match_
 
 ## Examples
 
-**Request example**
+**Request**
 <pre>
 http://localhost:8089/api/search?q=Wasser&ql=poliqarp
 </pre>
-
-**Request example**
 
 <pre>
 http://localhost:8089/api/corpus/GOE/AGA/01784/p4145-4146/matchInfo?foundry=opennlp
 </pre>
 
-**Output example**
+**Response**
 <pre>
 {
     "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
