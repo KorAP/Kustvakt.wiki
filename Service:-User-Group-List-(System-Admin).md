@@ -24,7 +24,7 @@ _Lists user-groups by username and user-group status. This service is limited on
 
 ## Examples
 
-**Request with cURL:**
+**Request with cURL**
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
@@ -32,7 +32,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
      'http://localhost:8089/api/group/list/system-admin?username=pearl&status=HIDDEN'
 </pre>
 
-**Request with Basic authentication (for testing only):**
+**Request with Basic authentication (for testing only)**
 
 Retrieve user-groups of pearl with status HIDDEN
 
