@@ -14,7 +14,7 @@ _Returns a token of type API used for authentication purposes. Further requests 
 | Authorization | yes       | Basic                 | Username and password encoded in Base64 |
 
 
-## Example:
+## Example
 **Request**
 <pre>
 curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" 
