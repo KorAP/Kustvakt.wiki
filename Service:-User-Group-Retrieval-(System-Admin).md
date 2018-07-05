@@ -13,6 +13,8 @@ _Retrieves a user group by id. This function is limited for system admins._
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
+<br />
+
 **Path Parameter**
 
 | Name       | Required  | Description | Type       |
@@ -21,7 +23,7 @@ _Retrieves a user group by id. This function is limited for system admins._
 
 ## Examples
 
-**Request example with cURL:**
+**Request with cURL**
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
@@ -29,14 +31,14 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
      'http://localhost:8089/api/group/1'
 </pre>
 
-**Request example with Basic authentication (for testing only):**
+**Request with Basic authentication (for testing only)**
 
 <pre>
 curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' 
      'http://localhost:8089/api/group/1'
 </pre>
 
-**Output example:**
+**Response**
 
 <pre>
 {
