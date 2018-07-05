@@ -14,6 +14,7 @@ _registers an application as an OAuth2 client. Before starting an authorization,
 | Authorization | yes       | authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/json|
 
+<br />
 
 **Request body** 
 
@@ -39,7 +40,7 @@ curl -H "Content-Type: application/json"
      http://localhost:8089/api/oauth2/client/register
 </pre>
 
-Output:
+**Response**
 <pre>
 {
     "client_id": "fCBbQkA2NDA3MzM1Yw==",
@@ -59,7 +60,7 @@ curl -H "Content-Type: application/json"
      http://localhost:8089/api/oauth2/client/register
 </pre>
 
-Output:
+**Response**
 <pre>
 {"client_id": "fCBbQkA0YTYwYzYwOQ=="}
 </pre>
