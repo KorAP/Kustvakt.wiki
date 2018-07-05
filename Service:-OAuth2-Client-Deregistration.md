@@ -14,11 +14,15 @@ _removes an OAuth2 Client from the registry. Deregistration requires client-owne
 | Authorization | yes       | user credentials, authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 | Content-Type  | no, for public clients <br> yes, for confidential clients       | content type of the input data | application/x-www-form-urlencoded|
 
+<br />
+
 **Path Parameter**
 
 | Name       | Required  | Description | Type       |
 | :--------- | :-------- | :-----------| :--------- |
 | client_id   | yes        | the client id  | String     |
+
+<br />
 
 **Request body** 
 
