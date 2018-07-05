@@ -15,6 +15,8 @@ _Creates a user group. The creator of a user group is automatically granted USER
 | Authorization | yes       | authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/json|
 
+<br />
+
 **Request body** 
 
 A JSON object with the following attributes:
