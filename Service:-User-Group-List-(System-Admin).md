@@ -13,6 +13,8 @@ _Lists user-groups by username and user-group status. This service is limited on
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
+<br />
+
 **Query Parameters**
 
 | Name       | Required  | Description | Type       | Value     |
@@ -22,7 +24,7 @@ _Lists user-groups by username and user-group status. This service is limited on
 
 ## Examples
 
-**Request example with cURL:**
+**Request with cURL:**
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
@@ -30,7 +32,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
      'http://localhost:8089/api/group/list/system-admin?username=pearl&status=HIDDEN'
 </pre>
 
-**Request example with Basic authentication (for testing only):**
+**Request with Basic authentication (for testing only):**
 
 Retrieve user-groups of pearl with status HIDDEN
 
@@ -39,7 +41,7 @@ curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ='
      'http://localhost:8089/api/group/list/system-admin?username=pearl&status=HIDDEN'
 </pre>
 
-**Output example:**
+**Response**
 
 <pre>
 [{
@@ -57,4 +59,4 @@ curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ='
 }]
 </pre>
 
-User in userMemberStatus and userRoles refers to the user requesting the service. In this case, the user is the system admin. Since he/she is not a member of the user-group, the values of userMemberStatus and userRoles are null.
+User in ```userMemberStatus``` and ```userRoles``` refers to the user requesting the service. In this case, the user is the system admin. Since he/she is not a member of the user-group, the values of ```userMemberStatus``` and ```userRoles``` are null.
