@@ -7,26 +7,25 @@ _Returns descriptions of all foundries._
 **Service URL:** _root/annotation/description_
 
 ## Parameters
-**Request body:** JSON with the following attributes:
+**Request body:** 
+
+JSON with the following attributes:
 
 | Name   | Required  | Description        | Example     |
 | :----- | :-------- | :----------------- | :-------- |
 | codes  | yes       | foundry/layer codes| opennlp </br> opennlp/* <br/> opennlp/p|
 | language  | no     | 2-letter language code determining the language of the description attribute in the foundry and layer objects| en (default) <br/> de|
 
-
-
-
 ## Examples
 
-**Request example with cURL:**
+**Request with cURL**
 <pre>
 curl -H "Content-Type: application/json" 
 "http://localhost:8089/api/annotation/description" 
 --data '{"codes":["opennlp/*"], "language":"en" }'
 </pre>
 
-**Output example**
+**Response**
 <pre>
 [
     {
