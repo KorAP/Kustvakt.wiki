@@ -9,14 +9,15 @@ _Kalamar as the web user interface of KorAP provides the authorization endpoint 
 **Service URL:** _root/oauth2/authorize_
 
 ## Parameters
-**Header Parameters**
+### Header Parameters
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
 
-**Form parameters as the request body** 
+### Request body
+URL-encoded form parameters
 
 | Name   | Required  | Description | Type       | Example     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
