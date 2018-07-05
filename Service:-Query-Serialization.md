@@ -13,12 +13,12 @@ see [query parameters of the search service with GET method](https://github.com/
 
 ## Examples
 
-**Request example**
+**Request**
 <pre>
 http://localhost:8089/api/query?q=[orth=Wasser]&ql=poliqarp
 </pre>
 
-**Output example**
+**Response**
 <pre>
 {
     "@context": "http://korap.ids-mannheim.de/ns/koral/0.3/context.jsonld",
