@@ -15,7 +15,7 @@ _Lists all user-groups in which a user is an active or a pending member. Informa
 
 ## Examples
 
-**Request example with cURL:**
+**Request with cURL:**
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
@@ -23,7 +23,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
       http://localhost:8089/api/group/list
 </pre>
 
-**Request example with Basic authentication (for testing only):**
+**Request with Basic authentication (for testing only):**
 
 Retrieve user-groups of marlin
 
@@ -32,9 +32,9 @@ curl -H 'Authorization: Basic bWFybGluOnBhc3N3b3Jk'
       http://localhost:8089/api/group/list
 </pre>
 
-**Output example:**
+**Response**
 
-Since marlin has member status ```PENDING``` and does not have any role in ```dory group```, members of ```dory group``` are not shown. User in userMemberStatus and userRoles refers to the user requesting the service. In this example, they describe marlin's member status and roles in the corresponding user-groups.
+Since marlin has member status ```PENDING``` and does not have any role in ```dory group```, members of ```dory group``` are not shown. User in ```userMemberStatus``` and ```userRoles``` refers to the user requesting the service. In this example, they describe marlin's member status and roles in the corresponding user-groups.
 
 <pre>
 [
