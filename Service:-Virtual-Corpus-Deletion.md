@@ -13,6 +13,8 @@ _Deletes a virtual corpus of a user._
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 
+<br />
+
 **Path Parameter**
 
 | Name   | Required  | Description | Type       | 
@@ -21,7 +23,7 @@ _Deletes a virtual corpus of a user._
 
 ## Examples
 
-**Request example**
+**Request**
 <pre>
 curl --request DELETE 
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
