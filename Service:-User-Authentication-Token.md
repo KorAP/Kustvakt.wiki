@@ -33,3 +33,7 @@ http://localhost:8089/api/auth/apiToken
     "token_type": "API"
 }
 </pre>
+
+## References
+
+Reschke, J., "The 'Basic' HTTP Authentication Scheme", RFC 7617, September 2015.
