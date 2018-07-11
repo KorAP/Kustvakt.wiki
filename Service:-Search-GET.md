@@ -40,7 +40,7 @@ http://localhost:8089/api/search?q=Wasser&ql=poliqarp
 <pre>
 curl -H 'Authorization: Bearer 9zJGaHfIY.aNesHjol36R4a2lsBp7KDnlaroIHSlaTIlntelsk
 QWLSjaFNsTZxiodCOgiAVKFxmH1bwmK5D2WCMUs9BV1cRGFK3df85jtlDXeNaNQF3zSL1c9zhSoRE:NvC
-odkTVb3YEKDyJQbdz4nw8CRxod' http://localhost:8089/search?q=Wasser&ql=poliqarp
+odkTVb3YEKDyJQbdz4nw8CRxod' 'http://localhost:8089/api/search?q=Wasser&ql=poliqarp'
 </pre>
 
 **Response**
