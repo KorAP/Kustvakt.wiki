@@ -13,7 +13,7 @@ _This service supports authorization code grant (exchanging authorization code w
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | no        | Client credentials encoded in Base64. Client authentication is required for confidential clients. Client credentials can be either specified in the Authorization header or the request body.  | | 
+| Authorization | no        | Basic Http authentication with client credentials encoded in Base64. Client authentication is required for confidential clients. Client credentials can be either specified in the Authorization header or the request body.  | | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
 
 <br />
