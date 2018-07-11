@@ -13,7 +13,7 @@ _This service supports authorization code grant (exchanging authorization code w
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | no        | Basic HTTP authentication with client credentials encoded in Base64. Client authentication is required for confidential clients. Client credentials can be either specified in the Authorization header or the request body.  | | 
+| Authorization | no        | Client authentication with HTTP Basic Authentication mechanism. Alternatively without Authorization header, client credentials can be specified in the request body. Client authentication is required for confidential clients.   | client credentials encoded in Base64 | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
 
 <br />
@@ -25,8 +25,8 @@ URL-encoded form parameters
 | Name   | Required  | Description | Type       | Values     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
 | grant_type   | yes       | The OAuth2 grant type.| String     |  authorization_code, password |
-| client_id   | yes       | The client identifier.| String     |  |
-| client_secret   | no | The client secret. Client authentication is required for confidential clients. Client credentials can be either specified in the Authorization header or the request body. | String     |  |
+| client_id   | yes       | The client identifier.| String     | client_id given on client registration |
+| client_secret   | no | The client secret. Client authentication is required for confidential clients. Client credentials can be either specified in the Authorization header or the request body. | String     | client_secret given on client registration |
 
 <br />
 
