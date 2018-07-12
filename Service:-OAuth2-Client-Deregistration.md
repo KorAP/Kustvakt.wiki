@@ -11,7 +11,7 @@ _removes an OAuth2 Client from the registry. Deregistration requires client-owne
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | user credentials, authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with custom scheme: Api containing user credentials | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
 | Content-Type  | no, for public clients <br> yes, for confidential clients       | content type of the input data | application/x-www-form-urlencoded|
 
 <br />
