@@ -13,7 +13,7 @@ _Kalamar as the web user interface of KorAP provides the authorization endpoint 
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP Authentication with custom authentication scheme: Api        | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
+| Authorization | yes       | HTTP Authentication with custom authentication scheme: Api containing user credentials | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
 
 <br />
