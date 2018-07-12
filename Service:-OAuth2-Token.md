@@ -13,7 +13,7 @@ _This service supports authorization code grant (exchanging authorization code w
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | no        | Client authentication with HTTP Basic Authentication mechanism. Alternatively without Authorization header, client credentials can be specified in the request body. Client authentication is required for confidential clients.   | client credentials encoded in Base64 | 
+| Authorization | yes, for confidential clients        | Client authentication with HTTP Basic Authentication mechanism. Alternatively without Authorization header, client credentials can be specified in the request body. Client authentication is required for confidential clients.   | client credentials encoded in Base64 | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
 
 <br />
@@ -25,12 +25,12 @@ URL-encoded form parameters
 | Name   | Required  | Description | Type       | Values     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
 | grant_type   | yes       | The OAuth2 grant type.| String     |  authorization_code, password |
-| client_id   | yes       | The client identifier.| String     | client_id given on client registration |
-| client_secret   | no | The client secret. Client authentication is required for confidential clients. Client credentials can be either specified in the Authorization header or the request body. | String     | client_secret given on client registration |
+| client_id   | yes, if not specified in the Authorization header | The client identifier.| String     | client_id given on client registration |
+| client_secret   | yes, for confidential clients | The client secret. Specify _either_ in the Authorization header or the request body. Client authentication is required for confidential clients. | String     | client_secret given on client registration |
 
 <br />
 
-Authorization code grant specific parameters
+**Authorization code grant specific parameters**
 
 | Name   | Required  | Description | Type       | 
 | :----- | :-------- | :-----------| :--------- | 
@@ -39,13 +39,13 @@ Authorization code grant specific parameters
 
 <br />
 
-Password grant specific parameters
+**Password grant specific parameters**
 
 | Name   | Required  | Description | Type       | Example    |
 | :----- | :-------- | :-----------| :--------- | :-------- |
 | username   | yes   | username | String     |   |
 | password   | yes   | password | String     |   |
-| scope   | no   | The requested authorization scopes separated by space. If not specified, default scopes are assigned. | String     | username search  |
+| scope   | no   | The requested authorization scopes separated by space. If not specified, default scopes are assigned. | String     | search match_info |
 
 ## Examples
 
@@ -68,7 +68,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 curl -H 'Content-Type: application/x-www-form-urlencoded'     
      -d 'grant_type=password&client_id=fCBbQkA2YzIxYmY1Ng==&client_secret=
          Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV
-         &username=dory&password=pwd&scope=username' 
+         &username=dory&password=pwd&scope=search' 
      http://localhost:8089/api/oauth2/token
 </pre>
 
@@ -77,7 +77,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 <pre>
 {
     "access_token": "4dcf8784ccfd26fac9bdb82778fe60e2",
-    "scope": "username",
+    "scope": "search",
     "token_type": "Bearer",
     "expires_in": 259200
 }
