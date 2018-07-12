@@ -14,7 +14,7 @@ _Adds or deletes roles of active user-group members. Only user-group admins and 
 
 | Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with scheme: Api           | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
 
 **URL-encoded Form Parameters** 
