@@ -17,7 +17,7 @@ _Returns a token of type API used for authentication purposes. Further requests 
 ## Example
 **Request**
 <pre>
-curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" 
+curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
 http://localhost:8089/api/auth/apiToken
 </pre>
 
