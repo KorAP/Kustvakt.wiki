@@ -11,7 +11,7 @@ _Returns query result for the given query according to the other given parameter
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | no       | HTTP authentication with scheme: Bearer, Api | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) or OAuth2 access token| 
+| Authorization | no       | HTTP authentication with schemes: Bearer, Api | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) or OAuth2 access token| 
 
 <br />
 
