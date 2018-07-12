@@ -31,7 +31,7 @@ A JSON object with the following attributes:
 **Request with cURL**
 
 <pre>
-curl -H "Content-Type: application/json" 
+curl -H 'Content-Type: application/json' 
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
@@ -42,7 +42,7 @@ curl -H "Content-Type: application/json"
 **Request with Basic authentication (for testing only)**
 
 <pre>
-curl -H "Content-Type: application/json" 
+curl -H 'Content-Type: application/json' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
       -d '{"id": 5,"members": ["pearl, tad"]}'
       http://localhost:8089/api/group/member/invite
