@@ -11,7 +11,7 @@ _allows users to share their virtual corpora (VC) with a group of users. This se
 
 | Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | authentication scheme: Bearer, Api           | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with custom scheme: Api           | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
 
 <br />
