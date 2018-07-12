@@ -13,7 +13,7 @@ _Kalamar as the web user interface of KorAP provides the authorization endpoint 
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | authentication scheme: Api        | [authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
+| Authorization | yes       | HTTP Authentication with custom authentication scheme: Api        | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
 
 <br />
@@ -24,10 +24,10 @@ URL-encoded form parameters
 
 | Name   | Required  | Description | Type       | Example     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
-| response_type   | yes       | The requested type of response. Only code is supported. | String     |  code |
-| client_id   | yes       | The client identifier.| String     |  |
-| client_secret   | _no_, for public clients <br /> _yes_, for confidential clients | The client secret.| String     |  |
-| redirect_uri   | _no_, if it has been registered <br /> _yes_, otherwise       | The callback uri where the authorization code will be sent. It must be identical to the redirect uri registered on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration). | String     |  |
+| response_type   | yes       | The requested type of response. Only _code_ is supported. | String     |  code |
+| client_id   | yes       | The client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |  |
+| client_secret   | yes, for confidential clients | The client secret obtained on client registration.| String     |  |
+| redirect_uri   | no, if it has been registered | The callback uri where the authorization code will be sent. It must be identical to the redirect uri registered on client registration. | String     |  |
 | scope   | no       | The requested authorization scopes separated by space. If not specified, default scopes are assigned. | String     | username, email  |
 | state   | no, recommended | Any string value encoded in Base64 used to store specific data and/or prevent Cross-Site Request Forgery (CSRF) attacks. It will be returned unmodified and should be verified at the client side. | String     |  |
 
