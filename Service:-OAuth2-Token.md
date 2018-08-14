@@ -1,4 +1,4 @@
-_returns a JSON object containing an access token, token type and token expiration in seconds._
+_returns a JSON object containing an access token, a refresh token, the token type and the token expiration in seconds._
 
 _This service supports authorization code grant (exchanging authorization code with an access token, see [authorization code service](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)) and password grant. Password grant is only allowed for trusted clients, e.g. Kalamar._
 
