@@ -28,7 +28,7 @@ curl -d 'client_id=io8MvuTN3reflIaESwe5tGd&token=mPUkiQ86cT1YeblMqjr9'
 **Revoking a refresh token of a confidential client**
 
 <pre>
-curl -d 'client_id=YMirwQ-beCp5vRxiw4yH&token=Q4lxNrApch72FUwhO&token_type=refresh_token'
+curl -d 'client_id=YMirwQ-beCp5Rxiw4yH&token=Q4lxNpch72FUwhO&token_type=refresh_token'
      http://localhost:8089/api/oauth2/revoke
 </pre>
 
