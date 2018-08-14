@@ -1,4 +1,4 @@
-_removes an OAuth2 Client from the registry. Deregistration requires client-owner authentication and additionally the client itself to authenticate for confidential clients._
+_removes an OAuth2 Client from the registry. Moreover, all access tokens, refresh tokens and authorization codes associated with the client are revoked. Deregistration requires client-owner authentication and additionally the client itself to authenticate for confidential clients._
 
 **Available in:** full version
 
