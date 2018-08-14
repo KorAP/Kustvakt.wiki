@@ -24,9 +24,7 @@ _removes an OAuth2 Client from the registry. Moreover, all access tokens, refres
 
 <br />
 
-**Request body** 
-
-A JSON object with the following attributes:
+**Form parameters** 
 
 | Name   | Required  | Description | Type       |
 | :----- | :-------- | :-----------| :--------- |
