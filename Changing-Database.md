@@ -17,7 +17,8 @@ Customize the ```jdbc.url```, ```jdbc.username```  and ```jdbc.password``` value
 <pre>
 jdbc.database=mysql
 jdbc.driverClassName=com.mysql.jdbc.Driver
-jdbc.url=jdbc:mysql://[hostname]:[port]/[database-name]?autoReconnect=true&useLegacyDatetimeCode=false
+jdbc.url=jdbc:mysql://[hostname]:[port]/[database-name]?autoReconnect=true&useSSL=false
+&useLegacyDatetimeCode=false&serverTimezone=UTC
 jdbc.username=username
 jdbc.password=password
 jdbc.schemaPath=db.new-mysql, db.predefined
@@ -28,7 +29,7 @@ includes test data defined in ```full/src/main/resources/db/insert```
 and some user roles defined in ```full/src/main/resources/db/predefined```. You can omit the test data by removing
  ```db.insert```.
 
-You would probably like to git ignore this file to prevent pushing the database password to github.
+You should git ignore this file to prevent pushing the database password to github.
 
 ## Customizing Spring XML configuration
 
