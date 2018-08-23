@@ -17,8 +17,8 @@ Customize the ```jdbc.url```, ```jdbc.username```  and ```jdbc.password``` value
 <pre>
 jdbc.database=mysql
 jdbc.driverClassName=com.mysql.jdbc.Driver
-jdbc.url=jdbc:mysql://[hostname]:[port]/[database-name]?autoReconnect=true&useSSL=false
-&useLegacyDatetimeCode=false&serverTimezone=UTC
+jdbc.url=jdbc:mysql://[hostname]:[port]/[database-name]?autoReconnect=true
+&useSSL=false&useLegacyDatetimeCode=false&serverTimezone=UTC
 jdbc.username=username
 jdbc.password=password
 jdbc.schemaPath=db.new-mysql, db.predefined
