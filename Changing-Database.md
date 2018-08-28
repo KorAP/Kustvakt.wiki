@@ -38,7 +38,7 @@ You should ```git ignore``` this file to prevent pushing database password to gi
 
 Open ```full/src/main/resource/default-config.xml```.
 
-Search for the Spring bean with id "flyway".
+Search for all occurrences of ```property name="dataSource"```, for instance in
 
 <pre>
 &lt;bean id="flyway" class="org.flywaydb.core.Flyway" init-method="migrate"/&gt;
@@ -48,10 +48,11 @@ Search for the Spring bean with id "flyway".
 &lt;/bean>
 </pre>
 
-Change the ```ref``` attribute in ```dataSource``` property to refer to the Spring bean with id ```c3p0DataSource```.
+Change the ```ref``` attribute in ```dataSource``` property to refer to the Spring bean with id ```c3p0DataSource``` for all occurrences.
 <pre>
 &lt;property name="dataSource" ref="c3p0DataSource" /&gt;
 </pre>
+
 
 While running ```KustvaktServer``` or ```Kustvakt-full-[version].jar```,
 MySQL tables will be created from the SQL files in 
