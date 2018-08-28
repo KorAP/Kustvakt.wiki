@@ -17,19 +17,22 @@ Customize the ```jdbc.url```, ```jdbc.username```  and ```jdbc.password``` value
 <pre>
 jdbc.database=mysql
 jdbc.driverClassName=com.mysql.jdbc.Driver
-jdbc.url=jdbc:mysql://[hostname]:[port]/[database-name]?autoReconnect=true
-&useSSL=false&useLegacyDatetimeCode=false&serverTimezone=UTC
+jdbc.url=jdbc:mysql://[hostname]:[port]/[database-name]?useSSL=false&useLegacyDatetimeCode=false&serverTimezone=UTC
 jdbc.username=username
 jdbc.password=password
 jdbc.schemaPath=db.new-mysql, db.predefined
 </pre>
 
-The default setting for ```jdbc.schemaPath```
-includes test data defined in ```full/src/main/resources/db/insert```
+```jdbc.schemaPath``` is used for database migration using Flyway and it corresponds to [Flyway locations option](https://flywaydb.org/documentation/commandline/migrate#locations). By default, the paths are interpreted as classpaths. To point to external directories, use the prefix ```filesystem```, for instance ```filesystem:sql```.
+
+The values of ```jdbc.schemaPath``` may have been set to
+include test data defined in ```full/src/main/resources/db/insert```
 and some user roles defined in ```full/src/main/resources/db/predefined```. You can omit the test data by removing
  ```db.insert```.
 
-You should git ignore this file to prevent pushing the database password to github.
+
+
+You should ```git ignore``` this file to prevent pushing database password to github.
 
 ## Customizing Spring XML configuration
 
@@ -45,9 +48,9 @@ Search for the Spring bean with id "flyway".
 &lt;/bean>
 </pre>
 
-Change the ```ref``` attribute in ```dataSource``` property to refer to the Spring bean with id "dataSource".
+Change the ```ref``` attribute in ```dataSource``` property to refer to the Spring bean with id ```c3p0DataSource```.
 <pre>
-&lt;property name="dataSource" ref="dataSource" /&gt;
+&lt;property name="dataSource" ref="c3p0DataSource" /&gt;
 </pre>
 
 While running ```KustvaktServer``` or ```Kustvakt-full-[version].jar```,
