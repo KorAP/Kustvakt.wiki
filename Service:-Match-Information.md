@@ -33,7 +33,7 @@ _Returns annotation data of a specified match_
 | :----- | :-------- | :-----------| :--------- | :-------- |
 | foundry | yes      | a list of foundries of the match | String, List&lt;String&gt; | match all available foundries, e.g. <br> foundry=tt <br> foundry=corenlp&foundry=tt|
 | layer   | no       | a list of layers of the match| String, List&lt;String&gt;   | e.g. layer=p <br> layer=p&layer=l |
-| span    | no       | determiner to retrieve with spans or not| bBoolean     | default: false |
+| span    | no       | determiner to retrieve with spans or not| Boolean     | default: false |
 
 
 ## Examples
@@ -48,7 +48,7 @@ http://localhost:8089/api/corpus/GOE/AGA/01784/p4145-4146/matchInfo?foundry=open
 </pre>
 
 **Response**
-<pre>
+```json
 {
     "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
     "meta": {"version": "Krill-0.55.9"},
@@ -66,30 +66,30 @@ http://localhost:8089/api/corpus/GOE/AGA/01784/p4145-4146/matchInfo?foundry=open
     "startMore": false,
     "endMore": false,
     "license": "CC-BY-SA",
-    "snippet": "&lt;span class=\"context-left\"&gt;&lt;\/span&gt;&lt;span class=
-       \"match\"&gt;&lt;span title=\"opennlp/p:PPER\"&gt;es&lt;\/span&gt; &lt;span 
-        title=\"opennlp/p:VAFIN\"&gt;war&lt;\/span&gt; &lt;span title=\"opennlp/p:ART\"&gt;
-        ein&lt;\/span&gt; &lt;span title=\"opennlp/p:ADJA\"&gt;ärgerlicher&lt;\/span&gt; 
-        &lt;span title=\"opennlp/p:NN\"&gt;Anblick&lt;\/span&gt;; &lt;span title=
-        \"opennlp/p:ART\"&gt;die&lt;\/span&gt; &lt;span title=\"opennlp/p:NN\"&gt;Fallbrücke
-        &lt;\/span&gt; &lt;span title=\"opennlp/p:VVFIN\"&gt;reichte&lt;\/span&gt; 
-        &lt;span title=\"opennlp/p:PTKNEG\"&gt;nicht&lt;\/span&gt; &lt;span title=
-        \"opennlp/p:APPR\"&gt;bis&lt;\/span&gt; &lt;span title=\"opennlp/p:APPRART\"&gt;
-        ans&lt;\/span&gt; &lt;span title=\"opennlp/p:ADJA\"&gt;trockene&lt;\/span&gt; 
-        &lt;span title=\"opennlp/p:NN\"&gt;Land&lt;\/span&gt;, &lt;span title=
-        \"opennlp/p:ART\"&gt;die&lt;\/span&gt; &lt;span title=\"opennlp/p:ADJA\"&gt;
-        kleine&lt;\/span&gt; &lt;span title=\"opennlp/p:NN\"&gt;Garnison&lt;\/span&gt; 
-        &lt;span title=\"opennlp/p:VVFIN\"&gt;mußte&lt;\/span&gt; &lt;span title=
-        \"opennlp/p:PROAV\"&gt;daher&lt;\/span&gt; &lt;span title=\"opennlp/p:ADV\"&gt;
-        erst&lt;\/span&gt; &lt;span title=\"opennlp/p:APPRART\"&gt;durchs&lt;\/span&gt; 
-        &lt;mark&gt;&lt;span title=\"opennlp/p:NN\"&gt;Wasser&lt;\/span&gt;&lt;\/mark&gt; 
-        &lt;span title=\"opennlp/p:VVFIN\"&gt;waten&lt;\/span&gt;, &lt;span title=
-        \"opennlp/p:KOUS\"&gt;bis&lt;\/span&gt; &lt;span title=\"opennlp/p:PPER\"&gt;sie
-        &lt;\/span&gt; &lt;span title=\"opennlp/p:ART\"&gt;den&lt;\/span&gt; &lt;span 
-        title=\"opennlp/p:NN\"&gt;Kreis&lt;\/span&gt; &lt;span title=\"opennlp/p:PPOSAT\"
-        &gt;ihrer&lt;\/span&gt; &lt;span title=\"opennlp/p:NN\"&gt;Gegner&lt;\/span&gt; 
-        &lt;span title=\"opennlp/p:VVFIN\"&gt;erreichten&lt;\/span&gt;&lt;\/span&gt;
-        &lt;span class=\"context-right\"&gt;&lt;\/span&gt;",
+    "snippet": "<span class=\"context-left\"><\/span><span class=
+       \"match\"><span title=\"opennlp/p:PPER\">es<\/span> <span 
+        title=\"opennlp/p:VAFIN\">war<\/span> <span title=\"opennlp/p:ART\">
+        ein<\/span> <span title=\"opennlp/p:ADJA\">ärgerlicher<\/span> 
+        <span title=\"opennlp/p:NN\">Anblick<\/span>; <span title=
+        \"opennlp/p:ART\">die<\/span> <span title=\"opennlp/p:NN\">Fallbrücke
+        <\/span> <span title=\"opennlp/p:VVFIN\">reichte<\/span> 
+        <span title=\"opennlp/p:PTKNEG\">nicht<\/span> <span title=
+        \"opennlp/p:APPR\">bis<\/span> <span title=\"opennlp/p:APPRART\">
+        ans<\/span> <span title=\"opennlp/p:ADJA\">trockene<\/span> 
+        <span title=\"opennlp/p:NN\">Land<\/span>, <span title=
+        \"opennlp/p:ART\">die<\/span> <span title=\"opennlp/p:ADJA\">
+        kleine<\/span> <span title=\"opennlp/p:NN\">Garnison<\/span> 
+        <span title=\"opennlp/p:VVFIN\">mußte<\/span> <span title=
+        \"opennlp/p:PROAV\">daher<\/span> <span title=\"opennlp/p:ADV\">
+        erst<\/span> <span title=\"opennlp/p:APPRART\">durchs<\/span> 
+        <mark><span title=\"opennlp/p:NN\">Wasser<\/span><\/mark> 
+        <span title=\"opennlp/p:VVFIN\">waten<\/span>, <span title=
+        \"opennlp/p:KOUS\">bis<\/span> <span title=\"opennlp/p:PPER\">sie
+        <\/span> <span title=\"opennlp/p:ART\">den<\/span> <span 
+        title=\"opennlp/p:NN\">Kreis<\/span> <span title=\"opennlp/p:PPOSAT\"
+        >ihrer<\/span> <span title=\"opennlp/p:NN\">Gegner<\/span> 
+        <span title=\"opennlp/p:VVFIN\">erreichten<\/span><\/span>
+        <span class=\"context-right\"><\/span>",
     "matchID": "match-GOE/AGA/01784-p4125-4154",
     "pubDate": "1982",
     "context": {
@@ -103,4 +103,4 @@ http://localhost:8089/api/corpus/GOE/AGA/01784/p4145-4146/matchInfo?foundry=open
         ]
     }
 }
-</pre>
+```
