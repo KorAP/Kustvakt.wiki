@@ -22,7 +22,7 @@ _Returns query result for the given query according to the other given parameter
 | q      | yes       | search query| String     | depends on ql |
 | ql     | yes       | query language| String   | poliqarp, cosmas2, annis, cql, fcsql |
 | v      | no        | query language version number| String     |1.1 or 1.2, default: 1.2 (only applicable for CQL) |
-| context| no        | result context| String     | “sentence”, “paragraph”, context-pattern: “&lt;nr&gt;-&lt;type&gt;,&lt;nr&gt;-&lt;type&gt;”, where type can be “t” for tokens and “c” for characters - the number defining the number of type in left context (left of the comma) and right context (right of the comma)|
+| context| no        | result context| String     | "sentence", "paragraph", pattern: "number-type,number-type", where type can be "token" or "char", and number defines the number of occurrences in left context (left of the comma) and right context (right of the comma), e.g. "3-token,3-token"|
 | count  | no       | page length| Integer     | e.g. 25, 50, 100 |
 | offset | no       | startindex parameter for paging| Integer     | default: 0 |
 | page   | no       | startPage parameter for paging (if together with startIndex, startIndex will be used)| Integer     | default: 1 |
