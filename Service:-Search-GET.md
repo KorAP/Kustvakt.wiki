@@ -22,13 +22,13 @@ _Returns query result for the given query according to the other given parameter
 | q      | yes       | search query| String     | depends on ql |
 | ql     | yes       | query language| String   | poliqarp, cosmas2, annis, cql, fcsql |
 | v      | no        | query language version number| String     |1.1 or 1.2, default: 1.2 (only applicable for CQL) |
-| context| no        | result context| String     | "sentence", "paragraph", pattern: "number-type,number-type", where type can be "token" or "char", and number defines the number of occurrences in left context (left of the comma) and right context (right of the comma), e.g. "3-token,3-token"|
+| context| no        | result context| String     | sentence <br/> paragraph <br/> [number]-[type],[number]-[type] <br/>    where type can be _token_ or _char_, and number defines the number of occurrences in left context (left of the comma) and right context (right of the comma), e.g. 3-token,3-token|
 | count  | no       | page length| Integer     | e.g. 25, 50, 100 |
 | offset | no       | startindex parameter for paging| Integer     | default: 0 |
 | page   | no       | startPage parameter for paging (if together with startIndex, startIndex will be used)| Integer     | default: 1 |
 | cq     | no       | corpus query defining a collection of texts in which the search should be done| String     | e.g. corpusSigle=GOE & creationDate since 1820|
 | cutoff | no       | true to limit search results to one page only, false otherwise| Boolean    | default: false |
-| fields | no      | the specified metadata fields names are to be included in the results | String | multiple fields are separated by comma e.g author,textClass |
+| fields | no      | only the specified metadata fields names are to be included in the results | String | multiple fields are separated by comma e.g author,textClass |
 
 ## Examples
 
@@ -51,7 +51,7 @@ odkTVb3YEKDyJQbdz4nw8CRxod' 'http://localhost:8089/api/search?q=Wasser&ql=poliqa
     "meta": {
         "count": 25,
         "startIndex": 0,
-        "timeout": 120000,
+        "timeout": 10000,
         "context": {
             "left": [
                 "token",
@@ -63,32 +63,33 @@ odkTVb3YEKDyJQbdz4nw8CRxod' 'http://localhost:8089/api/search?q=Wasser&ql=poliqa
             ]
         },
         "fields": [
-            "pubDate",
-            "subTitle",
-            "author",
-            "pubPlace",
-            "title",
             "textSigle",
-            "UID",
-            "ID",
-            "layerInfos",
-            "corpusSigle",
+            "author",
             "docSigle",
+            "availability",
+            "title",
+            "pubDate",
+            "UID",
             "corpusID",
             "textClass",
-            "availability"
+            "subTitle",
+            "layerInfos",
+            "ID",
+            "pubPlace",
+            "corpusSigle"
         ],
-        "version": "0.55.9",
-        "benchmark": "0.420108313 s",
-        "totalResults": 188,
+        "version": "0.58.3",
+        "benchmark": "76.44206299999999 ms",
+        "totalResults": 29,
         "serialQuery": "tokens:s:Wasser",
         "itemsPerPage": 25
     },
     "query": {
+        "@type": "koral:token",
         "wrap": {
             "@type": "koral:term",
-            "layer": "orth",
             "match": "match:eq",
+            "layer": "orth",
             "key": "Wasser",
             "foundry": "opennlp",
             "rewrites": [{
@@ -97,39 +98,43 @@ odkTVb3YEKDyJQbdz4nw8CRxod' 'http://localhost:8089/api/search?q=Wasser&ql=poliqa
                 "operation": "operation:injection",
                 "scope": "foundry"
             }]
-        },
-        "@type": "koral:token",
-        "idn": "Wasser_0",
+        }
+    },
+    "collection": {
+        "@type": "koral:doc",
+        "match": "match:eq",
+        "type": "type:regex",
+        "value": "CC-BY.*",
+        "key": "availability",
         "rewrites": [{
             "@type": "koral:rewrite",
             "src": "Kustvakt",
-            "operation": "operation:injection",
-            "scope": "idn"
+            "operation": "operation:insertion",
+            "scope": "availability(FREE)"
         }]
     },
     "matches": [
         {
             "field": "tokens",
             "pubPlace": "München",
-            "textSigle": "GOE/AGI/00000",
-            "docSigle": "GOE/AGI",
+            "textSigle": "GOE/AGA/01784",
+            "docSigle": "GOE/AGA",
             "corpusSigle": "GOE",
-            "title": "Italienische Reise",
-            "subTitle": "Auch ich in Arkadien!",
+            "title": "Belagerung von Mainz",
             "author": "Goethe, Johann Wolfgang von",
-            "availability": "ACA-NC",
+            "availability": "CC-BY-SA",
             "layerInfos": "corenlp/c=spans corenlp/p=tokens corenlp/s=spans 
-                dereko/s=spans malt/d=rels marmot/m=tokens marmot/p=tokens 
-                opennlp/p=tokens opennlp/s=spans tt/l=tokens tt/p=tokens",
+              dereko/s=spans malt/d=rels marmot/m=tokens marmot/p=tokens 
+              opennlp/p=tokens opennlp/s=spans tt/l=tokens tt/p=tokens",
             "startMore": true,
             "endMore": true,
-            "license": "ACA-NC",
-            "snippet": "&lt;span class=\"context-left\"&gt;&lt;span class=\"more\"&gt;
-                &lt;\/span&gt;Tirschenreuth steigt das Land noch. die &lt;\/span&gt;
-                &lt;span class=\"match\"&gt;&lt;mark&gt;Wasser&lt;\/mark&gt;&lt;\/span&gt;&lt;span 
-                class=\"context-right\"&gt; fließen einem entgegen, nach der 
-                Eger&lt;span class=\"more\"&gt;&lt;\/span&gt;&lt;\/span&gt;",
-            "matchID": "match-GOE/AGI/00000-p234-235",
+            "license": "CC-BY-SA",
+            "snippet": "&lt;span class=\"context-left\">&lt;span class=\"more\">
+              &lt;\/span>feuerte unausgesetzt in Prellschüssen auf dem &lt;\/span>
+              &lt;span class=\"match\">&lt;mark>Wasser&lt;\/mark>&lt;\/span>&lt;span class=
+              \"context-right\">; für mich ein ganz neues Schauspiel&lt;span 
+              class=\"more\">&lt;\/span>&lt;\/span>",
+            "matchID": "match-GOE/AGA/01784-p3819-3820",
             "pubDate": "1982",
             "UID": 0
         }    
