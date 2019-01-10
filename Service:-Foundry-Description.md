@@ -22,44 +22,60 @@ JSON with the following attributes:
 <pre>
 curl -H "Content-Type: application/json" 
 "http://localhost:8089/api/annotation/description" 
---data '{"codes":["opennlp/*"], "language":"en" }'
+--data '{"codes":["mate/*"], "language":"en" }'
 </pre>
 
 **Response**
 <pre>
-[
-    {
-        "code": "opennlp",
-        "description": "OpenNLP",
-        "layers": [
-            {
-                "id": "p",
-                "description": "Part of speech",
-                "tags": {
-                    "ADJA": "Attributive Adjective",
-                    "ADV" : "Adverb",
-                    "ART" : "Determiner"
+[{
+    "code": "mate",
+    "description": "Mate",
+    "layers": [
+        {
+            "code": "m",
+            "description": "Morphology",
+            "keys": [                
+                {
+                    "code": "case",
+                    "description": "Case",
+                    "values": {
+                        "*": "Undefined",
+                        "acc": "Accusative",
+                        "dat": "Dative",
+                        "gen": "Genitive",
+                        "nom": "Nominative"
+                    }
+                },
+                {
+                    "code": "degree",
+                    "description": "Degree",
+                    "values": {
+                        "comp": "Comparative",
+                        "pos": "Positive",
+                        "sup": "Superative"
+                    }
+                }               
+            ]
+        },
+        {
+            "code": "p",
+            "description": "Part-of-Speech",
+            "keys": [                
+                {
+                    "code": "ADJA",
+                    "description": "Attributive Adjective"
+                },
+                {
+                    "code": "ADJD",
+                    "description": "Predicative Adjective"
+                },
+                {
+                    "code": "ADV",
+                    "description": "Adverb"
                 }
-            },
-            {
-                "id": "s",
-                "description": "Structure",
-                "tags": {
-                    "s": "Sentence",
-                    "p": "Paragraph"
-                }
-            }
-        ]
-    },
-    {
-        "id": "dereko",
-        "description": "DeReKo",
-        "layers": [{
-            "id": "s",
-            "description": "Structure",
-            "tags": {"s": "Sentence"}
-        }]
-    }
-]
+            ]
+        }
+    ]
+}]
 </pre>
 
