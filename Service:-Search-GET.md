@@ -46,7 +46,12 @@ odkTVb3YEKDyJQbdz4nw8CRxod' 'http://localhost:8089/api/search?q=Wasser&ql=poliqa
 
 **Response**
 
-*WARNING: The response format is experimental and may change without notice.*
+** WARNING: **
+
+* The _rewrites_ format is experimental and may change without any notice.</li>
+* The overall _response_ format is temporary and will be changed once it has been specified in the [KoralQuery documentation](http://korap.github.io/Koral/#response-type).</li>
+
+
 <pre>
 {
     "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
