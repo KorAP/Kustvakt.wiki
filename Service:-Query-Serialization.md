@@ -20,7 +20,7 @@ http://localhost:8089/api/query?q=[orth=Wasser]&ql=poliqarp&
 
 **Response**
 
-*WARNING: Response is experimental and may change without notice.*
+*WARNING: The response format is experimental and may change without any notice.*
 <pre>
 {
     "@context": "http://korap.ids-mannheim.de/ns/koral/0.3/context.jsonld",
