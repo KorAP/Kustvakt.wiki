@@ -45,6 +45,8 @@ odkTVb3YEKDyJQbdz4nw8CRxod' 'http://localhost:8089/api/search?q=Wasser&ql=poliqa
 </pre>
 
 **Response**
+
+*WARNING: Responses are produced by [Krill](https://github.com/KorAP/Krill) and the format is instable (may change in the future).*
 <pre>
 {
     "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
