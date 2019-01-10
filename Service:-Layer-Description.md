@@ -1,6 +1,6 @@
 _Returns descriptions of all supported annotation layers._
 
-**Available in:** full version
+**Available in:** lite and full version
 
 **Method:** GET
 
