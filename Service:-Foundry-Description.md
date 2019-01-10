@@ -1,6 +1,6 @@
 _Returns descriptions of all foundries._
 
-**Available in:** full version
+**Available in:** lite and full version
 
 **Method:** POST
 
