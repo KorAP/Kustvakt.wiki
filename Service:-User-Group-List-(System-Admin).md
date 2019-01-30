@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Lists user-groups by username and user-group status. This service is limited only for system management purposes and only allowed for system admins. If username is not specified, lists user-groups of all users. If status is not specified, lists user-groups of all statuses._
 
 **Available in:** full version
