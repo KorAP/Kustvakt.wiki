@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Creates a user group. The creator of a user group is automatically granted USER_GROUP_ADMIN and VC_ACCESS_ADMIN roles. If mailing is enabled (see [mail setting](https://github.com/KorAP/Kustvakt/wiki/Mail-Setting#enabling-mail)), email invitations to join the group are sent to the users listed as members. Membership status PENDING is assigned to these users._
 
 **Available in:** full version
@@ -24,7 +26,7 @@ A JSON object with the following attributes:
 | Name          | Required  | Description           | Type      | 
 | :------------ | :-------- | :-------------------- | :-------- |
 | name          | yes       | user group name       | String    |          |
-| members       | yes       | a list usernames to be invited as group members | String[] |
+| members       | yes       | a list of usernames to be invited as group members | String[] |
 
 ## Examples
 
