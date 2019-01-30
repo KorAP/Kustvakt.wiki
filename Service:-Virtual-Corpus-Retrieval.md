@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _returns a virtual corpus with the specified id._
 
 **Available in:** full version
