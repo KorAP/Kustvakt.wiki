@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Returns statistics of a virtual corpus defined by a corpus query. If no corpus query is given, returns statistics of the whole corpus index._
 
 **Available in:** lite and full version
