@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Invites users as members of a user-group. Only user-group admins and system admins are allowed. If mailing is enabled (see [mail setting](https://github.com/KorAP/Kustvakt/wiki/Mail-Setting#enabling-mail)), email invitations to join the group are sent to the users listed as members. Membership status PENDING is assigned to these users._
 
 **Available in:** full version
