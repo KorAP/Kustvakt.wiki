@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _allows users to share their virtual corpora (VC) with a group of users. This service is only available for group members with VC-access (VCA) admin rights._
 
 **Available in:** full version
