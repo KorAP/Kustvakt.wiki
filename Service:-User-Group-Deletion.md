@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Deletes a user group of a user. Only group owners and system admins can delete user-groups._
 
 **Available in:** full version
