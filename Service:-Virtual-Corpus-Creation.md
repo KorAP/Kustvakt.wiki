@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Creates a virtual corpus (VC) based on the given JSON. This service allows creating and publishing a VC at the same time by setting the virtual corpus type with value PUBLISHED._
 
 **Available in:** full version
