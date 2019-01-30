@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Deletes a user-group member. Only user-group admins of a group are allowed to delete members of that group. Group owner cannot be deleted._
 
 **Available in:** full version
