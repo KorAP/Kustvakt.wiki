@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Lists virtual corpora by creator and type. This service is limited for system admins. If type is not specified, retrieves virtual corpora of all types. If createdBy is not specified, retrieves virtual corpora of all users._
 
 **Available in:** full version
