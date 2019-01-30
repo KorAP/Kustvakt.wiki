@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _deletes a virtual corpus access (VCA). This service is only available to VCA admins._
 
 **Available in:** full version
