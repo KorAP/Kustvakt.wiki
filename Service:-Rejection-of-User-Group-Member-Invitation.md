@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Sends a rejection to join a user group._
 
 **Available in:** full version
