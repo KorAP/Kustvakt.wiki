@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Adds or deletes roles of active user-group members. Only user-group admins and system admins are allowed._
 
 **Available in:** full version
