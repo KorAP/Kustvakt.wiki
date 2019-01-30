@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Lists all virtual corpora created by a user._
 
 **Available in:** full version
