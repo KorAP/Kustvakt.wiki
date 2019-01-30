@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Edits an existing virtual corpus (VC) based on the given JSON. VC owner/creator can publish a VC and withdraw a VC from publication by setting the virtual corpus type value._
 
 **Available in:** full version
