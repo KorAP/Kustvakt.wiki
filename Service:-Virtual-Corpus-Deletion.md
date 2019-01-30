@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Deletes a virtual corpus of a user._
 
 **Available in:** full version
