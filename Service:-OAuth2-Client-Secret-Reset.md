@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _resets the client secret of a client. Reseting client secret does not revokes any tokens. Client owner and client authentication are required._
 
 **Available in:** full version
