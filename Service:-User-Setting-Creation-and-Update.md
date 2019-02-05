@@ -10,6 +10,14 @@ _Creates or updates user settings describing user preferences for various defaul
 
 ## Parameters
 
+**Path parameters**
+
+| name | required | description | type | example | 
+| :--- | :------- | :---------- | :--- | :------ | 
+| root | yes | the service root URI | String | `http://localhost:8089/api` | 
+| api-version | yes | the version of the API | String | v1.0 | 
+| username | yes | the username must be the same as the authenticated username | String |  | 
+
 **Header Parameters**
 
 | Name          | Required  | Description | Value     |
