@@ -14,7 +14,7 @@ _Creates or updates user settings describing user preferences for various defaul
 
 | Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with custom scheme: Api           | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with schemes: Api, Bearer          | user authentication token:  [Api token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token), [OAuth2 access token](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token) (Bearer) | 
 | Content-Type  | yes       | content type of the input data | application/json|
 
 **Request body** 
