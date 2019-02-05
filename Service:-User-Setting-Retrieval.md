@@ -15,7 +15,6 @@ _Retrieves settings of a user. User settings contains user preferences for vario
 | Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | HTTP authentication with schemes: Api, Bearer          | user authentication token:  [Api token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token), [OAuth2 access token](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token) (Bearer) | 
-| Content-Type  | yes       | content type of the input data | application/json|
 
 ## Examples
 
