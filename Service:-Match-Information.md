@@ -17,7 +17,7 @@ _Returns annotation data of a specified match_
 | corpusId | yes | corpus id | String | GOE | 
 | docId | yes | document id | String | AGA | 
 | textId | yes | text id | String | 01784 | 
-| matchId | yes | match id | String | p4145-4146 | 
+| matchId | yes | match id describes the location of a match/hit in a text. | String | p4145-4146 | 
 
 <br />
 
