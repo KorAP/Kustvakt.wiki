@@ -34,7 +34,3 @@ curl -v -X DELETE
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo'     
       http://localhost:8089/api/v1.0/~dory/setting/pos-foundry
 </pre>
-
-
-
-
