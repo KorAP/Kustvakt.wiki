@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Deletes a user setting entry of a user and a given key._
 
 **Available in:** full version
