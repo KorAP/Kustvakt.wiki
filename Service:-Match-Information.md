@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Returns annotation data of a specified match_
 
 **Available in:** lite and full version
