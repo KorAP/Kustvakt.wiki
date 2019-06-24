@@ -27,7 +27,7 @@ URL-encoded form parameters
 | Name   | Required  | Description | Type       | Values     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
 | grant_type   | yes       | The OAuth2 grant type.| String     |  authorization_code, password, refresh_token |
-| client_id   | yes, if not specified in the Authorization header | The client identifier.| String     | client_id given on client registration |
+| client_id   | yes | The client identifier.| String     | client_id given on client registration |
 | client_secret   | yes, for confidential clients | The client secret. Specify _either_ in the Authorization header or the request body. Client authentication is required for confidential clients. | String     | client_secret given on client registration |
 
 <br />
