@@ -55,7 +55,7 @@ URL-encoded form parameters
 
 | Name   | Required  | Description | Type       | Example    |
 | :----- | :-------- | :-----------| :--------- | :-------- |
-| refresh_token   | yes   | username | String     |   |
+| refresh_token   | yes   | The refresh token string. | String     |   |
 | scope   | no   | The requested authorization scopes separated by space. If not specified, the scopes of the latest access token are assigned. | String     | search match_info |
 
 ## Examples
