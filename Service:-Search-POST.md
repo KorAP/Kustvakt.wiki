@@ -14,7 +14,7 @@ see [Search GET](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET#para
 
 **Request body** 
 
-query in JSON (see [Search GET](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET#parameters) query parameters)
+KoralQuery (see [documentation](http://korap.github.io/Koral/) and [Query Serialization example](https://github.com/KorAP/Kustvakt/wiki/Service:-Query-Serialization))
 
 ## Examples
 
