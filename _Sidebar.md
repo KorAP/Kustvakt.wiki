@@ -16,7 +16,7 @@
 
 ## Search services
 
-* [Search GET](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
+* [Search](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
 * [Match information](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-Information)
 
 ## User group services 
