@@ -1,3 +1,5 @@
+### ** WARNING: This service is disabled and not maintained anymore.
+
 _Returns query result for the given JSON query._
 
 **Available in:** lite and full version
