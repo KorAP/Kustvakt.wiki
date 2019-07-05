@@ -17,9 +17,7 @@
 ## Search services
 
 * [Search GET](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
-* [Search POST](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-POST)
 * [Match information](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-Information)
-* [Query serialization](https://github.com/KorAP/Kustvakt/wiki/Service:-Query-Serialization)
 
 ## User group services 
 
