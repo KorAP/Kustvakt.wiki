@@ -6,20 +6,26 @@ _Returns statistics of a virtual corpus defined by a corpus query. If no corpus 
 
 **Method:** GET
 
-**Service URL:** _root/statistics_
+**Service URL:** _root/{version}/statistics_
 
 ## Parameters
+**Path Parameter**
+
+| Name   | Required  | Description | Type       | Example     |
+| :----- | :-------- | :-----------| :--------- | :-------- |
+| version | no       | API version to use. If no version is specified, any request is redirected to the API with latest version. | String     | v1.0 |
+
 **Query Parameter**
 
 | Name   | Required  | Description | Type       | Example     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
-| corpusQuery     | no       | a corpus query defining a virtual corpus. If not given, statistics of the whole corpus index will be returned. | String     | corpusSigle=GOE |
+| cq     | no       | a URL-encoded corpus query defining a virtual corpus. If not given, statistics of the whole corpus index will be returned. | String     | corpusSigle%3DGOE |
 
 ## Examples
 
 **Request**
 <pre>
-http://localhost:8089/api/statistics?corpusQuery=corpusSigle=GOE
+http://localhost:8089/api/v1.0/statistics?cq=corpusSigle%3DGOE
 </pre>
 
 **Response**
