@@ -2,7 +2,7 @@ _returns a JSON object containing an access token, a refresh token, the token ty
 
 _This service supports authorization code grant (exchanging authorization code with an access token, see [authorization code service](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)) and password grant. Password grant is only allowed for trusted clients, e.g. Kalamar._
 
-_When an access token is expired, a client may send a refresh token request to this service. All access tokens associated with the given refresh token will be revoked. Thus, at one point of time, only one access token per refresh token may be active. The refresh token can still be used until it expires or is revoked._
+_When an access token is expired, a client may send a refresh token request to this service. The refresh token and all access tokens associated with it will then be revoked. A new access token and a new refresh token will be issued._
 
 **Available in:** full version
 
