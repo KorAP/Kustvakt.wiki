@@ -29,8 +29,16 @@ _Returns query result for the given query according to the other given parameter
 | cq     | no       | corpus query defining a collection of texts in which the search should be done| String     | e.g. corpusSigle=GOE & creationDate since 1820|
 | cutoff | no       | true to limit search results to one page only, false otherwise| Boolean    | default: false |
 | fields | no      | only the specified metadata fields names are to be included in the results | String | multiple fields are separated by comma e.g author,textClass |
+| access-rewrite-disabled | no | determine if access rewrite should be disabled. If set true, searching within copyrighted data for unauthenticated users is allowed, but only the public metadata of the results (without text snippets) are included in the response. | boolean     | default = false |
 
 ## Examples
+
+### ** WARNING: **
+
+* The _rewrites_ format is experimental and may change without any notice.</li>
+* The overall _response_ format is temporary and will be changed once it has been specified in the [KoralQuery documentation](http://korap.github.io/Koral/#response-type).</li>
+
+
 
 **Request**
 <pre>
@@ -38,6 +46,7 @@ http://localhost:8089/api/search?q=Wasser&ql=poliqarp
 </pre>
 
 **Request with cURL and authentication token**
+
 <pre>
 curl -H 'Authorization: Bearer 9zJGaHfIY.aNesHjol36R4a2lsBp7KDnlaroIHSlaTIlntelsk
 QWLSjaFNsTZxiodCOgiAVKFxmH1bwmK5D2WCMUs9BV1cRGFK3df85jtlDXeNaNQF3zSL1c9zhSoRE:NvC
@@ -45,12 +54,6 @@ odkTVb3YEKDyJQbdz4nw8CRxod' 'http://localhost:8089/api/search?q=Wasser&ql=poliqa
 </pre>
 
 **Response**
-
-** WARNING: **
-
-* The _rewrites_ format is experimental and may change without any notice.</li>
-* The overall _response_ format is temporary and will be changed once it has been specified in the [KoralQuery documentation](http://korap.github.io/Koral/#response-type).</li>
-
 
 <pre>
 {
@@ -144,7 +147,134 @@ odkTVb3YEKDyJQbdz4nw8CRxod' 'http://localhost:8089/api/search?q=Wasser&ql=poliqa
             "matchID": "match-GOE/AGA/01784-p3819-3820",
             "pubDate": "1982",
             "UID": 0
-        }    
+        },
+        ... 
     ]
 }
 </pre>
+
+**Request public metadata only**
+
+<pre>
+http://localhost:8089/api/search?q=Monnemer&ql=poliqarp&fields=textSigle,
+title,availablility&access-rewrite-disabled=true
+</pre>
+
+**Response**
+
+<pre>
+{
+    "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
+    "meta": {
+        "count": 25,
+        "startIndex": 0,
+        "timeout": 90000,
+        "context": {
+            "left": [
+                "token",
+                6
+            ],
+            "right": [
+                "token",
+                6
+            ]
+        },
+        "fields": [
+            "textSigle",
+            "title",
+            "availability"
+        ],
+        "version": "0.58.6",
+        "benchmark": "2.468317367 s",
+        "totalResults": 540,
+        "serialQuery": "tokens:s:Monnemer",
+        "itemsPerPage": 25
+    },
+    "query": {
+        "@type": "koral:token",
+        "wrap": {
+            "@type": "koral:term",
+            "match": "match:eq",
+            "layer": "orth",
+            "key": "Monnemer",
+            "foundry": "opennlp",
+            "rewrites": [{
+                "@type": "koral:rewrite",
+                "src": "Kustvakt",
+                "operation": "operation:injection",
+                "scope": "foundry"
+            }]
+        }
+    },
+    "collection": {
+        "operands": [
+            {
+                "@type": "koral:doc",
+                "match": "match:eq",
+                "type": "type:regex",
+                "value": "CC-BY.*",
+                "key": "availability"
+            },
+            {
+                "operands": [
+                    {
+                        "@type": "koral:doc",
+                        "match": "match:eq",
+                        "type": "type:regex",
+                        "value": "ACA.*",
+                        "key": "availability"
+                    },
+                    {
+                        "operands": [
+                            {
+                                "@type": "koral:doc",
+                                "match": "match:eq",
+                                "type": "type:regex",
+                                "value": "QAO-NC",
+                                "key": "availability"
+                            },
+                            {
+                                "@type": "koral:doc",
+                                "match": "match:eq",
+                                "type": "type:regex",
+                                "value": "QAO.*",
+                                "key": "availability"
+                            }
+                        ],
+                        "@type": "koral:docGroup",
+                        "operation": "operation:or"
+                    }
+                ],
+                "@type": "koral:docGroup",
+                "operation": "operation:or"
+            }
+        ],
+        "@type": "koral:docGroup",
+        "operation": "operation:or",
+        "rewrites": [{
+            "@type": "koral:rewrite",
+            "src": "Kustvakt",
+            "operation": "operation:insertion",
+            "scope": "availability(ALL)"
+        }]
+    },
+    "matches": [
+         {
+            "matchID": "match-WUD17/H48/23706-p68254-68255",
+            "UID": 0,
+            "textSigle": "WUD17/H48/23706",
+            "availability": "CC-BY-SA",
+            "title": "Benutzer Diskussion:Hans50/Archiv"
+        },
+        {
+            "matchID": "match-DPA16/JUN/16996-p50-51",
+            "UID": 0,
+            "textSigle": "DPA16/JUN/16996",
+            "availability": "QAO-NC-LOC:ids",
+            "title": "6357"
+        },
+        ...
+    ]
+}
+</pre>
+ 
