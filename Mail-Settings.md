@@ -1,10 +1,12 @@
-Kustvakt supports email notification, for instance of membership invitations to a user-group.
+### ** WARNING: Mailing functions are experimental and may change without any notice.
+
+Kustvakt (full version only) supports email notification, for instance to notify users invited to join a user-group.
 The mail setting in Kustvakt is by default configured for using a mail server at localhost post 25. 
 You can setup such a mail server for example by using [Postfix](http://www.postfix.org/).
 
 ## Enabling Mail
 
-In kustvakt.conf or kustvakt-test.conf, set  
+The following properties must be specified in kustvakt.conf (or kusvakt-test.conf for testing).
 
 	mail.enabled = true
 	mail.sender = noreply@ids-mannheim.de
@@ -12,7 +14,7 @@ In kustvakt.conf or kustvakt-test.conf, set
 	mail.address.retrieval = test
 
 You can change ```mail.sender``` value to any email address (beware 
-of spam in your mail server configuration). 
+of spams in your mail server configuration). 
 
 ```mail.receiver``` is an email address used for testing. All mails are to be sent to this 
 email address. Change ```test``` to any username available in your system, 
