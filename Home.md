@@ -2,13 +2,28 @@ To install and run Kustvakt, please read the description in the [main page](http
 
 All Kustvakt web-services return responses in JSON. The services are listed on the menu on the left.
 
-**Root Service URL**
+### Root Service URL
+
+Kustvakt maintains API versioning by including the API version in the service URI. A root service URL with API version has the following format: 
+
 <pre>
-http://[host]:[port]/api/
+http://{host}:{port}/api/{version}
 </pre>
 
-**Default in kustvakt.conf:**
+**Default**
 <pre>
-http://localhost:8089/api/
+http://localhost:8089/api/v1.0
 </pre>
 
+Host, port and version can be defined in kustvakt.conf.
+
+**Example**
+<pre>
+server.port=8089
+server.host=localhost
+
+current.api.version = v1.0
+supported.api.version = v1.0 v0.1
+</pre>
+
+Kustvakt can support multiple API versions. In the config file, these versions must be separated by an empty space.
