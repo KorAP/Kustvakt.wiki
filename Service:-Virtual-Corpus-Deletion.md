@@ -21,7 +21,7 @@ _Deletes a virtual corpus of a user._
 
 | Name   | Required  | Description | Type       | 
 | :----- | :-------- | :-----------| :--------- |
-| vcCreator   | yes     | the username of the virtual corpus creator, must be the same as the authorized user| String     |
+| vcCreator   | yes     | the username of the virtual corpus creator, must be the same as the authenticated user| String     |
 | vcName   | yes     | the name of the virtual corpus| String     |
 
 ## Examples
