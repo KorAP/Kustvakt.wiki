@@ -27,6 +27,8 @@ _allows users to share their virtual corpora (VC) with a group of users. This se
 
 ## Examples
 
+Sharing marlin-vc to marlin-group
+
 **Request with cURL**
 
 <pre>
@@ -38,8 +40,6 @@ curl --request POST
 </pre>
 
 **Request with Basic authentication (for testing only)**
-
-Sharing marlin-vc to marlin-group
 
 <pre>
 curl --request POST 
