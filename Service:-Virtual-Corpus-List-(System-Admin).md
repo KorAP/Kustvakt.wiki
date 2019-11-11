@@ -48,7 +48,7 @@ curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ='
 <pre>
 [{
     "id": 2,
-    "name": "group VC",
+    "name": "group-vc",
     "type": "project",
     "status": "experimental",
     "description": "test vc",
