@@ -28,7 +28,7 @@ _This service allows creating and publishing a VC at the same time by setting th
 
 | Name          | Required  | Description           | Type      | Example     |
 | :------------ | :-------- | :-------------------- | :-------- |:----------- |
-| vcCreator     | yes       | username of the vc creator, must be the same as the authorized user or a system admin | String | dory | 
+| vcCreator     | yes       | username of the vc creator, must be the same as the authenticated user or a system admin | String | dory | 
 | vcName        | yes       | virtual corpus name consisting only of alphabets, underscores, dashes or fullstops  | String    | Goethe-VC   |
 
 **Request body** 
