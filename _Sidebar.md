@@ -34,9 +34,8 @@
 
 ## Virtual corpus services
 
-* [Virtual corpus creation](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
+* [Virtual corpus creation and update](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
 * [Virtual corpus deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Deletion)
-* [Virtual corpus edit](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Edit)
 * [Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List)
 * [Virtual corpus list (system admin)](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List-(System-Admin))
 * [Owner Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Owner-Virtual-Corpus-List)
