@@ -27,7 +27,7 @@ _Lists all virtual corpora available to a user._
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-      http://localhost:8089/api/vc/v1.0/dory
+      http://localhost:8089/api/v1.0/vc/dory
 </pre>
 
 **Request example with Basic authentication (for testing only)**
