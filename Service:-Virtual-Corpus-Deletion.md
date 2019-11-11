@@ -6,14 +6,14 @@ _Deletes a virtual corpus of a user._
 
 **Method:** DELETE
 
-**Service URL:** _root/vc/delete/{vcId}_
+**Service URL:** _root/vc/{vcCreator}/{vcName}_
 
 ## Parameters
 **Header Parameter**
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with scheme: Api           | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with scheme: Bearer, Api           | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) or OAuth2 access token | 
 
 <br />
 
@@ -21,7 +21,8 @@ _Deletes a virtual corpus of a user._
 
 | Name   | Required  | Description | Type       | 
 | :----- | :-------- | :-----------| :--------- |
-| vcId   | yes       | the id of the virtual corpus| Integer     |
+| vcCreator   | yes     | the username of the virtual corpus creator, must be the same as the authorized user| String     |
+| vcName   | yes     | the name of the virtual corpus| String     |
 
 ## Examples
 
@@ -31,5 +32,5 @@ curl --request DELETE
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     http://localhost:8089/api/vc/delete/12345
+     http://localhost:8089/api/vc/username/12345
 </pre>
