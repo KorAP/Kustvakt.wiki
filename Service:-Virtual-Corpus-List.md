@@ -44,7 +44,7 @@ curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA=='
 [
     {
         "id": 1,
-        "name": "dory VC",
+        "name": "dory-vc",
         "type": "private",
         "status": "experimental",
         "description": "test vc",
@@ -60,7 +60,7 @@ curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA=='
     },
     {
         "id": 2,
-        "name": "group VC",
+        "name": "group-vc",
         "type": "project",
         "status": "experimental",
         "description": "test vc",
@@ -76,7 +76,7 @@ curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA=='
     },
     {
         "id": 3,
-        "name": "system VC",
+        "name": "system-vc",
         "type": "predefined",
         "status": "experimental",
         "description": "test vc",
@@ -88,7 +88,7 @@ curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA=='
     },
     {
         "id": 4,
-        "name": "published VC",
+        "name": "published-vc",
         "type": "published",
         "status": "experimental",
         "description": "test vc",
