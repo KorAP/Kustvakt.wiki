@@ -29,10 +29,23 @@ URL-encoded form parameters
 **Request**
 
 <pre>
-curl --verbose 
-     -H 'Content-Type: application/x-www-form-urlencoded' 
+curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
      -d 'response_type=code&client_id=fCBbQkA2YzIxYmY1Ng==&client_secret=
          Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV' 
      http://localhost:8089/api/v1.0/oauth2/client/list
+</pre>
+
+**Response**
+<pre>
+[
+    {
+        "clientId": "9aHsGW6QflV13ixNpez",
+        "clientName": "R statistical computing tool"
+    },
+    {
+        "clientId": "8bIDtZnH6NvRkW2Fq",
+        "clientName": "EasyPDF Exporter"
+    }
+]
 </pre>
