@@ -13,6 +13,7 @@
 * [OAuth2 authorization code](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)
 * [OAuth2 token](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token)
 * [OAuth2 token revocation](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-Revocation)
+* [OAuth2 authorized clients](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorized-Clients)
 
 ## Search services
 
