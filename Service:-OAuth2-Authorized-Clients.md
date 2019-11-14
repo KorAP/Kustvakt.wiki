@@ -33,7 +33,7 @@ URL-encoded form parameters
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d 'response_type=code&client_id=fCBbQkA2YzIxYmY1Ng==&client_secret=
+     -d 'client_id=fCBbQkA2YzIxYmY1Ng==&client_secret=
          Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV' 
      http://localhost:8089/api/v1.0/oauth2/client/list
 </pre>
