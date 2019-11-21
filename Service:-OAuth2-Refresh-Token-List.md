@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_lists all active refresh tokens of a user (not revoked, not expired), except those from the requesting super client. This service is not part of the general OAuth2 specification. It is intended to facilitate users revoking any suspicious and misused access and refresh tokens. Only super clients are allowed to use this service. It requires user and client authentications._
+_lists all active refresh tokens of a user (not revoked, not expired), except the refresh tokens from the requesting super client. This service is not part of the general OAuth2 specification. It is intended to for use within authorization server only. Only super clients are allowed to use this service. It requires user and client authentications._
 
 **Available in:** full version
 
@@ -42,6 +42,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 <pre>
 [
     {
+        "token": "E1zpVmVl9Vbq3zBHo3EkMA",
         "createdDate": "2019-11-21T10:58:44.277+01:00[Europe/Berlin]",
         "expiryDate": "2020-02-19T10:58:44.277+01:00[Europe/Berlin]",
         "userAuthenticationTime": "2019-11-21T10:58:44.201+01:00[Europe/Berlin]",
@@ -55,6 +56,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
         "clientUrl": "https://www.easypdf.org/"
     },
     {
+        "token": "YwwpQj0vGRaVfV2-oI7huA",
         "createdDate": "2019-11-21T10:58:44.375+01:00[Europe/Berlin]",
         "expiryDate": "2020-02-19T10:58:44.375+01:00[Europe/Berlin]",
         "userAuthenticationTime": "2019-11-21T10:58:44.329+01:00[Europe/Berlin]",
