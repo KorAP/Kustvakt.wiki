@@ -58,7 +58,8 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
     {
         "clientId": "9aHsGW6QflV13ixNpez",
         "clientName": "R statistical computing tool",
-        "description": "R is a free software environment for statistical computing and graphics.",
+        "description": "R is a free software environment for statistical computing 
+        and graphics.",
         "url": "https://www.r-project.org/"
     },
     {
