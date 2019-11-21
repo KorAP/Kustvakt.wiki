@@ -1,12 +1,12 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_lists all registered clients of a user for client management. This service is not part of the general OAuth2 specification. Only super clients are allowed to use this service. It requires user and client authentications._
+_lists all clients registered by a user for client management. If ```authorized-only``` parameter is set ```true```, lists all authorized clients of a user having active refresh tokens (not revoked, not expired), except the requesting super clients. The list is intended to facilitate users revoking any suspicious and misused access or refresh tokens. This service is not part of the general OAuth2 specification. Only super clients are allowed to use this service. It requires user and client authentications._
 
 **Available in:** full version
 
 **Method:** POST
 
-**Service URL:** _root/oauth2/client/registered_
+**Service URL:** _root/oauth2/client/list_
 
 ## Parameters
 **Header Parameters**
@@ -25,18 +25,32 @@ URL-encoded form parameters
 | :---------- | :-------- | :-----------| :--------- | 
 | client_id   | yes       | The client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |
 | client_secret | yes, for confidential clients | The client secret obtained on client registration.| String     |
+| authorized-only | no, default:false | Determine if only user-authorized clients should be listed, instead of all user-registered clients | Boolean     |
+
 
 ## Examples
 
 **Request**
 
+List all clients registered by the authenticated user
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
      -d 'client_id=fCBbQkA2YzIxYmY1Ng==&client_secret=
          Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV' 
-     http://localhost:8089/api/v1.0/oauth2/client/registered
+     http://localhost:8089/api/v1.0/oauth2/client/list
 </pre>
+
+List all clients authorized by the authenticated user
+
+<pre>
+curl -H 'Content-Type: application/x-www-form-urlencoded' 
+     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+     -d 'authorized-only=true&client_id=fCBbQkA2YzIxYmY1Ng==&client_secret=
+         Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV' 
+     http://localhost:8089/api/v1.0/oauth2/client/list
+</pre>
+
 
 **Response**
 <pre>
