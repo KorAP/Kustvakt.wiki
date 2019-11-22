@@ -13,7 +13,7 @@
 * [OAuth2 authorization code](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)
 * [OAuth2 token](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token)
 * [OAuth2 token revocation](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-Revocation)
-* [OAuth2 authorized clients](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorized-Clients)
+* [OAuth2 client list](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-List)
 
 ## Search services
 
@@ -42,6 +42,7 @@
 * [Owner Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Owner-Virtual-Corpus-List)
 * [Virtual corpus retrieval](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Retrieval)
 * [Virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
+* [Virtual corpus statistics with KoralQuery](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics-with-KoralQuery)
 
 ## Virtual corpus access services
 
