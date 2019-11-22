@@ -9,11 +9,6 @@ _Returns statistics of a virtual corpus defined by a corpus query. If no corpus 
 **Service URL:** _root/{version}/statistics_
 
 ## Parameters
-**Path Parameter**
-
-| Name   | Required  | Description | Type       | Example     |
-| :----- | :-------- | :-----------| :--------- | :-------- |
-| version | no       | API version to use. If no version is specified, any request is redirected to the API with latest version. | String     | v1.0 |
 
 **Query Parameter**
 
