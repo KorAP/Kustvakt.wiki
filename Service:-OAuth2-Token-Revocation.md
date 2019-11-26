@@ -20,8 +20,8 @@ _revokes either an access token or a refresh token. When revoking a refresh toke
 | :---------  | :-------- | :-----------| :--------- |
 | client_id   | yes       | a client id  | String     |
 | client_secret   | no, for public clients <br> yes, for confidential clients      | the client secret| String     |
-| token       | yes       | a refresh token | String     |
-| token_type  | no 	| hint about the token type: access_token or refresh_token | 	String | 
+| token       | yes       | an access token or a refresh token | String     |
+| token_type  | no 	| hint about the token type: _access_token_ or _refresh_token_ | 	String | 
 
 
 ## Examples
