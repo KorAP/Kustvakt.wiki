@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_lists all active refresh tokens of a user (not revoked, not expired), except the refresh tokens from the requesting super client. This service is not part of the general OAuth2 specification. It is intended to for use within authorization server only. Only super clients are allowed to use this service. It requires user and client authentications._
+_lists all active refresh tokens of a user (not revoked, not expired), except the refresh tokens from the requesting super client. This service is not part of the general OAuth2 specification. It is intended for use within authorization server only. Only super clients are allowed to use this service. It requires user and client authentications._
 
 **Available in:** full version
 
