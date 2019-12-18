@@ -27,8 +27,6 @@
 * [User group creation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Creation)
 * [User group deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Deletion)
 * [User group list](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List)
-* [User group list (system admin)](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List-(System-Admin))
-* [User group retrieval (system admin)](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Retrieval-(System-Admin))
 * [Member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation)
 * [Member deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Deletion)
 * [Approval of member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-Approval-of-User-Group-Member-Invitation)
@@ -40,7 +38,6 @@
 * [Virtual corpus creation and update](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
 * [Virtual corpus deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Deletion)
 * [Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List)
-* [Virtual corpus list (system admin)](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List-(System-Admin))
 * [Owner Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Owner-Virtual-Corpus-List)
 * [Virtual corpus retrieval](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Retrieval)
 * [Virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
@@ -51,6 +48,13 @@
 * [Virtual corpus sharing](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Sharing)
 * [Virtual corpus access deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-Deletion)
 * [Virtual corpus access list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-List)
+
+## Administrative services
+
+* [Closing index reader](https://github.com/KorAP/Kustvakt/wiki/Service:-Closing-Index-Reader)
+* [Administrative user group list](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List-(System-Admin))
+* [Administrative user group retrieval](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Retrieval-(System-Admin))
+* [Administrative virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List-(System-Admin))
 
 ## Description services
 
