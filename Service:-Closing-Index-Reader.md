@@ -24,7 +24,7 @@ URL-encoded form parameters
 
 **Request**
 
-Running the command on the root folder containing an adminToken file:
+Run the command on the root folder containing an adminToken file:
 
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
@@ -32,7 +32,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
      http://localhost:8089/api/v1.0/index/close
 </pre>
 
-or describing an adminToken explicitly in the command:
+or describe an adminToken explicitly in the command:
 <pre>
 curl -v -H 'Content-Type: application/x-www-form-urlencoded' 
      -d 'token=Rn8zb30nkqVlHd_Wxt2DpE' 
