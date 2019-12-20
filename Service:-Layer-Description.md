@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Returns descriptions of all supported annotation layers._
 
 **Available in:** lite and full version
@@ -7,6 +9,11 @@ _Returns descriptions of all supported annotation layers._
 **Service URL:** _root/annotation/layers_
 
 ## Examples
+**Request**
+
+<pre>
+http://localhost:8089/api/v1.0/annotation/layers
+</pre>
 
 **Response**
 <pre>
