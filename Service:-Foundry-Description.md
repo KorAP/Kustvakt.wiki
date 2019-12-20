@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Returns descriptions of all foundries._
 
 **Available in:** lite and full version
@@ -21,7 +23,7 @@ JSON with the following attributes:
 **Request with cURL**
 <pre>
 curl -H "Content-Type: application/json" 
-"http://localhost:8089/api/annotation/description" 
+"http://localhost:8089/api/v1.0/annotation/description" 
 --data '{"codes":["mate/*"], "language":"en" }'
 </pre>
 
