@@ -1,10 +1,12 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Returns descriptions of free resources._
 
 **Available in:** full version
 
 **Method:** GET
 
-**Service URL:** _root/resource/info_
+**Service URL:** _root/resource_
 
 ## Examples
 
