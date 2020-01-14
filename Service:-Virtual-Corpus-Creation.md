@@ -12,7 +12,7 @@ _This service allows creating and publishing a VC at the same time by setting th
 
 **Method:** PUT
 
-**Service URL:** _root/vc/{vcCreator}/{vcName}_
+**Service URL:** _root/vc/~{vcCreator}/{vcName}_
 
 ## Parameters
 **Header Parameters**
@@ -55,7 +55,7 @@ curl --request PUT -H 'Content-Type: application/json'
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
      -d '{"type": "PRIVATE", "corpusQuery": "corpusSigle=GOE & creationDate 
        since 1820"}' 
-     http://localhost:8089/api/v1.0/vc/username/Goethe-VC
+     http://localhost:8089/api/v1.0/vc/~username/Goethe-VC
 </pre>
 
 **Request with Basic authentication (for testing only)**
@@ -65,7 +65,7 @@ curl --request PUT -H 'Content-Type: application/json'
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
      -d '{"type": "PRIVATE", "corpusQuery": "corpusSigle=GOE & creationDate 
         since 1820"}' 
-     http://localhost:8089/api/v1.0/vc/username/Goethe-VC
+     http://localhost:8089/api/v1.0/vc/~username/Goethe-VC
 </pre>
 
 **Response**
