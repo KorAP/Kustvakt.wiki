@@ -31,7 +31,7 @@ _Invites users as members of a user-group. Only user-group admins and system adm
 
 | Name          | Required  | Description           | Type      | 
 | :------------ | :-------- | :-------------------- | :-------- |
-| members       | yes       | a list usernames to be invited as group members separated by commas | String |
+| members       | yes       | a list of usernames separated by commas | String |
 
 ## Examples
 
