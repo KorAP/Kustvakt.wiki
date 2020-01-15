@@ -6,7 +6,7 @@ _returns a virtual corpus with name ```vcName``` and created by the given ```vcC
 
 **Method:** GET
 
-**Service URL:** _root/vc/{vcCreator}/{vcName}_
+**Service URL:** _root/vc/~{vcCreator}/{vcName}_
 
 ## Parameters
 **Header Parameter**
@@ -31,13 +31,13 @@ _returns a virtual corpus with name ```vcName``` and created by the given ```vcC
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-      http://localhost:8089/api/v1.0/vc/system/system-vc
+      http://localhost:8089/api/v1.0/vc/~system/system-vc
 </pre>
 
 **Request with Basic authentication (for testing only)**
 <pre>
 curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-      http://localhost:8089/api/v1.0/vc/system/system-vc
+      http://localhost:8089/api/v1.0/vc/~system/system-vc
 </pre>
 
 **Response**
@@ -45,7 +45,7 @@ curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ='
    {
         "id": 3,
         "name": "system-vc",
-        "type": "predefined",
+        "type": "system",
         "status": "experimental",
         "description": "test vc",
         "requiredAccess": "ALL",
