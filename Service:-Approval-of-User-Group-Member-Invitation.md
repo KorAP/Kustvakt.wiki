@@ -6,22 +6,20 @@ _Sends a confirmation to join a user group._
 
 **Method:** POST
 
-**Service URL:** _root/group/subscribe_
+**Service URL:** _root/group/@{group-name}/subscribe_
 
 ## Parameters
 **Header Parameters**
 
 | Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with scheme: Api | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
-| Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
+| Authorization | yes       | HTTP authentication with scheme: Bearer, Api | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
 
-
-**URL-encoded Form Parameters** 
+**Path Parameter** 
 
 | Name          | Required  | Description         | Type   | 
 | :------------ | :-------- | :------------------ | :----- |
-| groupId       | yes       | user-group id       | int    |
+| group-name    | yes       | user-group name       | String    |
 
 ## Examples
 
@@ -32,8 +30,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     -d 'groupId=5'
-     http://localhost:8089/api/group/subscribe
+     http://localhost:8089/api/v1.0/group/@dory-group/subscribe
 </pre>
 
 **Request example with Basic authentication (for testing only)**
@@ -41,6 +38,5 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic bWFybGluOnBhc3N3b3Jk' 
-     -d 'groupId=5'
-     http://localhost:8089/api/group/subscribe
+     http://localhost:8089/api/v1.0/group/@dory-group/subscribe
 </pre>
