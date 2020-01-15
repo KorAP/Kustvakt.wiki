@@ -20,10 +20,10 @@ _Invites users as members of a user-group. Only user-group admins and system adm
 <br />
 
 **Path Parameters**
+
 | Name          | Required  | Description           | Type      | 
 | :------------ | :-------- | :-------------------- | :-------- |
 | group-name    | yes       | user group name       | String    |
-
 
 <br />
 
