@@ -6,7 +6,7 @@ _Lists all user-groups in which a user is an active or a pending member. Informa
 
 **Method:** GET
 
-**Service URL:** _root/group/list_
+**Service URL:** _root/group_
 
 ## Parameters
 **Header Parameter**
@@ -22,7 +22,7 @@ _Lists all user-groups in which a user is an active or a pending member. Informa
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-      http://localhost:8089/api/group/list
+      http://localhost:8089/api/v1.0/group
 </pre>
 
 **Request with Basic authentication (for testing only):**
@@ -31,7 +31,7 @@ Retrieve user-groups of marlin
 
 <pre>
 curl -H 'Authorization: Basic bWFybGluOnBhc3N3b3Jk' 
-      http://localhost:8089/api/group/list
+      http://localhost:8089/api/v1.0/group
 </pre>
 
 **Response**
