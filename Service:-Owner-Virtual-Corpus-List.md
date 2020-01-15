@@ -6,7 +6,7 @@ _Lists all virtual corpora created by a user._
 
 **Method:** GET
 
-**Service URL:** _root/vc/{vcCreator}_
+**Service URL:** _root/vc/~{vcCreator}_
 
 ## Parameters
 **Header Parameter**
@@ -29,7 +29,7 @@ _Lists all virtual corpora created by a user._
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-      http://localhost:8089/api/v1.0/vc/dory
+      http://localhost:8089/api/v1.0/vc/~dory
 </pre>
 
 **Request with Basic authentication (for testing only)**
@@ -37,7 +37,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
 List all virtual corpora created by dory
 <pre>
 curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
-      http://localhost:8089/api/v1.0/vc/dory
+      http://localhost:8089/api/v1.0/vc/~dory
 </pre>
 
 **Response**
