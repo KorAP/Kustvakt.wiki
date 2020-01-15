@@ -6,7 +6,7 @@ _allows users to share their virtual corpora (VC) with a group of users. This se
 
 **Method:** POST
 
-**Service URL:** _root/vc/{vcCreator}/{vcName}/share/{groupName}_
+**Service URL:** _root/vc/~{vcCreator}/{vcName}/share/@{groupName}_
 
 ## Parameters
 **Header Parameters**
@@ -36,7 +36,7 @@ curl --request POST
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     http://localhost:8089/api/v1.0/vc/marlin/marlin-vc/share/marlin-group
+     http://localhost:8089/api/v1.0/vc/~marlin/marlin-vc/share/@marlin-group
 </pre>
 
 **Request with Basic authentication (for testing only)**
@@ -44,5 +44,5 @@ curl --request POST
 <pre>
 curl --request POST 
      -H 'Authorization: Basic bWFybGluOnBhc3N3b3Jk' 
-     http://localhost:8089/api/v1.0/vc/marlin/marlin-vc/share/marlin-group
+     http://localhost:8089/api/v1.0/vc/~marlin/marlin-vc/share/@marlin-group
 </pre>
