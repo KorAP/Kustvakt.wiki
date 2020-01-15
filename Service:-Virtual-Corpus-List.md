@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Lists all virtual corpora available to a user._
+_Lists all virtual corpora (VC) available to a user including SYSTEM VC defined by system-admins and PROJECT VC available to user-groups, wherein the user is a member of._
 
 **Available in:** full version
 
@@ -77,7 +77,7 @@ curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA=='
     {
         "id": 3,
         "name": "system-vc",
-        "type": "predefined",
+        "type": "system",
         "status": "experimental",
         "description": "test vc",
         "requiredAccess": "ALL",
