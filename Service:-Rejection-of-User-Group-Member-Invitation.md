@@ -4,7 +4,7 @@ _Sends a rejection to join a user group._
 
 **Available in:** full version
 
-**Method:** POST
+**Method:** DELETE
 
 **Service URL:** _root/group/@{group-name}/unsubscribe_
 
