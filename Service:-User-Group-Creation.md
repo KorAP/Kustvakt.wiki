@@ -1,12 +1,14 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Creates a user group. The creator of a user group is automatically granted USER_GROUP_ADMIN and VC_ACCESS_ADMIN roles. If mailing is enabled (see [mail setting](https://github.com/KorAP/Kustvakt/wiki/Mail-Setting#enabling-mail)), email invitations to join the group are sent to the users listed as members. Membership status PENDING is assigned to these users._
+_Creates a user group with the group creator (the authenticated user) as the only member, or updates the user-group if it exists. Other members can be invited to the group by using the [group-member invitation API](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation). In the service URL, group-name is marked with @ as a prefix. If the specified user-group exists, the service returns HTTP status 204 No Content, otherwise 201 Created._ 
+
+_A group creator is the group owner and automatically granted with ```USER_GROUP_ADMIN``` and ```VC_ACCESS_ADMIN``` roles. User group admins have privileges to manage user-group members such as inviting users as group members. On the other hand, VC access admin have privileges to manage group VC such as sharing a VC to the group._
 
 **Available in:** full version
 
-**Method:** POST
+**Method:** PUT
 
-**Service URL:** _root/group/create_
+**Service URL:** _root/group/@{group-name}_
 
 ## Parameters
 
@@ -14,38 +16,51 @@ _Creates a user group. The creator of a user group is automatically granted USER
 
 | Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with custom scheme: Api           | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
-| Content-Type  | yes       | content type of the input data | application/json|
+| Authorization | yes       | HTTP authentication with custom scheme: Beader, Api           | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded |
 
 <br />
 
-**Request body** 
+**Path Parameter**
 
-A JSON object with the following attributes:
+| Name     | Required  | Description           | Type      | 
+| :------- | :-------- | :-------------------- | :-------- |
+| name     | yes       | user-group name       | String consisting only of alphabets, underscores, dashes or fullstops |
 
-| Name          | Required  | Description           | Type      | 
-| :------------ | :-------- | :-------------------- | :-------- |
-| name          | yes       | user group name       | String    |          |
-| members       | yes       | a list of usernames to be invited as group members | String[] |
+<br />
+
+**Entity body** 
+
+| Name     | Required  | Description           | Type      | 
+| :------- | :-------- | :-------------------- | :-------- |
+| description | no       | description about the group | String |
 
 ## Examples
 
 **Request with cURL**
 
 <pre>
-curl -H 'Content-Type: application/json' 
+curl --request PUT -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     -d '{"name": "My group","members": ["marlin", "nemo"]}'
-      http://localhost:8089/api/group/create
+     -d 'description=people working on the KorAP project'
+      http://localhost:8089/api/v1.0/group/@korap-group
 </pre>
 
 **Request with Basic authentication (for testing only)**
 
 <pre>
-curl -H 'Content-Type: application/json' 
+curl --request PUT -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d '{"name": "My group","members": ["marlin", "nemo"]}'
-      http://localhost:8089/api/group/create
+     -d 'description=a group of people working on the KorAP project'
+      http://localhost:8089/api/v1.0/group/@korap-group
 </pre>
+
+**Response**
+
+HTTP/1.1 201 Created (when creating a new user-group)
+
+or
+
+HTTP/1.1 204 No Content (when updating an existing user-group)
