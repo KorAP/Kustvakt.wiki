@@ -25,11 +25,13 @@ _A group creator is the group owner and automatically granted with ```USER_GROUP
 
 | Name     | Required  | Description           | Type      | 
 | :------- | :-------- | :-------------------- | :-------- |
-| name     | yes       | user-group name       | String consisting only of alphabets, underscores, dashes or fullstops |
+| group-name     | yes       | user-group name       | String consisting only of alphabets, underscores, dashes or fullstops |
 
 <br />
 
-**Entity body** 
+**Request body** 
+
+Form parameter
 
 | Name     | Required  | Description           | Type      | 
 | :------- | :-------- | :-------------------- | :-------- |
