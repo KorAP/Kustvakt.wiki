@@ -21,17 +21,15 @@ _A group creator is the group owner and automatically granted with ```USER_GROUP
 
 <br />
 
-**Path Parameter**
+**Path Parameters**
 
 | Name     | Required  | Description           | Type      | 
 | :------- | :-------- | :-------------------- | :-------- |
-| group-name     | yes       | user-group name       | String consisting only of alphabets, underscores, dashes or fullstops |
+| group-name     | yes       | user-group name consisting only of alphabets, underscores, dashes or fullstops | String |
 
 <br />
 
-**Request body** 
-
-Form parameter
+**URL Encoded Parameters** 
 
 | Name     | Required  | Description           | Type      | 
 | :------- | :-------- | :-------------------- | :-------- |
