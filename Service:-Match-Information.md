@@ -6,7 +6,7 @@ _Returns annotation data of a specified match_
 
 **Method:** GET
 
-**Service URL:** _root/corpus/{corpusId}/{docId}/{textId}/{matchId}/matchInfo_
+**Service URL:** _root/corpus/{corpusId}/{docId}/{textId}/{matchId}_
 
 ## Parameters
 
@@ -42,11 +42,11 @@ _Returns annotation data of a specified match_
 
 **Request**
 <pre>
-http://localhost:8089/api/search?q=Wasser&ql=poliqarp
+http://localhost:8089/api/v1.0/search?q=Wasser&ql=poliqarp
 </pre>
 
 <pre>
-http://localhost:8089/api/corpus/GOE/AGA/01784/p4145-4146/matchInfo?foundry=opennlp
+http://localhost:8089/api/v1.0/corpus/GOE/AGA/01784/p4145-4146?foundry=opennlp
 </pre>
 
 **Response**
