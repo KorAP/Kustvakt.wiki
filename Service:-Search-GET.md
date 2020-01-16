@@ -11,7 +11,7 @@ _Returns query result for the given query according to the other given parameter
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | no       | HTTP authentication with schemes: Bearer, Api | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) or OAuth2 access token| 
+| Authorization | no       | HTTP authentication with schemes: Bearer, Api | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
 
 <br />
 
@@ -42,7 +42,7 @@ _Returns query result for the given query according to the other given parameter
 
 **Request**
 <pre>
-http://localhost:8089/api/search?q=Wasser&ql=poliqarp
+http://localhost:8089/api/v1.0/search?q=Wasser&ql=poliqarp
 </pre>
 
 **Request with cURL and authentication token**
@@ -50,7 +50,7 @@ http://localhost:8089/api/search?q=Wasser&ql=poliqarp
 <pre>
 curl -H 'Authorization: Bearer 9zJGaHfIY.aNesHjol36R4a2lsBp7KDnlaroIHSlaTIlntelsk
 QWLSjaFNsTZxiodCOgiAVKFxmH1bwmK5D2WCMUs9BV1cRGFK3df85jtlDXeNaNQF3zSL1c9zhSoRE:NvC
-odkTVb3YEKDyJQbdz4nw8CRxod' 'http://localhost:8089/api/search?q=Wasser&ql=poliqarp'
+odkTVb3YEKDyJQbdz4nw8CRxod' 'http://localhost:8089/api/v1.0/search?q=Wasser&ql=poliqarp'
 </pre>
 
 **Response**
@@ -156,7 +156,7 @@ odkTVb3YEKDyJQbdz4nw8CRxod' 'http://localhost:8089/api/search?q=Wasser&ql=poliqa
 **Request public metadata only**
 
 <pre>
-http://localhost:8089/api/search?q=Monnemer&ql=poliqarp&fields=textSigle,
+http://localhost:8089/api/v1.0/search?q=Monnemer&ql=poliqarp&fields=textSigle,
 title,availablility&access-rewrite-disabled=true
 </pre>
 
