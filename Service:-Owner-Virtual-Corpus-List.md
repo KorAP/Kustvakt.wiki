@@ -52,6 +52,9 @@ curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA=='
         "requiredAccess": "FREE",
         "createdBy": "dory",
         "numberOfDoc": 5,
+        "numberOfParagraphs": 124,
+        "numberOfSentences": 3835,
+        "numberOfTokens": 108557,
         "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", 
           \"operands\": [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", 
           \"match\": \"match:eq\", \"value\": \"GOE\" }, { \"@type\": 
@@ -68,6 +71,9 @@ curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA=='
         "requiredAccess": "PUB",
         "createdBy": "dory",
         "numberOfDoc": 4,
+        "numberOfParagraphs": 283,
+        "numberOfSentences": 14027,
+        "numberOfTokens": 386440,
         "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", 
           \"operands\": [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", 
           \"match\": \"match:eq\", \"value\": \"GOE\" }, { \"@type\": 
