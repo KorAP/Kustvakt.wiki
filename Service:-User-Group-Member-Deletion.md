@@ -23,7 +23,7 @@ _Deletes a user-group member. Only the user-group admins of a group are allowed 
 | Name          | Required  | Description           | Type      | 
 | :------------ | :-------- | :-------------------- | :-------- |
 | group-name       | yes       | user-group name         | String    |
-| member-usernam   | yes       | username of a group member | String |
+| member-username   | yes       | username of a group member | String |
 
 ## Examples
 
