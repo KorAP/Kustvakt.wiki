@@ -1,19 +1,19 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Retrieves a user group by id. This function is limited for system admins._
+_Retrieves a user group by group-name. This function is limited for system admins._
 
 **Available in:** full version
 
 **Method:** GET
 
-**Service URL:** _root/group/{groupId}_
+**Service URL:** _root/group/{group-name}_
 
 ## Parameters
 **Header Parameter**
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with scheme: Api           | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with scheme: Bearer, Api           | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
 
 <br />
 
@@ -21,7 +21,7 @@ _Retrieves a user group by id. This function is limited for system admins._
 
 | Name       | Required  | Description | Type       |
 | :--------- | :-------- | :-----------| :--------- |
-| groupId   | yes        | a group id  | String     |
+| group-name | yes        | a group name  | String     |
 
 ## Examples
 
@@ -30,14 +30,14 @@ _Retrieves a user group by id. This function is limited for system admins._
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     'http://localhost:8089/api/group/1'
+     'http://localhost:8089/api/v1.0/group/@marlin-group'
 </pre>
 
 **Request with Basic authentication (for testing only)**
 
 <pre>
 curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' 
-     'http://localhost:8089/api/group/1'
+     'http://localhost:8089/api/v1.0/group/@marlin-group'
 </pre>
 
 **Response**
