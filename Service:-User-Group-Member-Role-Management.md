@@ -7,8 +7,8 @@ _Adds or deletes roles of active user-group members. Only user-group admins and 
 **Method:** POST
 
 **Service URL:** 
- - _root/group/member/role/add_ 
- - _root/group/member/role/delete_
+ - _root/group/@{group-name}/role/add_ 
+ - _root/group/@{group-name}/role/delete_
 
 ## Parameters
 
@@ -19,12 +19,18 @@ _Adds or deletes roles of active user-group members. Only user-group admins and 
 | Authorization | yes       | HTTP authentication with scheme: Api           | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
 
+**Path Parameters** 
+
+| Name          | Required  | Description         | Type   | 
+| :------------ | :-------- | :------------------ | :----- |
+| group-name    | yes       | user-group name     | String    |
+
+
 **URL-encoded Form Parameters** 
 
 | Name          | Required  | Description         | Type   | 
 | :------------ | :-------- | :------------------ | :----- |
-| groupId       | yes       | user-group id       | int    |
-| memberUsername       | yes       | the username of a group member      | String    |
+| memberUsername | yes       | the username of a group member      | String    |
 | roleIds       | yes       | a list of role ids       | List<Integer>    |
 
 ## Examples
@@ -36,8 +42,8 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     -d 'groupId=5&memberUsername=marlin&roleIds=1&roleIds=2'
-     http://localhost:8089/api/group/member/role/add
+     -d 'memberUsername=marlin&roleIds=1&roleIds=2'
+     http://localhost:8089/api/v1.0/group/@marlin-group/role/add
 </pre>
 
 **Request example with Basic authentication (for testing only)**
@@ -45,15 +51,15 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
-     -d 'groupId=2&memberUsername=nemo&roleIds=1&roleIds=2' 
-     http://localhost:8089/api/group/member/role/add 
+     -d 'memberUsername=nemo&roleIds=1&roleIds=2' 
+     http://localhost:8089/api/v1.0/group/@dory-group/role/add
 </pre>
 
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
-     -d 'groupId=2&memberUsername=nemo&roleIds=2'
-     http://localhost:8089/api/group/member/role/delete
+     -d 'memberUsername=nemo&roleIds=2'
+     http://localhost:8089/api/v1.0/group/@dory-group/role/delete
 </pre>
 
 
