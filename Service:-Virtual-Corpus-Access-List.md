@@ -32,7 +32,7 @@ List all virtual corpus accesses available to the authenticated user
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-      http://localhost:8089/api/vc/access
+      http://localhost:8089/api/v1.0/vc/access
 </pre>
 
 **Response**
@@ -72,7 +72,7 @@ Lists virtual corpus accesses available to dory-group
 
 <pre>
 curl -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
-      http://localhost:8089/api/vc/access?groupName=dory-group
+      http://localhost:8089/api/v1.0/vc/access?groupName=dory-group
 </pre>
 
 **Response**
