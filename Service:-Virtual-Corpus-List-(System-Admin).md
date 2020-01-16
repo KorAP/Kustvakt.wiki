@@ -55,6 +55,9 @@ curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ='
     "requiredAccess": "PUB",
     "createdBy": "dory",
     "numberOfDoc": 4,
+    "numberOfParagraphs": 283,
+    "numberOfSentences": 14027,
+    "numberOfTokens": 386440,
     "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", \"operands\": 
     [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", \"match\": \"match:eq\", 
     \"value\": \"GOE\" }, { \"@type\": \"koral:doc\", \"key\": \"creationDate\", 
