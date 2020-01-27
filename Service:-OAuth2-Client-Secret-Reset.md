@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_resets the client secret of a client. Reseting client secret does not revokes any tokens. Client owner and client authentication are required._
+_resets the client secret of a client. The current client secret will be replaced with a new one. Reseting client secret does not revokes any tokens. Client owner and client authentication are required._
 
 **Available in:** full version
 
@@ -27,20 +27,21 @@ _resets the client secret of a client. Reseting client secret does not revokes a
 
 ## Examples
 
-**Deregistering a public client**
+**Request**
 
 <pre>
 curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d 'client_id=io8MvuTN3reflIaESwe5tGd'
-     http://localhost:8089/api/oauth2/client/reset
+     -d 'client_id=JHesAWwPfR35OX3uwUmODA&client_secret=Wa3flJ_GDzeQJ_8MGDRo-g' 
+     http://localhost:8089/api/v1.0/oauth2/client/reset
+
 </pre>
 
-**Deregistering a confidential client**
-
+**Response**
 <pre>
-curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d 'client_id=sJncLaW8odhQx4n63Poa&client_secret=xnKe1Z5gA7Flr29mBuY4zR'
-     http://localhost:8089/api/oauth2/client/reset
+{
+    "client_id": "JHesAWwPfR35OX3uwUmODA",
+    "client_secret": "xHMmsYZh24RVH2biVPYcmQ"
+}
 </pre>
 
 
