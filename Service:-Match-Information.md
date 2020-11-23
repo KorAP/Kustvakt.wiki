@@ -31,11 +31,11 @@ _Returns annotation data of a specified match_
 
 **Query Parameters**
 
-| Name   | Required  | Description | Type       | Value     |
+| Name   | Required  | Description | Type       | Examples     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
-| foundry | yes      | a list of foundries of the match | String, List&lt;String&gt; | match all available foundries, e.g. <br> foundry=tt <br> foundry=corenlp&foundry=tt|
-| layer   | no       | a list of layers of the match| String, List&lt;String&gt;   | e.g. layer=p <br> layer=p&layer=l |
-| span    | no       | determiner to retrieve with spans or not| Boolean     | default: false |
+| foundry | yes      | a list of foundries of the match | String, List&lt;String&gt; | foundry=* (match all available foundries) <br> foundry=tt <br> foundry=corenlp&foundry=tt|
+| layer   | no       | a list of layers of the match| String, List&lt;String&gt;   | layer=p <br> layer=p&layer=l |
+| span    | no       | determiner to retrieve with spans or not, default: false | Boolean     | false |
 
 
 ## Examples
@@ -48,6 +48,13 @@ http://localhost:8089/api/v1.0/search?q=Wasser&ql=poliqarp
 <pre>
 http://localhost:8089/api/v1.0/corpus/GOE/AGA/01784/p4145-4146?foundry=opennlp
 </pre>
+
+Using Access token
+<pre>
+curl -H 'Authorization: Bearer d4f57fd6b933bb79556abfa23b0e6170' 
+        http://localhost:8089/api/v1.0/corpus/GOE/AGA/01784/p4145-4146?foundry=opennlp
+</pre>
+
 
 **Response**
 ```json
