@@ -49,10 +49,10 @@ http://localhost:8089/api/v1.0/search?q=Wasser&ql=poliqarp
 http://localhost:8089/api/v1.0/corpus/GOE/AGA/01784/p4145-4146?foundry=opennlp
 </pre>
 
-Using Access token
+Using authentication token
 <pre>
 curl -H 'Authorization: Bearer d4f57fd6b933bb79556abfa23b0e6170' 
-        http://localhost:8089/api/v1.0/corpus/GOE/AGA/01784/p4145-4146?foundry=opennlp
+        'http://localhost:8089/api/v1.0/corpus/GOE/AGA/01784/p4145-4146?foundry=opennlp'
 </pre>
 
 
