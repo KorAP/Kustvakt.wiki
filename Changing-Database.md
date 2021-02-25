@@ -23,7 +23,7 @@ jdbc.password=password
 jdbc.schemaPath=db/mysql, db/predefined
 </pre>
 
-```jdbc.schemaPath``` is used for database migration using Flyway and it corresponds to [Flyway locations option](https://flywaydb.org/documentation/commandline/migrate#locations). By default, the paths are interpreted as classpaths. To point to external directories, use the prefix ```filesystem```, for instance ```filesystem:sql```.
+```jdbc.schemaPath``` is used for database migration using Flyway and it corresponds to [Flyway locations option](https://flywaydb.org/documentation/configuration/parameters/locations). By default, the paths are interpreted as classpaths. To point to external directories, use the prefix ```filesystem```, for instance ```filesystem:sql```.
 
 The values of ```jdbc.schemaPath``` may have been set to
 include test data defined in ```full/src/main/resources/db/test```
