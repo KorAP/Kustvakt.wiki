@@ -20,7 +20,7 @@ jdbc.driverClassName=com.mysql.jdbc.Driver
 jdbc.url=jdbc:mysql://[hostname]:[port]/[database-name]?useSSL=false&useLegacyDatetimeCode=false&serverTimezone=UTC
 jdbc.username=username
 jdbc.password=password
-jdbc.schemaPath=db/new-mysql, db/predefined
+jdbc.schemaPath=db/mysql, db/predefined
 </pre>
 
 ```jdbc.schemaPath``` is used for database migration using Flyway and it corresponds to [Flyway locations option](https://flywaydb.org/documentation/commandline/migrate#locations). By default, the paths are interpreted as classpaths. To point to external directories, use the prefix ```filesystem```, for instance ```filesystem:sql```.
