@@ -58,11 +58,11 @@ curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ='
     "numberOfParagraphs": 283,
     "numberOfSentences": 14027,
     "numberOfTokens": 386440,
-    "koralQuery": "{\"collection\": { \"@type\": \"koral:docGroup\", \"operands\": 
-    [ { \"@type\": \"koral:doc\", \"key\": \"corpusSigle\", \"match\": \"match:eq\", 
-    \"value\": \"GOE\" }, { \"@type\": \"koral:doc\", \"key\": \"creationDate\", 
-    \"match\": \"match:leq\", \"type\": \"type:date\", \"value\": \"1810\" } ], 
-    \"operation\": \"operation:and\" }}"
+    "koralQuery": "{"collection": { "@type": "koral:docGroup", "operands": 
+    [ { "@type": "koral:doc", "key": "corpusSigle", "match": "match:eq", 
+    "value": "GOE" }, { "@type": "koral:doc", "key": "creationDate", 
+    "match": "match:leq", "type": "type:date", "value": "1810" } ], 
+    "operation": "operation:and" }}"
 }]
 </pre>
 
