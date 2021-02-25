@@ -54,7 +54,7 @@ curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ='
         "numberOfParagraphs": 772,
         "numberOfSentences": 25074,
         "numberOfTokens": 665842,
-        "koralQuery": "{\"collection\":{\"@type\":\"koral:doc\",\"value\":
-          \"GOE\",\"match\":\"match:eq\",\"key\":\"corpusSigle\"}}"
+        "koralQuery": "{"collection":{"@type":"koral:doc","value":
+          "GOE","match":"match:eq","key":"corpusSigle"}}"
     }
 </pre>
