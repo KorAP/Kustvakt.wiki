@@ -20,15 +20,15 @@ jdbc.driverClassName=com.mysql.jdbc.Driver
 jdbc.url=jdbc:mysql://[hostname]:[port]/[database-name]?useSSL=false&useLegacyDatetimeCode=false&serverTimezone=UTC
 jdbc.username=username
 jdbc.password=password
-jdbc.schemaPath=db.new-mysql, db.predefined
+jdbc.schemaPath=db/new-mysql, db/predefined
 </pre>
 
 ```jdbc.schemaPath``` is used for database migration using Flyway and it corresponds to [Flyway locations option](https://flywaydb.org/documentation/commandline/migrate#locations). By default, the paths are interpreted as classpaths. To point to external directories, use the prefix ```filesystem```, for instance ```filesystem:sql```.
 
 The values of ```jdbc.schemaPath``` may have been set to
-include test data defined in ```full/src/main/resources/db/insert```
+include test data defined in ```full/src/main/resources/db/test```
 and some user roles defined in ```full/src/main/resources/db/predefined```. You can omit the test data by removing
- ```db.insert```.
+ ```db/test```.
 
 
 
@@ -41,11 +41,10 @@ Open ```full/src/main/resource/default-config.xml```.
 Search for all occurrences of ```property name="dataSource"```, for instance in
 
 <pre>
-&lt;bean id="flyway" class="org.flywaydb.core.Flyway" init-method="migrate"/&gt;
-	&lt;property name="baselineOnMigrate" value="true" /&gt;
-	&lt;property name="locations" value="${jdbc.schemaPath}" /&gt;
-	&lt;property name="dataSource" ref="sqliteDataSource" /&gt;
-&lt;/bean>
+&lt;bean id="entityManagerFactory"
+    class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean" depends-on="flyway"&gt;
+    &lt;property name="dataSource" ref="sqliteDataSource"/&gt;
+&lt;/bean&gt;
 </pre>
 
 Change the ```ref``` attribute in ```dataSource``` property to refer to the Spring bean with id ```c3p0DataSource``` for all occurrences.
@@ -56,5 +55,5 @@ Change the ```ref``` attribute in ```dataSource``` property to refer to the Spri
 
 While running ```KustvaktServer``` or ```Kustvakt-full-[version].jar```,
 MySQL tables will be created from the SQL files in 
-```full/src/main/resources/db/new-mysql``` and other paths specified in 
+```full/src/main/resources/db/mysql``` and other paths specified in 
 ```jdbc.schemaPath```.
