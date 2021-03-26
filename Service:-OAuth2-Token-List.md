@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_lists all active refresh tokens of a user (not revoked, not expired), except the refresh tokens from the requesting super client. This service is not part of the general OAuth2 specification. It is intended for use within authorization server only. Only super clients are allowed to use this service. It requires user and super client authentications._
+_lists all active access or refresh tokens of a user (not revoked, not expired), except the tokens from the requesting super client. This service is not part of the general OAuth2 specification. It is intended for use within an authorization server only, and only super clients are allowed to use this service. It requires user and super client authentications._
 
 **Available in:** full version
 
@@ -25,6 +25,8 @@ URL-encoded form parameters
 | :---------- | :-------- | :-----------| :--------- | 
 | super_client_id   | yes       | The super client identifier obtained from [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |
 | super_client_secret | yes     | The super client secret obtained from client registration.| String     |
+| token_type | yes | Defines which type of tokens to be listed: access_token or refresh_token | String     |
+| client_id   | no | A user client identifier. If specified, only tokens granted for this client would be listed. | String     |
 
 ## Examples
 
@@ -33,8 +35,8 @@ URL-encoded form parameters
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d 'client_id=fCBbQkA2YzIxYmY1Ng==&client_secret=
-         Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV' 
+     -d 'super_client_id=fCBbQkA2YzIxYmY1Ng==&super_client_secret=
+         Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUm&token_type=refresh_token' 
      http://localhost:8089/api/v1.0/oauth2/token/list
 </pre>
 
