@@ -23,8 +23,8 @@ URL-encoded form parameters
 
 | Name        | Required  | Description | Type       | 
 | :---------- | :-------- | :-----------| :--------- | 
-| client_id   | yes       | The super client identifier obtained from [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |
-| client_secret | yes     | The super client secret obtained from client registration.| String     |
+| super_client_id   | yes       | The super client identifier obtained from [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |
+| super_client_secret | yes     | The super client secret obtained from client registration.| String     |
 
 ## Examples
 
