@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_removes an OAuth2 Client from the registry. Moreover, all access tokens, refresh tokens and authorization codes associated with the client are revoked. Deregistration requires client-owner authentication and additionally the client itself to authenticate for confidential clients._
+_removes an OAuth2 Client from the registry. Moreover, all access tokens, refresh tokens and authorization codes associated with the client are revoked. Deregistration requires client-owner authentication and additionally the client itself to authenticate for confidential clients. This service is not part of the official OAuth2 specification._
 
 **Available in:** full version
 
@@ -53,6 +53,6 @@ curl --request delete
 </pre>
 
 ## References
-Hardt, D., Ed., "The OAuth 2.0 Authorization Framework", RFC 6749, October 2012.
+Hardt, D., Ed., _The OAuth 2.0 Authorization Framework_, RFC 6749, October 2012. [Online]. Available: https://tools.ietf.org/html/rfc6749
 
-Parecki, Aaron. "OAuth 2.0 Servers". https://www.oauth.com/
+Parecki, Aaron. _OAuth 2.0 Servers_. [Online]. Available: https://www.oauth.com/
