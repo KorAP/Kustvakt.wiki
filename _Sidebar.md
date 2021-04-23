@@ -15,7 +15,7 @@
 * [OAuth2 token](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token)
 * [OAuth2 token list (super client)](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-List)
 * [OAuth2 token revocation](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-Revocation)
-* [OAuth2 token revocation via a super client](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-Revocation-via-Super-Client)
+* [OAuth2 token revocation (super client)](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-Revocation-via-Super-Client)
 
 
 ## Search services
