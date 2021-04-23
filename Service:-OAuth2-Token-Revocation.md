@@ -44,8 +44,8 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 </pre>
 
 ## References
-Hardt, D., Ed., "The OAuth 2.0 Authorization Framework", RFC 6749, October 2012.
+Hardt, D., Ed., _The OAuth 2.0 Authorization Framework_, RFC 6749, October 2012. Available: https://tools.ietf.org/html/rfc6749
 
-Lodderstedt, T., Ed., and Scurtescu, M., "OAuth 2.0 Token Revocation" , RFC 7009, August 2013
+Lodderstedt, T., Ed., and Scurtescu, M., _OAuth 2.0 Token Revocation_ , RFC 7009, August 2013. Available: https://tools.ietf.org/html/rfc7009
 
-Parecki, Aaron. "OAuth 2.0 Servers". https://www.oauth.com/
+Parecki, Aaron. _OAuth 2.0 Servers_. Available: https://www.oauth.com/
