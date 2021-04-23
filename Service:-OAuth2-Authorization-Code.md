@@ -59,6 +59,6 @@ curl --verbose
 </pre>
 
 ## References
-Hardt, D., Ed., "The OAuth 2.0 Authorization Framework", RFC 6749, October 2012.
+Hardt, D., Ed., _The OAuth 2.0 Authorization Framework_, RFC 6749, October 2012. [Online]. Available: https://tools.ietf.org/html/rfc6749
 
-Parecki, Aaron. "OAuth 2.0 Servers". https://www.oauth.com/
+Parecki, Aaron. _OAuth 2.0 Servers_. [Online]. Available: https://www.oauth.com/
