@@ -46,6 +46,4 @@ curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ='
 
 
 ## References
-Hardt, D., Ed., _The OAuth 2.0 Authorization Framework_, RFC 6749, October 2012. [Online]. Available: https://tools.ietf.org/html/rfc6749
-
 Parecki, Aaron. _OAuth 2.0 Servers_. [Online]. Available: https://www.oauth.com/
