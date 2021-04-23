@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _registers an application as an OAuth2 client. Before starting an authorization, applications have to be registered first. Only registered users are allowed to register applications._
 
 **Available in:** full version
