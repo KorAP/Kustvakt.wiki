@@ -19,7 +19,7 @@ _Sends a confirmation to join a user group._
 
 | Name          | Required  | Description         | Type   | 
 | :------------ | :-------- | :------------------ | :----- |
-| group-name    | yes       | user-group name       | String    |
+| group_name    | yes       | user-group name       | String    |
 
 ## Examples
 
