@@ -6,7 +6,7 @@ _deletes a virtual corpus access. This service is only available to users having
 
 **Method:** DELETE
 
-**Service URL:** _root/vc/access/{accessId}_
+**Service URL:** _root/vc/access/{access_id}_
 
 ## Parameters
 **Header Parameter**
@@ -21,7 +21,7 @@ _deletes a virtual corpus access. This service is only available to users having
 
 | Name   | Required  | Description | Type       | 
 | :----- | :-------- | :-----------| :--------- |
-| accessId   | yes       | the id of the virtual corpus access| Integer     |
+| access_id   | yes       | the id of the virtual corpus access| Integer     |
 
 ## Examples
 
