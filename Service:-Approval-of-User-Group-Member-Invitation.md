@@ -6,7 +6,7 @@ _Sends a confirmation to join a user group._
 
 **Method:** POST
 
-**Service URL:** _root/group/@{group-name}/subscribe_
+**Service URL:** _root/group/@{group_name}/subscribe_
 
 ## Parameters
 **Header Parameters**
