@@ -1,12 +1,12 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_returns a virtual corpus with name ```vcName``` and created by the given ```vcCreator```._
+_returns a virtual corpus with name ```vc_name``` and created by the given ```vc_creator```._
 
 **Available in:** full version
 
 **Method:** GET
 
-**Service URL:** _root/vc/~{vcCreator}/{vcName}_
+**Service URL:** _root/vc/~{vc_creator}/{vc_name}_
 
 ## Parameters
 **Header Parameter**
@@ -21,8 +21,8 @@ _returns a virtual corpus with name ```vcName``` and created by the given ```vcC
 
 | Name          | Required  | Description           |
 | :------------ | :-------- | :-------------------- |
-| vcCreator     | yes       | username of the vc creator |
-| vcName        | yes       | a virtual corpus name   |
+| vc_creator     | yes       | username of the vc creator |
+| vc_name        | yes       | a virtual corpus name   |
 
 ## Examples
 
