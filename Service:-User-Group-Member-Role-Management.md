@@ -7,8 +7,8 @@ _Adds or deletes roles of active user-group members. Only user-group admins and 
 **Method:** POST
 
 **Service URL:** 
- - _root/group/@{group-name}/role/add_ 
- - _root/group/@{group-name}/role/delete_
+ - _root/group/@{group_name}/role/add_ 
+ - _root/group/@{group_name}/role/delete_
 
 ## Parameters
 
@@ -23,7 +23,7 @@ _Adds or deletes roles of active user-group members. Only user-group admins and 
 
 | Name          | Required  | Description         | Type   | 
 | :------------ | :-------- | :------------------ | :----- |
-| group-name    | yes       | user-group name     | String    |
+| group_name    | yes       | user-group name     | String    |
 
 
 **URL-encoded Form Parameters** 
