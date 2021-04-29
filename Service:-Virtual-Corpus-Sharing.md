@@ -6,7 +6,7 @@ _allows users to share their virtual corpora (VC) with a group of users. This se
 
 **Method:** POST
 
-**Service URL:** _root/vc/~{vcCreator}/{vcName}/share/@{groupName}_
+**Service URL:** _root/vc/~{vc_creator}/{vc_name}/share/@{group_name}_
 
 ## Parameters
 **Header Parameters**
@@ -21,9 +21,9 @@ _allows users to share their virtual corpora (VC) with a group of users. This se
 
 | Name          | Required  | Description         | Type   | 
 | :------------ | :-------- | :------------------ | :----- |
-| vcCreator     | yes       | the username of the virtual corpus creator   | String    |
-| vcName        | yes       | virtual corpus name   | String    |
-| groupName     | yes       | user-group name       | String    |
+| vc_creator     | yes       | the username of the virtual corpus creator   | String    |
+| vc_name        | yes       | virtual corpus name   | String    |
+| group_name     | yes       | user-group name       | String    |
 
 ## Examples
 
