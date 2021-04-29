@@ -6,7 +6,7 @@ _Deletes a user group of a user. Only group owners and system admins can delete 
 
 **Method:** DELETE
 
-**Service URL:** _root/group/@{group-name}_
+**Service URL:** _root/group/@{group_name}_
 
 ## Parameters
 **Header Parameter**
@@ -21,7 +21,7 @@ _Deletes a user group of a user. Only group owners and system admins can delete 
 
 | Name   | Required  | Description | Type       | 
 | :----- | :-------- | :-----------| :--------- |
-| group-name   | yes    | the user-group name | String     |
+| group_name   | yes    | the user-group name | String     |
 
 ## Examples
 
