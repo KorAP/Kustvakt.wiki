@@ -6,7 +6,7 @@ _Invites users as members of a user-group. Only user-group admins and system adm
 
 **Method:** POST
 
-**Service URL:** _root/group/@{group-name}/invite_
+**Service URL:** _root/group/@{group_name}/invite_
 
 ## Parameters
 
@@ -23,7 +23,7 @@ _Invites users as members of a user-group. Only user-group admins and system adm
 
 | Name          | Required  | Description           | Type      | 
 | :------------ | :-------- | :-------------------- | :-------- |
-| group-name    | yes       | user group name       | String    |
+| group_name    | yes       | user group name       | String    |
 
 <br />
 
