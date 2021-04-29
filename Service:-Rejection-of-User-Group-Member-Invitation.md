@@ -6,7 +6,7 @@ _Sends a rejection to join a user group._
 
 **Method:** DELETE
 
-**Service URL:** _root/group/@{group-name}/unsubscribe_
+**Service URL:** _root/group/@{group_name}/unsubscribe_
 
 ## Parameters
 **Header Parameters**
@@ -19,7 +19,7 @@ _Sends a rejection to join a user group._
 
 | Name          | Required  | Description         | Type   | 
 | :------------ | :-------- | :------------------ | :----- |
-| group-name    | yes       | user-group name     | String |
+| group_name    | yes       | user-group name     | String |
 
 ## Examples
 
