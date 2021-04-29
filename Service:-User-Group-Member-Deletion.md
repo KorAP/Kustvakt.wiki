@@ -6,7 +6,7 @@ _Deletes a user-group member. Only the user-group admins of a group are allowed 
 
 **Method:** DELETE
 
-**Service URL:** _root/group/@{group-name}/~{member-username}_
+**Service URL:** _root/group/@{group_name}/~{member_username}_
 
 ## Parameters
 
@@ -22,8 +22,8 @@ _Deletes a user-group member. Only the user-group admins of a group are allowed 
 
 | Name          | Required  | Description           | Type      | 
 | :------------ | :-------- | :-------------------- | :-------- |
-| group-name       | yes       | user-group name         | String    |
-| member-username   | yes       | username of a group member | String |
+| group_name       | yes       | user-group name         | String    |
+| member_username   | yes       | username of a group member | String |
 
 ## Examples
 
