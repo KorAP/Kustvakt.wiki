@@ -6,7 +6,7 @@ _Lists all virtual corpora created by a user._
 
 **Method:** GET
 
-**Service URL:** _root/vc/~{vcCreator}_
+**Service URL:** _root/vc/~{vc_creator}_
 
 ## Parameters
 **Header Parameter**
@@ -19,7 +19,7 @@ _Lists all virtual corpora created by a user._
 
 | Name          | Required  | Description           | 
 | :------------ | :-------- | :-------------------- | 
-| vcCreator      | yes       | the username of the VC creator, must be the same as the authenticated user |
+| vc_creator      | yes       | the username of the VC creator, must be the same as the authenticated user |
 
 
 ## Examples
