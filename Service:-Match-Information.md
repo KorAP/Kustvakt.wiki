@@ -6,7 +6,7 @@ _Returns annotation data of a specified match_
 
 **Method:** GET
 
-**Service URL:** _root/corpus/{corpusId}/{docId}/{textId}/{matchId}_
+**Service URL:** _root/corpus/{corpus_id}/{doc_id}/{text_id}/{match_id}_
 
 ## Parameters
 
@@ -14,10 +14,10 @@ _Returns annotation data of a specified match_
 
 | name | required | description | type | example | 
 | :--- | :------- | :---------- | :--- | :------ | 
-| corpusId | yes | corpus id | String | GOE | 
-| docId | yes | document id | String | AGA | 
-| textId | yes | text id | String | 01784 | 
-| matchId | yes | match id describes the location of a match/hit in a text. | String | p4145-4146 | 
+| corpus_id | yes | corpus id | String | GOE | 
+| doc_id | yes | document id | String | AGA | 
+| text_id | yes | text id | String | 01784 | 
+| match_id | yes | match id describes the location of a match/hit in a text. | String | p4145-4146 | 
 
 <br />
 
