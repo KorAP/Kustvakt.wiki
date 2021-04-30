@@ -58,8 +58,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
     {
         "id": "9aHsGW6QflV13ixNpez",
         "name": "R statistical computing tool",
-        "description": "R is a free software environment for statistical computing 
-        and graphics.",
+        "description": "R is a free software environment for statistical computing and graphics.",
         "url": "https://www.r-project.org/",
         "registered_by":"dory",
         "type":"PUBLIC"
