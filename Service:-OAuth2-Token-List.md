@@ -46,32 +46,32 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 [
     {
         "token": "E1zpVmVl9Vbq3zBHo3EkMA",
-        "createdDate": "2019-11-21T10:58:44.277+01:00[Europe/Berlin]",
-        "expiryDate": "2020-02-19T10:58:44.277+01:00[Europe/Berlin]",
-        "userAuthenticationTime": "2019-11-21T10:58:44.201+01:00[Europe/Berlin]",
+        "created_date": "2019-11-21T10:58:44.277+01:00[Europe/Berlin]",
+        "expires_in": "31535999",
+        "user_authentication_time": "2019-11-21T10:58:44.201+01:00[Europe/Berlin]",
         "scopes": [
             "match_info",
             "search"
         ],
-        "clientId": "8bIDtZnH6NvRkW2Fq",
-        "clientName": "EasyPDF Exporter",
-        "clientDescription": "EasyPDF is a tool for exporting data to PDF.",
-        "clientUrl": "https://www.easypdf.org/"
+        "client_id": "8bIDtZnH6NvRkW2Fq",
+        "client_name": "EasyPDF Exporter",
+        "client_description": "EasyPDF is a tool for exporting data to PDF.",
+        "client_url": "https://www.easypdf.org/"
     },
     {
         "token": "YwwpQj0vGRaVfV2-oI7huA",
-        "createdDate": "2019-11-21T10:58:44.375+01:00[Europe/Berlin]",
-        "expiryDate": "2020-02-19T10:58:44.375+01:00[Europe/Berlin]",
-        "userAuthenticationTime": "2019-11-21T10:58:44.329+01:00[Europe/Berlin]",
+        "created_date": "2019-11-21T10:58:44.375+01:00[Europe/Berlin]",
+        "expires_in": "22961490",
+        "user_authentication_time": "2019-11-21T10:58:44.329+01:00[Europe/Berlin]",
         "scopes": [
             "match_info",
             "search"
         ],
-        "clientId": "9aHsGW6QflV13ixNpez",
-        "clientName": "R statistical computing tool",
-        "clientDescription": "R is a free software environment for statistical 
+        "client_id": "9aHsGW6QflV13ixNpez",
+        "client_name": "R statistical computing tool",
+        "client_description": "R is a free software environment for statistical 
          computing and graphics.",
-        "clientUrl": "https://www.r-project.org/"
+        "client_url": "https://www.r-project.org/"
     }
 ]
 </pre>
