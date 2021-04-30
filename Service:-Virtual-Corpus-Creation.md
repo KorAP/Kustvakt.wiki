@@ -12,7 +12,7 @@ _This service allows creating and publishing a VC at the same time by setting th
 
 **Method:** PUT
 
-**Service URL:** _root/vc/~{vcCreator}/{vcName}_
+**Service URL:** _root/vc/~{vc_creator}/{vc_name}_
 
 ## Parameters
 **Header Parameters**
@@ -28,8 +28,8 @@ _This service allows creating and publishing a VC at the same time by setting th
 
 | Name          | Required  | Description           | Type      | Example     |
 | :------------ | :-------- | :-------------------- | :-------- |:----------- |
-| vcCreator     | yes       | username of the vc creator, must be the same as the authenticated user or a system admin | String | dory | 
-| vcName        | yes       | virtual corpus name consisting only of alphabets, underscores, dashes or fullstops  | String    | Goethe-VC   |
+| vc_creator     | yes       | username of the vc creator, must be the same as the authenticated user or a system admin | String | dory | 
+| vc_name        | yes       | virtual corpus name consisting only of alphabets, underscores, dashes or fullstops  | String    | Goethe-VC   |
 
 **Request body** 
 
@@ -38,11 +38,11 @@ A JSON object with the following attributes:
 | Name          | Required  | Description           | Type      | Value /Example |
 | :------------ | :-------- | :-------------------- | :-------- |:-------------- |
 | type          | yes       | virtual corpus type   | VirtualCorpusType (enum) | SYSTEM <br /> PROJECT <br /> PRIVATE <br /> PUBLISHED |
-| corpusQuery   | yes       | corpus query defining the VC | String  | corpusSigle=GOE & creationDate since 1820 |
+| corpus_query   | yes       | corpus query defining the VC | String  | corpusSigle=GOE & creationDate since 1820 |
 | definition    | no        | a link to a VC definition file   | String    |  |
 | description   | no        | description of the virtual corpus   | String    | collection of Goethe works published since 1982 |
 | status        | no        | the status of the virtual corpus    | String    | e.g. experimental, stable |
-| isCached      | no        | determine if the VC is to be cached | boolean    | default false           |
+| is_cached      | no        | determine if the VC is to be cached | boolean    | default false           |
 
 ## Examples
 
@@ -53,7 +53,7 @@ curl --request PUT -H 'Content-Type: application/json'
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     -d '{"type": "PRIVATE", "corpusQuery": "corpusSigle=GOE & creationDate 
+     -d '{"type": "PRIVATE", "corpus_query": "corpusSigle=GOE & creationDate 
        since 1820"}' 
      http://localhost:8089/api/v1.0/vc/~username/Goethe-VC
 </pre>
@@ -63,7 +63,7 @@ curl --request PUT -H 'Content-Type: application/json'
 <pre>
 curl --request PUT -H 'Content-Type: application/json' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d '{"type": "PRIVATE", "corpusQuery": "corpusSigle=GOE & creationDate 
+     -d '{"type": "PRIVATE", "corpus_query": "corpusSigle=GOE & creationDate 
         since 1820"}' 
      http://localhost:8089/api/v1.0/vc/~username/Goethe-VC
 </pre>
