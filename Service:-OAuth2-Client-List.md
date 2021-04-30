@@ -32,7 +32,7 @@ URL-encoded form parameters
 
 **Request**
 
-List all clients registered by the authenticated user
+List all clients registered by an authenticated user
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
@@ -41,7 +41,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
      http://localhost:8089/api/v1.0/oauth2/client/list
 </pre>
 
-List all clients authorized by the authenticated user
+List all clients authorized by an authenticated user
 
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
@@ -56,17 +56,21 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 <pre>
 [
     {
-        "clientId": "9aHsGW6QflV13ixNpez",
-        "clientName": "R statistical computing tool",
+        "id": "9aHsGW6QflV13ixNpez",
+        "name": "R statistical computing tool",
         "description": "R is a free software environment for statistical computing 
         and graphics.",
-        "url": "https://www.r-project.org/"
+        "url": "https://www.r-project.org/",
+        "registered_by":"dory",
+        "type":"PUBLIC"
     },
     {
         "clientId": "8bIDtZnH6NvRkW2Fq",
         "clientName": "EasyPDF Exporter",
         "description": "EasyPDF is a tool for exporting data to PDF.",
-        "url": "https://www.easypdf.org/"
+        "url": "https://www.easypdf.org/",
+        "registered_by":"dory",
+        "type":"PUBLIC"
     }
 ]
 </pre>
