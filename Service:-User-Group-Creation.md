@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Creates a user group with the group creator (the authenticated user) as the only member, or updates the user-group if it exists. Other members can be invited to the group by using the [group-member invitation API](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation). In the service URL, ```group_name``` is marked with @ as a prefix. If the specified user-group exists, the service returns HTTP status 204 No Content, otherwise 201 Created._ 
+_Creates a user group with the group creator (the authenticated user) as the only member, or updates the user-group if it exists. Other members can be invited to the group by using the [group-member invitation API](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation). In the service URL, ```groupName``` is marked with @ as a prefix. If the specified user-group exists, the service returns HTTP status 204 No Content, otherwise 201 Created._ 
 
 _A group creator is the group owner and automatically granted with ```USER_GROUP_ADMIN``` and ```VC_ACCESS_ADMIN``` roles. User group admins have privileges to manage user-group members such as inviting users as group members. On the other hand, VC access admin have privileges to manage group VC such as sharing a VC to the group._
 
@@ -8,7 +8,7 @@ _A group creator is the group owner and automatically granted with ```USER_GROUP
 
 **Method:** PUT
 
-**Service URL:** _root/group/@{group_name}_
+**Service URL:** _root/group/@{groupName}_
 
 ## Parameters
 
@@ -25,7 +25,7 @@ _A group creator is the group owner and automatically granted with ```USER_GROUP
 
 | Name     | Required  | Description           | Type      | 
 | :------- | :-------- | :-------------------- | :-------- |
-| group_name     | yes       | user-group name consisting only of alphabets, underscores, dashes or fullstops | String |
+| groupName     | yes       | user-group name consisting only of alphabets, underscores, dashes or fullstops | String |
 
 <br />
 
