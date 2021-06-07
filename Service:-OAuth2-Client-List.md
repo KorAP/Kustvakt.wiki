@@ -58,16 +58,16 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
     {
         "client_id": "9aHsGW6QflV13ixNpez",
         "client_name": "R statistical computing tool",
-        "description": "R is a free software environment for statistical computing and graphics.",
-        "url": "https://www.r-project.org/",
+        "client_description": "R is a free software environment for statistical computing and graphics.",
+        "client_url": "https://www.r-project.org/",
         "registered_by":"dory",
         "client_type":"PUBLIC"
     },
     {
         "client_id": "8bIDtZnH6NvRkW2Fq",
         "client_name": "EasyPDF Exporter",
-        "description": "EasyPDF is a tool for exporting data to PDF.",
-        "url": "https://www.easypdf.org/",
+        "client_description": "EasyPDF is a tool for exporting data to PDF.",
+        "client_url": "https://www.easypdf.org/",
         "registered_by":"dory",
         "client_type":"PUBLIC"
     }
