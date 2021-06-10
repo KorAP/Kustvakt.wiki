@@ -23,7 +23,7 @@ _resets the client secret of a client. The current client secret will be replace
 | Name       | Required  | Description | Type       |
 | :--------- | :-------- | :-----------| :--------- |
 | client_id   | yes        | the client id  | String     |
-| client_secret   | no, for public clients <br> yes, for confidential clients      | the client secret| String     |
+| client_secret   | yes     | the client secret| String     |
 
 ## Examples
 
