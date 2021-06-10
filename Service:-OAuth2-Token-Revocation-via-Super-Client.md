@@ -22,7 +22,7 @@ _revokes a refresh token of any user-authorized client via a super client, such 
 | Name        | Required  | Description | Type       |
 | :---------  | :-------- | :-----------| :--------- |
 | super_client_id   | yes       | a super client id  | String     |
-| super_client_secret   | no, for public clients <br> yes, for confidential clients      | the super client secret| String     |
+| super_client_secret   | yes      | the super client secret| String     |
 | token       | yes       | a refresh token or an access token | String     |
 
 
