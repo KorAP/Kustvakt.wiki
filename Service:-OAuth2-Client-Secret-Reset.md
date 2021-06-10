@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_resets the client secret of a client. The current client secret will be replaced with a new one. Reseting client secret does not revokes any tokens. Client owner and client authentication are required. This service is not part of the official OAuth2 specification._
+_resets the client secret of a client. The current client secret will be replaced with a new one. Reseting client secret does not revoke any tokens. Client owner and client authentication are required. This service is not part of the official OAuth2 specification._
 
 **Available in:** full version
 
