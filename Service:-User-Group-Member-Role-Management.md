@@ -30,8 +30,8 @@ _Adds or deletes roles of active user-group members. Only user-group admins and 
 
 | Name          | Required  | Description         | Type   | 
 | :------------ | :-------- | :------------------ | :----- |
-| member_username | yes       | the username of a group member      | String    |
-| role_id       | yes       | role id that should be assign to the member, multiple roles can be assigned by specifying the parameters multiple times       | List<Integer>    |
+| memberUsername | yes       | the username of a group member      | String    |
+| roleId       | yes       | role id that should be assign to the member, multiple roles can be assigned by specifying the parameters multiple times       | List<Integer>    |
 
 ## Examples
 
@@ -42,7 +42,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     -d 'member_username=marlin&role_id=1&role_id=2'
+     -d 'memberUsername=marlin&roleId=1&roleId=2'
      http://localhost:8089/api/v1.0/group/@marlin-group/role/add
 </pre>
 
@@ -51,14 +51,14 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
-     -d 'member_username=nemo&role_id=1&role_id=2' 
+     -d 'memberUsername=nemo&roleId=1&roleId=2' 
      http://localhost:8089/api/v1.0/group/@dory-group/role/add
 </pre>
 
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
-     -d 'member_username=nemo&role_id=2'
+     -d 'memberUsername=nemo&roleId=2'
      http://localhost:8089/api/v1.0/group/@dory-group/role/delete
 </pre>
 
