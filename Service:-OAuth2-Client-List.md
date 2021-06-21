@@ -23,8 +23,8 @@ URL-encoded form parameters
 
 | Name        | Required  | Description | Type       | 
 | :---------- | :-------- | :-----------| :--------- | 
-| client_id   | yes       | A super client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |
-| client_secret | yes, for confidential clients | A super client secret obtained on client registration.| String     |
+| super_client_id   | yes       | A super client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |
+| super_client_secret | yes, for confidential clients | A super client secret obtained on client registration.| String     |
 | authorized_only | no, default:false | Determines if only user-authorized clients should be listed, instead of all user-registered clients | Boolean     |
 
 
@@ -36,7 +36,7 @@ List all clients registered by an authenticated user
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d 'client_id=fCBbQkA2YzIxYmY1Ng==&client_secret=
+     -d 'super_client_id=fCBbQkA2YzIxYmY1Ng==&super_client_secret=
          Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV' 
      http://localhost:8089/api/v1.0/oauth2/client/list
 </pre>
@@ -46,7 +46,7 @@ List all clients authorized by an authenticated user
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d 'authorized_only=true&client_id=fCBbQkA2YzIxYmY1Ng==&client_secret=
+     -d 'authorized_only=true&super_client_id=fCBbQkA2YzIxYmY1Ng==&super_client_secret=
          Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV' 
      http://localhost:8089/api/v1.0/oauth2/client/list
 </pre>
