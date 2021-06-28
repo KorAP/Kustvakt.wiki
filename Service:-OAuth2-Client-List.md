@@ -1,6 +1,10 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_lists all clients registered by a user for client management. If ```authorized_only``` parameter is set ```true```, lists all authorized clients of a user having active refresh tokens (not revoked, not expired), except the requesting super clients. The list is intended to facilitate users revoking any suspicious and misused access or refresh tokens. This service is not part of the general OAuth2 specification. Only super clients are allowed to use this service. It requires user and super client authentications._
+_lists all clients registered by a user for client management._ 
+
+_This service is not part of the general OAuth2 specification. Only super clients are allowed to use this service. It requires user and super client authentications._ 
+
+_If ```authorized_only``` parameter is set ```true```, lists all authorized clients of a user having active refresh tokens (not revoked, not expired), except the requesting super clients. The list is intended to facilitate users revoking any suspicious and misused access or refresh tokens._
 
 **Available in:** full version
 
