@@ -18,7 +18,7 @@ Right click on your new Kustvakt project > Configure > Convert to Maven project
 
 ## Installing lombok 
 
-When working with an IDE, you would probably need to install lombok manually. Please install lombok version 1.16.6, newer versions are not compatible.
+When working with an IDE, you would probably need to install lombok manually. Please install lombok version 1.16.6. Newer versions are not compatible.
 
 Go to the directory of your lombok.jar, e.g ```~/.m2/repository/org/projectlombok/lombok/1.16.6```
 
