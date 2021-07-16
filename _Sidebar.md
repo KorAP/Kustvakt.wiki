@@ -1,5 +1,6 @@
 ## Advanced Setting
 
+* [Importing Kustvakt to Eclipse](https://github.com/KorAP/Kustvakt/wiki/Importing-Kustvakt-to-Eclipse)
 * [Settings for IDE](https://github.com/KorAP/Kustvakt/wiki/Setting-for-IDE)
 * [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
 * [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
