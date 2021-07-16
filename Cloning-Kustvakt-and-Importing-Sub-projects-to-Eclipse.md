@@ -4,7 +4,7 @@ The following instructions guide you to clone Kustvakt via Git and import its su
 
 2. Run `git clone https://github.com/KorAP/Kustvakt.git`
 
-  <img src="https://github.com/KorAP/Kustvakt/wiki/git-clone.png" width="500">
+   <img src="https://github.com/KorAP/Kustvakt/wiki/git-clone.png" width="500">
 
 3. Run Eclipse. On the top right menu, navigate to `File` > Click `Import`
 
