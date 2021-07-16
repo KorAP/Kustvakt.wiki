@@ -1,21 +1,3 @@
-## Importing Kustvakt from Git
-### Eclipse
-On the top right menu navigate to
-File > Import > Git > Projects from Git > clone URI
-
-<img src="https://github.com/KorAP/Kustvakt/wiki/import-from-git.png" width="450">
-
-Fill in the form as shown in the picture above > next
-
-Select master branch > next
-
-Specify project directory > next
-
-Import as general project > finish
-
-Right click on your new Kustvakt project > Configure > Convert to Maven project
-
-
 ## Installing lombok 
 
 When working with an IDE, you would probably need to install lombok manually. Please install lombok version 1.16.6. Newer versions are not compatible.
