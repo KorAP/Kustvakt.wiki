@@ -30,3 +30,7 @@ Kustvakt can support multiple API versions. In the config file, these versions m
 <pre>
 supported.api.version=v1.0 v0.1
 </pre>
+
+## Running Kustvakt Server in an IDE
+
+In an IDE, you can run ```KustvaktLiteServer``` or ```KustvaktServer``` as a normal Java application.
