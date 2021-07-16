@@ -20,4 +20,4 @@ The following instructions guide you to clone Kustvakt via Git and import its su
 
    <img src="https://github.com/KorAP/Kustvakt/wiki/eclipse-project-explorer.png" width="300">
 
-   Notice that the projects still have errors, because it is necessary to install lombok and set up the annotation processor.
+   Notice that the projects still have errors, because it is still necessary to [install lombok](https://github.com/KorAP/Kustvakt/wiki/Installing-Lombok) and [set up the annotation processor](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processor).
