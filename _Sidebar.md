@@ -2,7 +2,7 @@
 
 * [Importing Kustvakt to Eclipse](https://github.com/KorAP/Kustvakt/wiki/Cloning-Kustvakt-and-Importing-Sub-projects-to-Eclipse)
 * [Installing Lombok](https://github.com/KorAP/Kustvakt/wiki/Installing-Lombok)
-* [Setting Annotation Processor](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processor)
+* [Setting annotation processors](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processor)
 * [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
 * [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
 
