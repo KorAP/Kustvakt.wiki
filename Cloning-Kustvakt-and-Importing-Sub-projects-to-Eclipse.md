@@ -1,4 +1,4 @@
-The following instructions guide you to clone Kustvakt via Git and import its sub-projects into Eclipse.
+The following instructions guide you to clone Kustvakt via Git and import its sub-projects into Eclipse (tested using Eclipse IDE for Enterprise Java and Web Developers version 4.19.0).
 
 We will start with cloning the Kustvakt repository using a terminal.
 
