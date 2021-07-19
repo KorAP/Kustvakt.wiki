@@ -1,15 +1,15 @@
-Kustvakt full version makes use of Java annotation processor for referencing properties of database entities. It should be set according to your IDE.
+Kustvakt full version uses annotation processors for referencing the properties of database entities. The annotation processors should be set according to your IDE.
 
 ### Eclipse
 
-Right click on your project > Java compiler > Annotation Processing 
-* Enable project specific settings
-* Enable annotation processing 
+For Eclipse (tested using Eclipse IDE for Enterprise Java and Web Developers version 4.19.0), please install **m2e-apt** for automatic annotation processing setup based-on the maven configuration.
 
-<img src="https://github.com/KorAP/Kustvakt/wiki/annotation-processing.png" width="700">
+After installing m2e-apt, navigate to `Windows` > `Preferences`.
 
-Annotation Processing > Factory Path
-* Enable project specific settings
-* Add JPA and Hibernate JPA metamodel generator jars
+Under `Maven`, click on `Annotation Processing`.
 
-<img src="https://github.com/KorAP/Kustvakt/wiki/factory-path.png" width="800">
+For the annotation processing mode, select `Automatically configure JDT APT`
+
+<img src="https://github.com/KorAP/Kustvakt/wiki/eclipse-annotation-processing.png" width="550">
+
+Clean and re-build your project.
