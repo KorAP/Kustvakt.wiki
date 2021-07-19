@@ -39,7 +39,7 @@ Now we are switching to Eclipse.
 
 
 
-   Notice that the projects still have errors, because it is still necessary to [install lombok](https://github.com/KorAP/Kustvakt/wiki/Installing-Lombok) and [set up the annotation processor](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processor).
+   Notice that the projects still have errors, because it is still necessary to [install lombok](https://github.com/KorAP/Kustvakt/wiki/Installing-Lombok) and [set up the annotation processors](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processor).
 
    
 
