@@ -1,4 +1,4 @@
-### ** WARNING: This service is disabled and not maintained anymore.
+### ** WARNING: This service is unstable and in testing.**
 
 _Returns query result for the given JSON query._
 
@@ -21,10 +21,11 @@ KoralQuery (see [documentation](http://korap.github.io/Koral/) and [Query Serial
 ## Examples
 
 **Request example with cURL**
-<pre>
-curl -d '{"query":{"wrap":{"@type":"koral:term","layer":"orth",
-"match":"match:eq","key":"Wasser"},"@type":"koral:token"}}' 
-http://localhost:8089/api/search
+
+<pre> curl -d '{"query":{"wrap":{"@type":"koral:term","layer":"orth", "match":"match:eq","key":"Wasser"},"@type":"koral:token"}}' http://localhost:8089/api/search </pre>
+
+**Request example using an external file**
+<pre> curl -d @koralQueryFile 'http://localhost:8089/api/search'
 </pre>
 
 **Output example**
