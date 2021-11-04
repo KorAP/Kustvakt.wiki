@@ -5,6 +5,7 @@
 * [Setting annotation processors](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processors)
 * [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
 * [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
+* [Disabling query rewrites](https://github.com/KorAP/Kustvakt/wiki/Disabling-Query-Rewrites)
 
 ## Authentication and Authorization services
 
