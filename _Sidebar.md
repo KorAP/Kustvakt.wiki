@@ -50,6 +50,7 @@
 ## Administrative services
 
 * [Closing index reader](https://github.com/KorAP/Kustvakt/wiki/Service:-Closing-Index-Reader)
+* [Retrieving field values](https://github.com/KorAP/Kustvakt/wiki/Field-Value-Retrieval)
 * [Administrative user group list](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List-(System-Admin))
 * [Administrative user group retrieval](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Retrieval-(System-Admin))
 * [Administrative virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List-(System-Admin))
