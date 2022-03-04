@@ -11,7 +11,7 @@ _Besides, it is possible to request a new access token by using a refresh token.
 **Service URL:** _root/oauth2/token_
 
 ## Parameters
-**Header Parameters**
+### Header Parameters
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
@@ -20,7 +20,7 @@ _Besides, it is possible to request a new access token by using a refresh token.
 
 <br />
 
-**Request body**
+### Request body
 
 URL-encoded form parameters
 
@@ -32,7 +32,7 @@ URL-encoded form parameters
 
 <br />
 
-**Authorization code grant specific parameters**
+### Authorization code grant specific parameters
 
 | Name   | Required  | Description | Type       | 
 | :----- | :-------- | :-----------| :--------- | 
@@ -41,7 +41,7 @@ URL-encoded form parameters
 
 <br />
 
-**Password grant specific parameters**
+### Password grant specific parameters
 
 | Name   | Required  | Description | Type       | Example    |
 | :----- | :-------- | :-----------| :--------- | :-------- |
@@ -51,7 +51,7 @@ URL-encoded form parameters
 
 <br />
 
-**Refresh token grant specific parameters**
+### Refresh token grant specific parameters
 
 | Name   | Required  | Description | Type       | Example    |
 | :----- | :-------- | :-----------| :--------- | :-------- |
