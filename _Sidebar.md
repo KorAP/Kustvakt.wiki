@@ -1,11 +1,7 @@
-## Advanced Setting
+## Search services
 
-* [Importing Kustvakt to Eclipse](https://github.com/KorAP/Kustvakt/wiki/Cloning-Kustvakt-and-Importing-Sub-projects-to-Eclipse)
-* [Installing Lombok](https://github.com/KorAP/Kustvakt/wiki/Installing-Lombok)
-* [Setting annotation processors](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processors)
-* [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
-* [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
-* [Disabling query rewrites](https://github.com/KorAP/Kustvakt/wiki/Disabling-Query-Rewrites)
+* [Search](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
+* [Match information](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-Information)
 
 ## Authentication and Authorization services
 
@@ -23,11 +19,6 @@
 * [OAuth2 client list](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-List)
 * [OAuth2 token list](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-List)
 * [OAuth2 token revocation via super client](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-Revocation-via-Super-Client)
-
-## Search services
-
-* [Search](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
-* [Match information](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-Information)
 
 ## User group services 
 
@@ -68,3 +59,12 @@
 * [Resource description](https://github.com/KorAP/Kustvakt/wiki/Service:-Resource-Description)
 * [Foundry description](https://github.com/KorAP/Kustvakt/wiki/Service:-Foundry-Description)
 * [Layer description](https://github.com/KorAP/Kustvakt/wiki/Service:-Layer-Description)
+
+## Advanced Setting
+
+* [Importing Kustvakt to Eclipse](https://github.com/KorAP/Kustvakt/wiki/Cloning-Kustvakt-and-Importing-Sub-projects-to-Eclipse)
+* [Installing Lombok](https://github.com/KorAP/Kustvakt/wiki/Installing-Lombok)
+* [Setting annotation processors](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processors)
+* [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
+* [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
+* [Disabling query rewrites](https://github.com/KorAP/Kustvakt/wiki/Disabling-Query-Rewrites)
