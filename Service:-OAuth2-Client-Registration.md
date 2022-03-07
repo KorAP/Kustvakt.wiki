@@ -22,10 +22,10 @@ _registers an application as an OAuth2 client. Before starting an authorization,
 
 A JSON object with the following attributes:
 
-| Name   | Required  | Description | Type       | Example     |
+| Name   | Required  | Description | Type       | Value     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
-| name   | yes       | the application name| String     | MyOAuth2Client |
-| type   | yes       | determines whether the application can store credentials (client secret) or not. Public clients cannot, whilst confidential clients can. [See RFC 6749 Section 2.1](https://tools.ietf.org/html/rfc6749#section-2.1) | OAuth2ClientType     | PUBLIC, CONFIDENTIAL |
+| name   | yes       | the application name| String     | e.g MyOAuth2Client |
+| type   | yes       | determines whether the application can store credentials (client secret) or not. Public clients cannot, whilst confidential clients can (see [RFC 6749 Section 2.1](https://tools.ietf.org/html/rfc6749#section-2.1)). The value must be in capital letters. | OAuth2ClientType     | PUBLIC, CONFIDENTIAL |
 | description   | yes       | description about the application | String     |  |
 | url   | no       | the application URL | String     |  |
 | redirect_uri   | no       | the application callback URI where the authorization code are to be sent | String     |  |
