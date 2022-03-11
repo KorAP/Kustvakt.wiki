@@ -35,7 +35,7 @@ URL-encoded form parameters
 
 **Request**
 
-<pre>
+```
 curl --verbose 
      -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
@@ -44,11 +44,11 @@ curl --verbose
          &redirect_uri=http://example.client.com/redirect&scope=username
          &state=8lv2i7stdgp5u1' 
      http://localhost:8089/api/oauth2/authorize
-</pre>
+```
 
 **Response**
 
-<pre>
+```
 < HTTP/1.1 307 Temporary Redirect
 < Date: Wed, 04 Jul 2018 14:52:05 GMT
 < Location: http://example.client.com/redirect?code=e9f492cce19f78f4ccfa1bd309760250
@@ -56,7 +56,7 @@ curl --verbose
 < Content-Type: application/json;charset=utf-8
 < Content-Length: 0
 < Server: Jetty(9.4.8.v20171121)
-</pre>
+```
 
 ## References
 Hardt, D., Ed., _The OAuth 2.0 Authorization Framework_, RFC 6749, October 2012. [Online]. Available: https://tools.ietf.org/html/rfc6749
