@@ -39,16 +39,17 @@ curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ='
 **Response**
 <pre>
 {
-    "id": "r6RMbLdMG3n4JLbMt9Ndbm",
-    "name": "My desktop client",
-    "description": "a  desktop client",
-    "url": "http://desktop.client.com",
-    "redirect_uri": "http://desktop.client.com/redirect",
-    "type": "CONFIDENTIAL",
-    "source": {"name":"plugin"},
-    "permitted": true,
-    "registered_by": "username",
-    "registration_date": "2022-04-26T08:29:29.554+02:00[Europe/Berlin]",
-    "refresh_token_expiry": 31536000
+  "source" : {
+    "plugin" : "source"
+  },
+  "permitted" : false,
+  "super" : false,
+  "client_id" : "r6RMbLdMG3n4JLbMt9Ndbm",
+  "client_name" : "Plugin",
+  "client_type" : "CONFIDENTIAL",
+  "client_description" : "This is a plugin test client.",
+  "registration_date" : "2022-05-04T12:56:15.795+02:00[Europe/Berlin]",
+  "registered_by" : "username",
+  "refresh_token_expiry" : 7776000
 }
 </pre>
