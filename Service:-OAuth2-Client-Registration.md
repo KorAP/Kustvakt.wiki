@@ -2,6 +2,8 @@
 
 _registers an application as an OAuth2 client. Before starting an authorization, applications have to be registered first. Only registered users are allowed to register applications._
 
+_OAuth2 clients may be plugins that can be installed within a super client, e.g. Kalamar. Plugins have an additional properties `source`._
+
 **Available in:** full version
 
 **Method:** POST
@@ -29,6 +31,8 @@ A JSON object with the following attributes:
 | description   | yes       | description about the application | String     |  |
 | url   | no       | the application URL | String     |  |
 | redirect_uri   | no       | the application callback URI where the authorization code are to be sent | String     |  |
+| refreshTokenExpiry   | no       | defines a custom expiry for refresh token in seconds, by default 31536000 seconds equals to 1 year of time | int     |  |
+| source   | no       | describes a plugin source in JSON | JSON     |  |
 
 ## Examples
 
@@ -66,6 +70,27 @@ curl -H "Content-Type: application/json"
 <pre>
 {"client_id": "fCBbQkA0YTYwYzYwOQ=="}
 </pre>
+
+**Registering a plugin**
+<pre>
+curl -H "Content-Type: application/json" 
+     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+     -d '{"name":"My plugin","type":"CONFIDENTIAL","description":" a 
+         plugin","url":"http://example.plugin.com",
+        "redirect_uri":"http://example.plugin.com/redirect",
+        "refreshTokenExpiry" : 7776000,
+        "source": {"name"}:"{My plugin}"}'   
+     http://localhost:8089/api/oauth2/client/register
+</pre>
+
+**Response**
+<pre>
+{
+  "client_id" : "tG6HNFmrt7dm7RHJNmGh9H",
+  "client_secret" : "NHInXJ7EmYUiC-EPu18EYg"
+}
+</pre>
+
 
 ## References
 Hardt, D., Ed., _The OAuth 2.0 Authorization Framework_, RFC 6749, October 2012. [Online]. Available: https://tools.ietf.org/html/rfc6749
