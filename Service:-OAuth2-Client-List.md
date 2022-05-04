@@ -60,18 +60,40 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 <pre>
 [
     {
-        "client_id": "9aHsGW6QflV13ixNpez",
-        "client_name": "R statistical computing tool",
-        "client_description": "R is a free software environment for statistical computing and graphics.",
-        "client_url": "https://www.r-project.org/",        
-        "client_type":"PUBLIC"
+        "permitted": true,
+        "super": false,
+        "client_id": "MfJMHP77FrM4pbN46rtHdM",
+        "client_name": "Confidential client",
+        "client_type": "CONFIDENTIAL",
+        "client_description": "This is a confidential test client.",
+        "client_url": "http://example.client.com",
+        "client_redirect_uri": "https://example.client.com/redirect",
+        "registration_date": "2022-05-04T13:04:34.415+02:00[Europe/Berlin]",
+        "registered_by": "username",
+        "refresh_token_expiry": 31536000
     },
     {
-        "client_id": "8bIDtZnH6NvRkW2Fq",
-        "client_name": "EasyPDF Exporter",
-        "client_description": "EasyPDF is a tool for exporting data to PDF.",
-        "client_url": "https://www.easypdf.org/",
-        "client_type":"PUBLIC"
+        "permitted": true,
+        "super": false,
+        "client_id": "JR9JGf6FmTp7bNR4H7NbPb",
+        "client_name": "Public client",
+        "client_type": "PUBLIC",
+        "client_description": "This is a public client.",
+        "registration_date": "2022-05-04T13:02:38.558+02:00[Europe/Berlin]",
+        "registered_by": "username",
+        "refresh_token_expiry": 0
+    },
+    {
+        "source": {"plugin": "source"},
+        "permitted": false,
+        "super": false,
+        "client_id": "6PM7bhd9JrJ6rmJmLf9Jnr",
+        "client_name": "Plugin",
+        "client_type": "CONFIDENTIAL",
+        "client_description": "This is a plugin test client.",
+        "registration_date": "2022-05-04T12:59:48.826+02:00[Europe/Berlin]",
+        "registered_by": "username",
+        "refresh_token_expiry": 7776000
     }
 ]
 </pre>
