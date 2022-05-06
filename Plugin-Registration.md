@@ -1,0 +1,26 @@
+_Plugins should be registered as OAuth2 clients, although they may not necessarily need authorization. [OAuth2 client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration) describes the registration procedure including the required parameters._
+
+_Particularly for plugins, the registration requires parameter `source` describing the plugin settings. After registration, plugins have to be reviewed by admins and thus cannot be installed for a short time, until they are permitted._
+
+## Example
+
+**Registering a confidential client**
+
+<pre>
+curl -H "Content-Type: application/json" installable
+     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+     -d '{"name":"My plugin","type":"CONFIDENTIAL","description":" a 
+         plugin","url":"http://example.plugin.com",
+        "redirect_uri":"http://example.plugin.com/redirect",
+        "refreshTokenExpiry" : 7776000,
+        "source": {"name"}:"{My plugin}"}'   
+     http://localhost:8089/api/oauth2/client/register
+</pre>
+
+**Response**
+<pre>
+{
+  "client_id" : "tG6HNFmrt7dm7RHJNmGh9H",
+  "client_secret" : "NHInXJ7EmYUiC-EPu18EYg"
+}
+</pre>
