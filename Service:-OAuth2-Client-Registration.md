@@ -13,9 +13,9 @@ _OAuth2 clients may be plugins that can be installed within a super client, e.g.
 ## Parameters
 **Header Parameters**
 
-| Name          | Required  | Description           | Value     |
+| Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with custom scheme: Api | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with scheme: Bearer, Api           | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
 | Content-Type  | yes       | content type of the input data | application/json|
 
 <br />
