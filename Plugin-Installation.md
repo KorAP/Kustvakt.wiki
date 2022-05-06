@@ -40,6 +40,8 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 
 **Successful installation**
 
+* `super_client_id` indicates where the plugin has been installed.
+
 ```
 {
     "name": "Confidential plugin",
@@ -51,7 +53,11 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 }
 ```
 
+
+
 **Redundant installation**
+
+* Plugins can only be installed once by a user within a super client.
 
 ```
 {
