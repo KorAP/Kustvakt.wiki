@@ -1,3 +1,5 @@
+### ** WARNING: This service is experimental and may change without any notice.
+
 _Plugins can be installed within a super client, if they have been reviewed by administrators and are permitted to be used within the super client._
 
 **Available in:** full version
