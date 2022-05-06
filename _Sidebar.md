@@ -6,13 +6,13 @@
 ## Authentication and Authorization services
 
 * [User authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token)
-* [OAuth2 client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration)
 * [OAuth2 authorization request](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)
 * [OAuth2 token](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token)
 * [OAuth2 token revocation](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-Revocation)
 
 ### Client services
 
+* [OAuth2 client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration)
 * [OAuth2 client info](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Info)
 * [OAuth2 client deregistration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Deregistration)
 * [OAuth2 client secret reset](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Secret-Reset)
@@ -22,6 +22,13 @@
 * [OAuth2 client list](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-List)
 * [OAuth2 token list](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-List)
 * [OAuth2 token revocation via super client](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-Revocation-via-Super-Client)
+
+
+
+## Plugin services
+* [Plugin registration](https://github.com/KorAP/Kustvakt/wiki/Plugin-Registration)
+* [Plugin installation](https://github.com/KorAP/Kustvakt/wiki/Plugin-Installation)
+* [Plugin list](https://github.com/KorAP/Kustvakt/wiki/Plugin-List)
 
 ## User group services 
 
