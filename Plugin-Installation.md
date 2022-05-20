@@ -11,7 +11,7 @@ _Plugins can be installed within a super client, if they have been reviewed by a
 ## Parameters
 **Header Parameters**
 
-| Name          | Required  | Authentication scheme | Value     |
+| Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded|
