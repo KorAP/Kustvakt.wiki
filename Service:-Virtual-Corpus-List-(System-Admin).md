@@ -13,7 +13,8 @@ _Lists virtual corpora by creator and type. This service is limited for system a
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with scheme: Bearer, Api           | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | Bearer  | OAuth2 access token | 
+|               |           | Basic (for testing only) | username and password encoded in Base64 |
 
 <br />
 
