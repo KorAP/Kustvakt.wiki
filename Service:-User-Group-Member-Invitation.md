@@ -14,7 +14,7 @@ _Invites users as members of a user-group. Only user-group admins and system adm
 
 | Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with scheme: Bearer, Api           | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token | 
 | Content-Type  | yes       | content type of the input data | x-www-form-urlencoded |
 
 <br />
