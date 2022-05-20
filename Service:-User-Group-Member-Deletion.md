@@ -14,7 +14,7 @@ _Deletes a user-group member. Only the user-group admins of a group are allowed 
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with scheme: Bearer, Api           | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token | 
 
 <br />
 
