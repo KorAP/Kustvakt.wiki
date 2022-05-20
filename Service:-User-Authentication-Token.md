@@ -1,3 +1,5 @@
+### ** WARNING: This service has been deprecated and is not maintained anymore
+
 _Returns a token of type API used for authentication purposes. Further requests to restricted resources should include an authentication token in the Authorization header. API tokens must be indicated with authentication scheme "Api" in the Authorization header._
 
 **Available in:** full version
