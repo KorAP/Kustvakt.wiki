@@ -13,7 +13,7 @@ _allows users to share their virtual corpora (VC) with a group of users. This se
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with custom scheme: Bearer, Api           | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token | 
 
 <br />
 
