@@ -19,7 +19,7 @@ _This service allows creating and publishing a VC at the same time by setting th
 
 | Name          | Required  | Description | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with schemes: Bearer, Api           | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token | 
 | Content-Type  | yes       | content type of the input data | application/json|
 
 <br />
