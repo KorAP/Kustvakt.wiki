@@ -17,7 +17,7 @@ _If ```authorized_only``` parameter is set ```true```, lists all authorized clie
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with custom scheme: Bearer, Api | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token | 
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded |
 
 <br />
