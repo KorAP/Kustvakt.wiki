@@ -11,9 +11,10 @@ _Retrieves a user group by group-name. This function is limited for system admin
 ## Parameters
 **Header Parameter**
 
-| Name          | Required  | Authentication scheme | Value     |
+| Name          | Required  | HTTP Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with scheme: Bearer, Api           | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | Bearer  | OAuth2 access token | 
+|               |           | Basic (for testing only) | username and password encoded in Base64 |
 
 <br />
 
