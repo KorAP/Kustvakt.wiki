@@ -8,7 +8,7 @@
 * [OAuth2 authorization request](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)
 * [OAuth2 token](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token)
 * [OAuth2 token revocation](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-Revocation)
-* [User authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) (Deprecated)
+* [API token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) (Deprecated)
 
 ### Client services
 
