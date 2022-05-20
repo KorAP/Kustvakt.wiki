@@ -13,7 +13,7 @@ _removes an OAuth2 Client from the registry. All access tokens, refresh tokens a
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with custom scheme: Api containing user credentials | [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token | 
 
 <br />
 
