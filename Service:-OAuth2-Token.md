@@ -1,8 +1,18 @@
 _returns a JSON object containing an access token, possibly a refresh token, the token type and the token expiration in seconds. A refresh token is only given for confidential clients. Both public and confidential clients may issue multiple access tokens._
 
-_This service supports authorization code grant (exchanging authorization code with an access token, see [authorization code service](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)) and password grant. Password grant is only allowed for trusted clients, e.g. Kalamar._
+_This service supports:_
+*  **_Authorization code grant_**
 
-_Besides, it is possible to request a new access token by using a refresh token. When an access token is expired, a client may send a request with grant type ```refresh_token``` to this service. The given refresh token and all access tokens associated with it will be revoked. Moreover, a new access token and a new refresh token will be issued._
+   _Authorization code grant requires an authorization code to be exchanged with an access token, see [authorization code service](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)_
+
+* **_Password grant_**
+
+  _Password grant is only allowed for trusted/super clients, e.g. Kalamar._
+
+_For initial user authentication, only passwort grant works, because authorization code grant requires a user authentication token  in the [authorization request](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)._
+
+_It is possible to request a new access token by using a refresh token. When an access token is expired, a client may send a request with grant type ```refresh_token``` to this service. The given refresh token and all access tokens associated with it will be revoked. Moreover, a new access token and a new refresh token will be issued._
+
 
 **Available in:** full version
 
