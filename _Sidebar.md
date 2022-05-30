@@ -1,6 +1,7 @@
 ## Search services
 
 * [Search](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
+* [Search Public Metadata](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-Public-Metadata)
 * [Match information](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-Information)
 
 ## Authentication and Authorization services
