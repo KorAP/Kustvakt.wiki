@@ -81,3 +81,4 @@
 * [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
 * [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
 * [Disabling query rewrites](https://github.com/KorAP/Kustvakt/wiki/Disabling-Query-Rewrites)
+* [Setting initial super client](https://github.com/KorAP/Kustvakt/wiki/Setting-Initial-Super-Client-for-User-Authentication)
