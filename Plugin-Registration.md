@@ -9,7 +9,7 @@ _Particularly for plugins, the registration requires parameter `source` describi
 **Registering a confidential client**
 
 <pre>
-curl -H "Content-Type: application/json" installable
+curl -H "Content-Type: application/json" 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
      -d '{"name":"My plugin","type":"CONFIDENTIAL","description":" a 
          plugin","url":"http://example.plugin.com",
