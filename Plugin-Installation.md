@@ -30,11 +30,7 @@ URL-encoded form parameters
 ### Request
 
 ```
-curl -H 'Content-Type: application/x-www-form-urlencoded' 
-     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d 'super_client_id=fCBbQkA2YzIxYmY1Ng==&super_client_secret=
-         Z0yTxWfoVPT3APmkU8mQoc7lyA9&client_id=52atrL0ajex_3_5imd9Mgw' 
-     http://localhost:8089/api/v1.0/oauth2/client/install
+curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' -d 'super_client_id=fCBbQkAyYzI4NzUxMg&super_client_secret=secret&client_id=52atrL0ajex_3_5imd9Mgw' http://localhost:8089/api/v1.0/oauth2/client/install
 ```
 
 
