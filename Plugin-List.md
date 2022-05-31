@@ -26,6 +26,7 @@ URL-encoded form parameters
 | :---------- | :-------- | :-----------| :--------- | 
 | super_client_id   | yes       | A super client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |
 | super_client_secret | yes | A super client secret obtained on client registration.| String     |
+| permitted_only | no | Determines if only permitted plugins should be listed or not. Default: false | Boolean     |
 
 ## Examples
 
