@@ -26,31 +26,54 @@ URL-encoded form parameters
 | :---------- | :-------- | :-----------| :--------- | 
 | super_client_id   | yes       | A super client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |
 | super_client_secret | yes | A super client secret obtained on client registration.| String     |
-| permitted_only | no | Determines if only permitted plugins should be listed or not. Default: false | Boolean     |
+| permitted_only | no | Determines if only permitted plugins should be listed or not. Default: false (All registered plugins will listed) | Boolean     |
 
 ## Examples
 
 ### Request
 
+Listing all registered plugins regardless their permitted status
+
 ```
 curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' -d 'super_client_id=fCBbQkAyYzI4NzUxMg&super_client_secret=secret' http://localhost:8089/api/v1.0/oauth2/client/plugins
+```
+
+Listing only permitted plugins
+
+```
+curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' -d 'super_client_id=fCBbQkAyYzI4NzUxMg&super_client_secret=secret&permitted_only=true' http://localhost:8089/api/v1.0/oauth2/client/plugins
 ```
 
 ### Response
 
 ```
 [
-    {
-        "source": {"id": "52atrL0ajex_3_5imd9Mgw"},
-        "super": false,
+     {
+        "source": {"key": "value"},
         "permitted": true,
+        "super": false,
         "client_id": "52atrL0ajex_3_5imd9Mgw",
-        "client_name": "Confidential plugin",
+        "client_name": "confidential client 2",
         "client_type": "CONFIDENTIAL",
-        "client_description": "Example confidential plugin",
-        "client_url": "https://confidential.plugin.com",
-        "registered_by": "username",
+        "client_description": "Nonsuper confidential client plugin without redirect URI",
+        "client_url": "http://example.client.de",
+        "registration_date": "2022-05-31T14:30:09+02:00[Europe/Berlin]",
+        "registered_by": "system",
         "refresh_token_expiry": 31536000
+    },
+    {
+        "source": {"key": "value"},
+        "permitted": true,
+        "super": false,
+        "client_id": "8bIDtZnH6NvRkW2Fq",
+        "client_name": "public client plugin with redirect uri",
+        "client_type": "PUBLIC",
+        "client_description": "Public client plugin with a registered redirect URI",
+        "client_url": "http://third.party.client.com",
+        "client_redirect_uri": "https://third.party.client.com/redirect",
+        "registration_date": "2022-05-31T14:30:09+02:00[Europe/Berlin]",
+        "registered_by": "system",
+        "refresh_token_expiry": 0
     }
 ]
 ```
