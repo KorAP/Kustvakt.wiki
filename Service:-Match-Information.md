@@ -57,7 +57,7 @@ curl -H 'Authorization: Bearer d4f57fd6b933bb79556abfa23b0e6170'
 
 
 **Response**
-```json
+```
 {
     "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
     "meta": {"version": "Krill-0.55.9"},
