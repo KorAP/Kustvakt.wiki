@@ -8,16 +8,11 @@ _Particularly for plugins, the registration requires parameter `source` describi
 
 **Registering a confidential client**
 
-<pre>
-curl -H "Content-Type: application/json" 
-     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d '{"name":"My plugin","type":"CONFIDENTIAL","description":" a 
-         plugin","url":"http://example.plugin.com",
-        "redirect_uri":"http://example.plugin.com/redirect",
-        "refreshTokenExpiry" : 7776000,
-        "source": {"name"}:"{My plugin}"}'   
-     http://localhost:8089/api/oauth2/client/register
-</pre>
+
+``` 
+curl -v -H "Content-Type: application/json" -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' -d '{"name":"My plugin","type":"CONFIDENTIAL","description":" a plugin","url":"http://example.plugin.com", "redirect_uri":"http://example.plugin.com/redirect","refresh_token_expiry" : 7776000,"source": {"name":"My plugin"}}' http://localhost:8089/api/v1.0/oauth2/client/register 
+```
+
 
 **Response**
 <pre>
