@@ -1,5 +1,7 @@
 _returns a JSON object containing an access token, possibly a refresh token, the token type and the token expiration in seconds. A refresh token is only given for confidential clients. Both public and confidential clients may issue multiple access tokens._
 
+_Clients can be registered using the [registration endpoint](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration). Because only trusted clients can register clients, this is usually done via Kalamar._
+
 _This service supports:_
 *  **_Authorization code grant_**
 
