@@ -4,6 +4,8 @@ _registers an application as an OAuth2 client. Before starting an authorization,
 
 _OAuth2 clients may be plugins that can be installed within a super client, e.g. Kalamar. Plugins have an additional properties `source`._
 
+_OAuth2 client registration is usually done via Kalamar (see the settings menu)._
+
 **Available in:** full version
 
 **Method:** POST
