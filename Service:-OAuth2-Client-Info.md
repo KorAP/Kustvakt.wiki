@@ -27,6 +27,7 @@ _This service is not part of the general OAuth2 specification. Only super client
 | client_id | yes | A client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration) | String     |
 
 **Request body** 
+
 URL-encoded form parameters
 
 | Name        | Required  | Description | Type       | 
