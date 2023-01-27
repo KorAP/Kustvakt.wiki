@@ -2,12 +2,12 @@
 
 _retrieves information of a registered OAuth2 client. If the OAuth2 client is a plugin, the information includes the plugin source._ 
 
-_This service is not part of the general OAuth2 specification. It requires user authentication._ 
+_This service is not part of the general OAuth2 specification. Only super clients are allowed to use this service. It requires super client authentications.._ 
 
 
 **Available in:** full version
 
-**Method:** GET
+**Method:** POST
 
 **Service URL:** _root/oauth2/client/{client_id}_
 
@@ -26,6 +26,14 @@ _This service is not part of the general OAuth2 specification. It requires user 
 | :---------- | :-------- | :-----------| :--------- | 
 | client_id | yes | A client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration) | String     |
 
+**Request body** 
+URL-encoded form parameters
+
+| Name        | Required  | Description | Type       | 
+| :---------- | :-------- | :-----------| :--------- | 
+| super_client_id   | yes       | A super client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |
+| super_client_secret | yes, for confidential clients | A super client secret obtained on client registration.| String     |
+
 
 ## Examples
 
@@ -33,6 +41,8 @@ _This service is not part of the general OAuth2 specification. It requires user 
 
 <pre>
 curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+     -d 'super_client_id=fCBbQkA2YzIxYmY1Ng==&super_client_secret=
+         Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV'  
      http://localhost:8089/api/v1.0/oauth2/client/r6RMbLdMG3n4JLbMt9Ndbm
 </pre>
 
