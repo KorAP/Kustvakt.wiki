@@ -30,7 +30,7 @@ _Kalamar as the web user interface of KorAP provides the authorization endpoint 
 | response_type   | yes       | The requested type of response. Only _code_ is supported. | String     |  code |
 | client_id   | yes       | The client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |  |
 | ~~client_secret~~   | ~~yes, for confidential clients~~ | ~~The client secret obtained on client registration.~~| ~~String~~     |  |
-| redirect_uri   | no, if it has been registered | The callback uri where the authorization code will be sent. It must be identical to the redirect uri registered on client registration. | String     |  |
+| redirect_uri   | no, if it has been registered | The callback URI where the authorization code will be sent. It must be identical to the redirect URI registered on client registration. The URI must be encoded by using URL / Percent encoding. | String     |  |
 | scope   | no       | The requested authorization scopes separated by space. If not specified, default scopes are assigned. | String     | username, email  |
 | state   | no, recommended | Any string value encoded in Base64 used to store specific data and/or prevent Cross-Site Request Forgery (CSRF) attacks. It will be returned unmodified and should be verified at the client side. | String     |  |
 
@@ -43,7 +43,7 @@ curl --verbose
      -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
      'http://localhost:8089/api/oauth2/authorize?response_type=code
-      &client_id=fCBbQkA2YzIxYmY1Ng==&redirect_uri=http://example.client.com/redirect
+      &client_id=fCBbQkA2YzIxYmY1Ng==&redirect_uri=http%3A%2F%2Fexample.client.com%2Fredirect
       &scope=search&state=8lv2i7stdgp5u1'
 ```
 
