@@ -13,7 +13,7 @@ _Lists all virtual corpora accesses available to the authenticated user, if the 
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with custom scheme: Bearer, Api | OAuth2 access token or [user authentication token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) | 
+| Authorization | yes       | HTTP authentication with custom scheme: Bearer | OAuth2 access token | 
 
 <br />
 
