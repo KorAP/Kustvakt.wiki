@@ -1,12 +1,12 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Plugins can be installed within a super client, if they have been reviewed by administrators and are permitted to be used within the super client._
+_If registered plugins have been reviewed by administrators and are permitted to be used within the super client, they can be installed by any users in a super client._
 
 **Available in:** full version
 
 **Method:** POST
 
-**Service URL:** _root/oauth2/client/install_
+**Service URL:** _root/plugins/install_
 
 ## Parameters
 **Header Parameters**
@@ -30,7 +30,7 @@ URL-encoded form parameters
 ### Request
 
 ```
-curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' -d 'super_client_id=fCBbQkAyYzI4NzUxMg&super_client_secret=secret&client_id=52atrL0ajex_3_5imd9Mgw' http://localhost:8089/api/v1.0/oauth2/client/install
+curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' -d 'super_client_id=fCBbQkAyYzI4NzUxMg&super_client_secret=secret&client_id=52atrL0ajex_3_5imd9Mgw' http://localhost:8089/api/v1.0/plugins/install
 ```
 
 
