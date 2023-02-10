@@ -4,6 +4,9 @@ _Plugins should be registered as OAuth2 clients, although they may not necessari
 
 _Particularly for plugins, the registration requires parameter `source` describing the plugin settings. After registration, plugins have to be reviewed by admins and thus cannot be installed for a short time, until they are permitted._
 
+_To ensure security, Kustvakt only supports confidential clients for the time being._
+
+
 ## Example
 
 **Registering a confidential client**
