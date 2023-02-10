@@ -30,8 +30,9 @@
 
 ## Plugin services
 * [Plugin registration](https://github.com/KorAP/Kustvakt/wiki/Plugin-Registration)
-* [Plugin installation](https://github.com/KorAP/Kustvakt/wiki/Plugin-Installation)
 * [Plugin list (Marketplace)](https://github.com/KorAP/Kustvakt/wiki/Plugin-List)
+* [Plugin installation](https://github.com/KorAP/Kustvakt/wiki/Plugin-Installation)
+* [Plugin uninstallation](https://github.com/KorAP/Kustvakt/wiki/Plugin-uninstallation)
 * [Installed plugin list](https://github.com/KorAP/Kustvakt/wiki/Installed-Plugin-List)
 
 ## User group services 
