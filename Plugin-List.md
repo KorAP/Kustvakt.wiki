@@ -1,12 +1,12 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_List all plugins registered by a user._
+_List all plugins registered by all users (marketplace) including those that have not been reviewed by administrators and thus they cannot be installed yet. The list can be filtered by using `permitted-only` parameter restricting to only those that have been reviewed and can be installed._
 
 **Available in:** full version
 
 **Method:** POST
 
-**Service URL:** _root/oauth2/client/plugins_
+**Service URL:** _root/plugins_
 
 ## Parameters
 
@@ -35,13 +35,13 @@ URL-encoded form parameters
 Listing all registered plugins regardless their permitted status
 
 ```
-curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' -d 'super_client_id=fCBbQkAyYzI4NzUxMg&super_client_secret=secret' http://localhost:8089/api/v1.0/oauth2/client/plugins
+curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' -d 'super_client_id=fCBbQkAyYzI4NzUxMg&super_client_secret=secret' http://localhost:8089/api/v1.0/plugins
 ```
 
 Listing only permitted plugins
 
 ```
-curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' -d 'super_client_id=fCBbQkAyYzI4NzUxMg&super_client_secret=secret&permitted_only=true' http://localhost:8089/api/v1.0/oauth2/client/plugins
+curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' -d 'super_client_id=fCBbQkAyYzI4NzUxMg&super_client_secret=secret&permitted_only=true' http://localhost:8089/api/v1.0/plugins
 ```
 
 ### Response
