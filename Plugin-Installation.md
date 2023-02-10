@@ -51,7 +51,21 @@ curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Bas
 }
 ```
 
+**Installing unpermitted plugin**
 
+* Only plugins that have been reviewed and permitted by administrators, can be installed.
+
+```
+{
+    "errors": [
+        [
+            1850,
+            "Plugin is not permitted",
+            "JpmdMRPt7796HpMpHRGHrr"
+        ]
+    ]
+}
+```
 
 **Redundant installation**
 
