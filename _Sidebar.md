@@ -82,6 +82,7 @@
 * [Installing Lombok](https://github.com/KorAP/Kustvakt/wiki/Installing-Lombok)
 * [Setting annotation processors](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processors)
 * [LDAP settings](https://github.com/KorAP/Kustvakt/wiki/LDAP-Setting)
+* [Test settings](https://github.com/KorAP/Kustvakt/wiki/Test-Setting)
 * [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
 * [Disabling query rewrites](https://github.com/KorAP/Kustvakt/wiki/Disabling-Query-Rewrites)
 * [Setting initial super client](https://github.com/KorAP/Kustvakt/wiki/Setting-Initial-Super-Client-for-User-Authentication)
