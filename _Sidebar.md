@@ -1,11 +1,28 @@
-## Search services
+## Advanced Setting
+
+* [LDAP settings](https://github.com/KorAP/Kustvakt/wiki/LDAP-Setting)
+* [Setting initial super client](https://github.com/KorAP/Kustvakt/wiki/Setting-Initial-Super-Client-for-User-Authentication)
+* [Disabling query rewrites](https://github.com/KorAP/Kustvakt/wiki/Disabling-Query-Rewrites)
+* [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
+* [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
+
+## Developer Setting
+
+* [Importing Kustvakt to Eclipse](https://github.com/KorAP/Kustvakt/wiki/Cloning-Kustvakt-and-Importing-Sub-projects-to-Eclipse)
+* [Installing Lombok](https://github.com/KorAP/Kustvakt/wiki/Installing-Lombok)
+* [Setting annotation processors](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processors)
+* [Test settings](https://github.com/KorAP/Kustvakt/wiki/Test-Setting)
+
+## Web-Services
+
+### Search services
 
 * [Search](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
 * [Search Public Metadata](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-Public-Metadata)
 * [Search via Network Endpoint](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-via-Network-Endpoint)
 * [Match information](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-Information)
 
-## Authentication and Authorization services
+### Authentication and Authorization services
 
 * [OAuth2 authorization request](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)
 * [OAuth2 token](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token)
@@ -13,14 +30,14 @@
 <!-- * [API token](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Authentication-Token) (Deprecated)
 -->
 
-### Client services
+#### Client services
 
 * [OAuth2 client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration)
 * [OAuth2 client info](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Info)
 * [OAuth2 client deregistration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Deregistration)
 * [OAuth2 client secret reset](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Secret-Reset)
 
-### Super client services
+#### Super client services
 
 * [OAuth2 client list](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-List)
 * [OAuth2 token list](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-List)
@@ -28,14 +45,14 @@
 
 
 
-## Plugin services
+### Plugin services
 * [Plugin registration](https://github.com/KorAP/Kustvakt/wiki/Plugin-Registration)
 * [Plugin list (Marketplace)](https://github.com/KorAP/Kustvakt/wiki/Plugin-List)
 * [Plugin installation](https://github.com/KorAP/Kustvakt/wiki/Plugin-Installation)
 * [Plugin uninstallation](https://github.com/KorAP/Kustvakt/wiki/Plugin-uninstallation)
 * [Installed plugin list](https://github.com/KorAP/Kustvakt/wiki/Installed-Plugin-List)
 
-## User group services 
+### User group services 
 
 * [User group creation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Creation)
 * [User group deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Deletion)
@@ -46,7 +63,7 @@
 * [Rejection of member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-Rejection-of-User-Group-Member-Invitation)
 * [Member role management](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Role-Management)
 
-## Virtual corpus services
+### Virtual corpus services
 
 * [Virtual corpus creation and update](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
 * [Virtual corpus deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Deletion)
@@ -56,13 +73,13 @@
 * [Virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
 * [Virtual corpus statistics with KoralQuery](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics-with-KoralQuery)
 
-## Virtual corpus access services
+### Virtual corpus access services
 
 * [Virtual corpus sharing](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Sharing)
 * [Virtual corpus access deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-Deletion)
 * [Virtual corpus access list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-List)
 
-## Administrative services
+### Administrative services
 
 * [Closing index reader](https://github.com/KorAP/Kustvakt/wiki/Service:-Closing-Index-Reader)
 * [Retrieving field values](https://github.com/KorAP/Kustvakt/wiki/Field-Value-Retrieval)
@@ -70,20 +87,9 @@
 * [Administrative user group retrieval](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Retrieval-(System-Admin))
 * [Administrative virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List-(System-Admin))
 
-## Description services
+### Description services
 
 * [Resource description](https://github.com/KorAP/Kustvakt/wiki/Service:-Resource-Description)
 * [Foundry description](https://github.com/KorAP/Kustvakt/wiki/Service:-Foundry-Description)
 * [Layer description](https://github.com/KorAP/Kustvakt/wiki/Service:-Layer-Description)
 
-## Advanced Setting
-
-* [Importing Kustvakt to Eclipse](https://github.com/KorAP/Kustvakt/wiki/Cloning-Kustvakt-and-Importing-Sub-projects-to-Eclipse)
-* [Installing Lombok](https://github.com/KorAP/Kustvakt/wiki/Installing-Lombok)
-* [Setting annotation processors](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processors)
-* [LDAP settings](https://github.com/KorAP/Kustvakt/wiki/LDAP-Setting)
-* [Test settings](https://github.com/KorAP/Kustvakt/wiki/Test-Setting)
-* [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
-* [Disabling query rewrites](https://github.com/KorAP/Kustvakt/wiki/Disabling-Query-Rewrites)
-* [Setting initial super client](https://github.com/KorAP/Kustvakt/wiki/Setting-Initial-Super-Client-for-User-Authentication)
-* [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
