@@ -41,19 +41,19 @@ _Returns annotation data of a specified match_
 ## Examples
 
 **Request**
-<pre>
-http://localhost:8089/api/v1.0/search?q=Wasser&ql=poliqarp
-</pre>
+```
+curl 'http://localhost:8089/api/v1.0/search?q=Wasser&ql=poliqarp'
+```
 
-<pre>
-http://localhost:8089/api/v1.0/corpus/GOE/AGA/01784/p4145-4146?foundry=opennlp
-</pre>
+```
+curl 'http://localhost:8089/api/v1.0/corpus/GOE/AGA/01784/p4145-4146?foundry=opennlp'
+```
 
 Using authentication token
-<pre>
+```
 curl -H 'Authorization: Bearer d4f57fd6b933bb79556abfa23b0e6170' 
         'http://localhost:8089/api/v1.0/corpus/GOE/AGA/01784/p4145-4146?foundry=opennlp'
-</pre>
+```
 
 
 **Response**
