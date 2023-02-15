@@ -49,14 +49,14 @@ Note that none of these are safe against brute force attacks.
 
 ##### Try out the embedded LDAP server
 
-You can try Kustvakt-full with embedded LDAP server using the  example configuration provided in [embedded-ldap-example.conf](./full/src/main/resources/embedded-ldap-example.conf) and users defined in [example-users.ldif](./full/src/main/resources/example-users.ldif) like this:
+You can try Kustvakt-full with embedded LDAP server using the  example configuration provided in [embedded-ldap-example.conf](https://github.com/KorAP/Kustvakt/blob/master/full/src/main/resources/embedded-ldap-example.conf) and users defined in [example-users.ldif](https://github.com/KorAP/Kustvakt/blob/master/full/src/main/resources/example-users.ldif) like this:
 
 ```shell
 $ cp src/main/resources/kustvakt.conf .
 $ java -jar target/Kustvakt-full-*.jar
 ```
 
-The [example-users.ldif](./full/src/main/resources/example-users.ldif) defines the following login:password combinations: user:password, user1:password1, …, user4:password4, with differently encoded passwords.
+The [example-users.ldif](https://github.com/KorAP/Kustvakt/blob/master/full/src/main/resources/example-users.ldif) defines the following login:password combinations: user:password, user1:password1, …, user4:password4, with differently encoded passwords.
 
 To try it out together with KorAP's web user interface [Kalamar](https://github.com/KorAP/Kalamar), add `"Auth"` to the loaded plugins in `kalamar.conf`:
 
