@@ -52,7 +52,7 @@ Username (admin) and password (password) are encoded in Base64 as the basic toke
 Retrieve user-groups with status HIDDEN that belong to a user with username: pearl 
 
 ```
-curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' 'http://localhost:8089/api/v1.0/group/admin/list?username=pearl&status=HIDDEN'
+curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' 'http://localhost:8089/api/v1.0/admin/group/list?username=pearl&status=HIDDEN'
 ```
 
 **Response**
