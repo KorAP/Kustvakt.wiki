@@ -2,7 +2,7 @@
 
 _When a KorAP index is updated, the changes would not be taken into account until the index reader is reloaded (closed and re-opened). This service closes the index reader, and it will be automatically opened when the index is used next time. This service should be used only by system-admins. If the request is successful, HTTP Status 200 is returned._
 
-_This service requires admin authentication either by using Authorization header or including an adminToken in the request body. Kustvakt generates an adminToken automatically at server starts-up, except the file containing the adminToken has existed already in the root folder._
+_This service requires admin authentication either by using Authorization header or including an admin token in the request body. At server starts-up, Kustvakt automatically generates an adminToken file at the root project folder, if it has not existed already._
 
 
 **Available in:** lite and full version
@@ -17,7 +17,7 @@ _This service requires admin authentication either by using Authorization header
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded |
-| Authorization | no, if adminToken is included in the request       | HTTP authentication with scheme: Bearer | OAuth2 access token | 
+| Authorization | yes, if adminToken is not included in the request       | HTTP authentication with scheme: Bearer | OAuth2 access token | 
 
 
 **Request body** 
@@ -29,12 +29,12 @@ URL-encoded form parameters
 
 ## Examples
 
-**Request**
+**Request with admin token**
 
 Run the command on the root folder containing an adminToken file:
 
 <pre>
-curl -H 'Content-Type: application/x-www-form-urlencoded' 
+curl -v -H 'Content-Type: application/x-www-form-urlencoded' 
      -d @adminToken
      http://localhost:8089/api/v1.0/index/close
 </pre>
@@ -45,3 +45,12 @@ curl -v -H 'Content-Type: application/x-www-form-urlencoded'
      -d 'token=Rn8zb30nkqVlHd_Wxt2DpE' 
      http://localhost:8089/api/v1.0/index/close
 </pre>
+
+**Request with authorization header**
+
+```
+curl -v -H 'Content-Type: application/x-www-form-urlencoded' 
+     -H 'Authorization: Bearer f70p9lBCIufy_9LYEef2jQzJLlBMpc1egkv4dCBxcD3A'
+     -X POST
+     'http://localhost:8089/api/v1.0/index/close'
+```
