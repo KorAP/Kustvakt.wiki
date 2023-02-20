@@ -2,13 +2,14 @@
 
 _Lists user-groups by username and user-group status. If username is not specified, user-groups of all users will be listed. If status is not specified, user-groups of all statuses will be listed._
 
-_This service is restricted only for system management purposes and only allowed for system admins. It requires admin authentication either by using Authorization header or including an adminToken in the request body. Kustvakt generates an adminToken automatically at server starts-up, except the file containing the adminToken has existed already in the root folder._
+_This service is restricted only for system management purposes and only allowed for system admins. It requires admin authentication either by using Authorization header or including an admin token in the request body. At server starts-up, Kustvakt automatically generates an adminToken file at the root project folder, if it has not existed already._
+
 
 **Available in:** full version
 
 **Method:** POST
 
-**Service URL:** _root/group/admin/list_
+**Service URL:** _root/admin/group/list_
 
 ## Parameters
 **Header Parameter**
@@ -31,16 +32,16 @@ _This service is restricted only for system management purposes and only allowed
 
 ## Examples
 
-**Request using adminToken**
+**Request with admin token**
 
 ```
-curl -H 'Content-Type: application/x-www-form-urlencoded' -d @adminToken http://localhost:8089/api/v1.0/group/admin/list?username=pearl&status=HIDDEN'
+curl -H 'Content-Type: application/x-www-form-urlencoded' -d @adminToken http://localhost:8089/api/v1.0/admin/group/list?username=pearl&status=HIDDEN'
 ```
 
-**Request using Authorization Header**
+**Request with authorization header**
 
 ```
-curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9' 'http://localhost:8089/api/v1.0/group/admin/list?username=pearl&status=HIDDEN'
+curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9' 'http://localhost:8089/api/v1.0/admin/group/list?username=pearl&status=HIDDEN'
 
 ```
 
