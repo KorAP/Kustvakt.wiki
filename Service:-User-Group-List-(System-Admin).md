@@ -34,6 +34,7 @@ _This service is restricted only for system management purposes and only allowed
 
 **Request with admin token**
 
+
 ```
 curl -H 'Content-Type: application/x-www-form-urlencoded' -d @adminToken http://localhost:8089/api/v1.0/admin/group/list?username=pearl&status=HIDDEN'
 ```
@@ -42,7 +43,6 @@ curl -H 'Content-Type: application/x-www-form-urlencoded' -d @adminToken http://
 
 ```
 curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9' 'http://localhost:8089/api/v1.0/admin/group/list?username=pearl&status=HIDDEN'
-
 ```
 
 **Request with Basic authentication (for testing only)**
@@ -53,7 +53,6 @@ Username (admin) and password (password) are encoded in Base64 as the basic toke
 
 ```
 curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' 'http://localhost:8089/api/v1.0/group/admin/list?username=pearl&status=HIDDEN'
-
 ```
 
 **Response**
