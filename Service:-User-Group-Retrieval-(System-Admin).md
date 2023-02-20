@@ -6,7 +6,7 @@ _Retrieves a user group by group-name. This function is limited for system admin
 
 **Method:** GET
 
-**Service URL:** _root/group/{group-name}_
+**Service URL:** _root/admin/group/{group-name}_
 
 ## Parameters
 **Header Parameter**
@@ -14,7 +14,6 @@ _Retrieves a user group by group-name. This function is limited for system admin
 | Name          | Required  | HTTP Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
 | Authorization | yes       | Bearer  | OAuth2 access token | 
-|               |           | Basic (for testing only) | username and password encoded in Base64 |
 
 <br />
 
@@ -27,23 +26,23 @@ _Retrieves a user group by group-name. This function is limited for system admin
 ## Examples
 
 **Request with cURL**
-<pre>
-curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
-       TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
-       hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     'http://localhost:8089/api/v1.0/group/@marlin-group'
-</pre>
+```
+curl -H 'Authorization: Bearer f70p9lBCIufy_9LYEef2jQzJLlBMpc1egkv4dCBxcD3A'
+     'http://localhost:8089/api/v1.0/admin/group/@marlin-group'
+```
 
 **Request with Basic authentication (for testing only)**
 
-<pre>
+Username (admin) and password (password) are encoded in Base64 as the basic token.
+
+```
 curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' 
-     'http://localhost:8089/api/v1.0/group/@marlin-group'
-</pre>
+     'http://localhost:8089/api/v1.0/admin/group/@marlin-group'
+```
 
 **Response**
 
-<pre>
+```
 {
     "id": 1,
     "name": "marlin group",
@@ -70,4 +69,4 @@ curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ='
     "userMemberStatus": null,
     "userRoles": null
 }
-</pre>
+```
