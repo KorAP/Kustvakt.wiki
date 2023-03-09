@@ -34,23 +34,23 @@ URL-encoded form parameters
 Run the command on the root folder containing an adminToken file:
 
 <pre>
-curl -v -H 'Content-Type: application/x-www-form-urlencoded' 
-     -d @adminToken
+curl -v -H 'Content-Type: application/x-www-form-urlencoded' \
+     -d @adminToken \
      http://localhost:8089/api/v1.0/index/close
 </pre>
 
 or describe an adminToken explicitly in the command:
 <pre>
-curl -v -H 'Content-Type: application/x-www-form-urlencoded' 
-     -d 'token=Rn8zb30nkqVlHd_Wxt2DpE' 
+curl -v -H 'Content-Type: application/x-www-form-urlencoded'  \
+     -d 'token=Rn8zb30nkqVlHd_Wxt2DpE' \
      http://localhost:8089/api/v1.0/index/close
 </pre>
 
 **Request with authorization header**
 
 ```
-curl -v -H 'Content-Type: application/x-www-form-urlencoded' 
-     -H 'Authorization: Bearer f70p9lBCIufy_9LYEef2jQzJLlBMpc1egkv4dCBxcD3A'
-     -X POST
+curl -v -H 'Content-Type: application/x-www-form-urlencoded' \
+     -H 'Authorization: Bearer f70p9lBCIufy_9LYEef2jQzJLlBMpc1egkv4dCBxcD3A' \
+     -X POST \
      'http://localhost:8089/api/v1.0/index/close'
 ```
