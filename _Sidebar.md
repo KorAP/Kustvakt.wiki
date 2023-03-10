@@ -79,6 +79,7 @@
 
 ## Administrative services
 
+* [Cleaning OAuth2 tokens](https://github.com/KorAP/Kustvakt/wiki/Cleaning-Expired-and-Revoked-OAuth2-Tokens)
 * [Closing index reader](https://github.com/KorAP/Kustvakt/wiki/Service:-Closing-Index-Reader)
 * [Retrieving field values](https://github.com/KorAP/Kustvakt/wiki/Field-Value-Retrieval)
 * [Administrative user group list](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List-(System-Admin))
