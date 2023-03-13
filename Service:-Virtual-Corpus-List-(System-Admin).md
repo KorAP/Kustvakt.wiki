@@ -2,19 +2,22 @@
 
 _Lists virtual corpora by creator and type. This service is limited for system admins. If type is not specified, retrieves virtual corpora of all types. If createdBy is not specified, retrieves virtual corpora of all users._
 
+_This service requires admin authentication either by using the Authorization header or including an admin token in the request body. At server starts-up, Kustvakt automatically generates an adminToken file at the root project folder, if it has not existed already._
+
 **Available in:** full version
 
-**Method:** GET
+**Method:** POST
 
-**Service URL:** _root/vc/list/system-admin_
+**Service URL:** _root/admin/vc/list_
 
 ## Parameters
 **Header Parameter**
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | Bearer  | OAuth2 access token | 
+| Authorization | yes       | Bearer                | OAuth2 access token | 
 |               |           | Basic (for testing only) | username and password encoded in Base64 |
+| Content-Type  | yes       | content type of the input data | application/x-www-form-urlencoded |
 
 <br />
 
@@ -27,26 +30,36 @@ _Lists virtual corpora by creator and type. This service is limited for system a
 
 ## Examples
 
+**Request with admin token**
+
+```
+curl -v -H 'Content-Type: application/x-www-form-urlencoded'  \
+     -d 'token=Rn8zb30nkqVlHd_Wxt2DpE' \
+     'http://localhost:8089/api/v1.0/admin/vc/list'
+```
+
+
 **Request with cURL**
-<pre>
-curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
-       TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
-       hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     'http://localhost:8089/api/v1.0/vc/list/system-admin?createdBy=dory&type=PROJECT'
-</pre>
+
+```
+curl -v -H 'Content-Type: application/x-www-form-urlencoded' \
+     -H 'Authorization: Bearer f70p9lBCIufy_9LYEef2jQzJLlBMpc1egkv4dCBxcD3A' 
+     'http://localhost:8089/api/v1.0/admin/vc/list?createdBy=dory&type=PROJECT'
+
+```
 
 **Request with Basic authentication (for testing only)**
 
-Retrieve user-groups of pearl with status HIDDEN
-
-<pre>
+```
 curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' 
-     'http://localhost:8089/api/v1.0/vc/list/system-admin?createdBy=dory&type=PROJECT'
-</pre>
+     'http://localhost:8089/api/v1.0/admin/vc/list?createdBy=dory&type=PROJECT'
+
+```
 
 **Output example:**
 
-<pre>
+
+```
 [{
     "id": 2,
     "name": "group-vc",
@@ -65,5 +78,6 @@ curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ='
     "match": "match:leq", "type": "type:date", "value": "1810" } ], 
     "operation": "operation:and" }}"
 }]
-</pre>
+
+```
 
