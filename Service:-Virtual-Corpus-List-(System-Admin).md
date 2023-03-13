@@ -32,6 +32,16 @@ _This service requires admin authentication either by using the Authorization he
 
 **Request with admin token**
 
+Run the command on the root folder containing an adminToken file:
+
+```
+curl -v -H 'Content-Type: application/x-www-form-urlencoded'  \
+     -d @adminToken \
+     'http://localhost:8089/api/v1.0/admin/vc/list'
+```
+
+or describe an adminToken explicitly in the command:
+
 ```
 curl -v -H 'Content-Type: application/x-www-form-urlencoded'  \
      -d 'token=Rn8zb30nkqVlHd_Wxt2DpE' \
@@ -51,7 +61,7 @@ curl -v -H 'Content-Type: application/x-www-form-urlencoded' \
 **Request with Basic authentication (for testing only)**
 
 ```
-curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' 
+curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' \
      'http://localhost:8089/api/v1.0/admin/vc/list?createdBy=dory&type=PROJECT'
 
 ```
