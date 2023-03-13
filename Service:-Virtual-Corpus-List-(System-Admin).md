@@ -54,6 +54,7 @@ curl -v -H 'Content-Type: application/x-www-form-urlencoded'  \
 ```
 curl -v -H 'Content-Type: application/x-www-form-urlencoded' \
      -H 'Authorization: Bearer f70p9lBCIufy_9LYEef2jQzJLlBMpc1egkv4dCBxcD3A' 
+     -X POST \
      'http://localhost:8089/api/v1.0/admin/vc/list?createdBy=dory&type=PROJECT'
 
 ```
@@ -62,6 +63,7 @@ curl -v -H 'Content-Type: application/x-www-form-urlencoded' \
 
 ```
 curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' \
+     -X POST \
      'http://localhost:8089/api/v1.0/admin/vc/list?createdBy=dory&type=PROJECT'
 
 ```
