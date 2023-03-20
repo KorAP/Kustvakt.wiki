@@ -73,3 +73,14 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
      http://localhost:8089/api/oauth2/token
 ```
 
+**Response**
+
+```
+{
+    "access_token": "4dcf8784ccfd26fac9bdb82778fe60e2",
+    "refresh_token" : "hlWci75xb8atDiq3924NUSvOdtAh7Nlf9z",
+    "scope": "search",
+    "token_type": "Bearer",
+    "expires_in": 259200
+}
+```
