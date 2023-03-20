@@ -31,7 +31,7 @@ URL-encoded form parameters
 | client_secret   | yes, for confidential clients | The client secret. Specify _either_ in the Authorization header or the request body. Client authentication is required for confidential clients. | String     | client_secret given on client registration |
 | username   | yes   | username | String     |   |
 | password   | yes   | password | String     |   |
-| scope   | yes   | The requested authorization scopes separated by space. | String     | search match_info |
+| scope   | no   | The requested authorization scopes separated by space. Default: all. | String     | search <br/> match_info |
 
 <br />
 
