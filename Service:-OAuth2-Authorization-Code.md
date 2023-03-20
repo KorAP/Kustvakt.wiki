@@ -31,7 +31,7 @@ _Kalamar as the web user interface of KorAP provides the authorization endpoint 
 | client_id   | yes       | The client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |  |
 | ~~client_secret~~   | ~~yes, for confidential clients~~ | ~~The client secret obtained on client registration.~~| ~~String~~     |  |
 | redirect_uri   | no, if it has been registered | The callback URI where the authorization code will be sent. It must be identical to the redirect URI registered on client registration. The URI must be encoded by using URL / Percent encoding. | String     |  |
-| scope   | no       | The requested authorization scopes separated by space. If not specified, default scopes are assigned. | String     | search match_info |
+| scope   | yes      | The requested authorization scopes separated by space. | String     | search match_info |
 | state   | no, recommended | Any string value encoded in Base64 used to store specific data and/or prevent Cross-Site Request Forgery (CSRF) attacks. It will be returned unmodified and should be verified at the client side. | String     |  |
 
 ## Examples
