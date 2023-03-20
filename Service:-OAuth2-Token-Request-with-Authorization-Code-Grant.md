@@ -79,7 +79,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 {
     "access_token": "4dcf8784ccfd26fac9bdb82778fe60e2",
     "refresh_token" : "hlWci75xb8atDiq3924NUSvOdtAh7Nlf9z",
-    "scope": "search",
+    "scope": "search match_info",
     "token_type": "Bearer",
     "expires_in": 259200
 }
