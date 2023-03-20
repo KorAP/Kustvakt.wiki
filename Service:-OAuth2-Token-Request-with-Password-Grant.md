@@ -26,7 +26,7 @@ URL-encoded form parameters
 
 | Name   | Required  | Description | Type       | Values     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
-| grant_type   | yes       | The OAuth2 grant type.| String     |  authorization_code |
+| grant_type   | yes       | The OAuth2 grant type.| String     |  password |
 | client_id   | yes | The client identifier.| String     | client_id given on client registration |
 | client_secret   | yes, for confidential clients | The client secret. Specify _either_ in the Authorization header or the request body. Client authentication is required for confidential clients. | String     | client_secret given on client registration |
 | username   | yes   | username | String     |   |
@@ -57,7 +57,7 @@ URL-encoded form parameters
 ```
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic ZFJKbnBGSDZSSFRyNkw3Yk5ocm43RjpfSUdhUXF2VVVyUFR6UktKdnFQWW5B'
-     -d 'grant_type=authorization_code
+     -d 'grant_type=password
          &client_id=dRJnpFH6RHTr6L7bNhrn7F
          &username=dory&password=dorypass
          &scope=search match_info' 
