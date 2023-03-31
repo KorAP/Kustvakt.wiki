@@ -22,6 +22,7 @@
 
 ## Authentication and Authorization services
 
+* [HTTP Basic Authentication](https://github.com/KorAP/Kustvakt/wiki/HTTP-Basic-Authentication)
 * [OAuth2 authorization request](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)
 * [OAuth2 token request](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token)
 * [OAuth2 token revocation](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-Revocation)
