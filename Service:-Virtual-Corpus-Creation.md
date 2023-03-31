@@ -42,7 +42,7 @@ A JSON object with the following attributes:
 | definition    | no        | a link to a VC definition file   | String    |  |
 | description   | no        | description of the virtual corpus   | String    | collection of Goethe works published since 1982 |
 | status        | no        | the status of the virtual corpus    | String    | e.g. experimental, stable |
-| is_cached      | no        | determine if the VC is to be cached | boolean    | default false           |
+| isCached      | no        | determine if the VC is to be cached | boolean    | default false           |
 
 ## Examples
 
@@ -53,7 +53,7 @@ curl --request PUT -H 'Content-Type: application/json'
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-     -d '{"type": "PRIVATE", "corpus_query": "corpusSigle=GOE & creationDate 
+     -d '{"type": "PRIVATE", "corpusQuery": "corpusSigle=GOE & creationDate 
        since 1820"}' 
      http://localhost:8089/api/v1.0/vc/~username/Goethe-VC
 </pre>
@@ -63,7 +63,7 @@ curl --request PUT -H 'Content-Type: application/json'
 <pre>
 curl --request PUT -H 'Content-Type: application/json' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d '{"type": "PRIVATE", "corpus_query": "corpusSigle=GOE & creationDate 
+     -d '{"type": "PRIVATE", "corpusQuery": "corpusSigle=GOE & creationDate 
         since 1820"}' 
      http://localhost:8089/api/v1.0/vc/~username/Goethe-VC
 </pre>
