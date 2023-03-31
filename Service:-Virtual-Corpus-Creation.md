@@ -38,7 +38,7 @@ A JSON object with the following attributes:
 | Name          | Required  | Description           | Type      | Value /Example |
 | :------------ | :-------- | :-------------------- | :-------- |:-------------- |
 | type          | yes       | virtual corpus type   | VirtualCorpusType (enum) | SYSTEM <br /> PROJECT <br /> PRIVATE <br /> PUBLISHED |
-| corpus_query   | yes       | corpus query defining the VC | String  | corpusSigle=GOE & creationDate since 1820 |
+| corpusQuery   | yes       | corpus query defining the VC | String  | corpusSigle=GOE & creationDate since 1820 |
 | definition    | no        | a link to a VC definition file   | String    |  |
 | description   | no        | description of the virtual corpus   | String    | collection of Goethe works published since 1982 |
 | status        | no        | the status of the virtual corpus    | String    | e.g. experimental, stable |
@@ -58,7 +58,7 @@ curl --request PUT -H 'Content-Type: application/json'
      http://localhost:8089/api/v1.0/vc/~username/Goethe-VC
 </pre>
 
-**Request with Basic authentication (for testing only)**
+**Request with [Basic Authentication](https://github.com/KorAP/Kustvakt/wiki/HTTP-Basic-Authentication)  (for testing only)**
 
 <pre>
 curl --request PUT -H 'Content-Type: application/json' 
