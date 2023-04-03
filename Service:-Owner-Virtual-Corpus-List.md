@@ -1,4 +1,4 @@
-### ** WARNING: This service is experimental and may change without any notice.
+### ** WARNING: This service is deprecated and only supported for a short time. Please use [Virtual Corpus List service](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List) instead.
 
 _Lists all virtual corpora created by a user._
 
