@@ -38,17 +38,45 @@ URL-encoded form parameters
 
 ## Examples
 
-**Request**
+### Requesting client info
 
-<pre>
+```
+curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+     -d 'super_client_id=fCBbQkA2YzIxYmY1Ng==&super_client_secret=
+         Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV'  
+     http://localhost:8089/api/v1.0/oauth2/client/MfJMHP77FrM4pbN46rtHdM
+```
+
+**Response**
+
+```
+{
+    "permitted": true,
+    "super": false,
+    "client_id": "MfJMHP77FrM4pbN46rtHdM",
+    "client_name": "Confidential client",
+    "client_type": "CONFIDENTIAL",
+    "client_description": "This is a confidential test client.",
+    "client_url": "http://example.client.com",
+    "client_redirect_uri": "https://example.client.com/redirect",
+    "registration_date": "2022-05-04T13:04:34.415+02:00[Europe/Berlin]",
+    "registered_by": "username",
+    "refresh_token_expiry": 31536000
+}
+```
+
+### Requesting plugin info
+
+```
 curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
      -d 'super_client_id=fCBbQkA2YzIxYmY1Ng==&super_client_secret=
          Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV'  
      http://localhost:8089/api/v1.0/oauth2/client/r6RMbLdMG3n4JLbMt9Ndbm
-</pre>
+```
 
 **Response**
-<pre>
+
+```
 {
   "source" : {
     "plugin" : "source"
@@ -63,4 +91,4 @@ curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ='
   "registered_by" : "username",
   "refresh_token_expiry" : 7776000
 }
-</pre>
+```
