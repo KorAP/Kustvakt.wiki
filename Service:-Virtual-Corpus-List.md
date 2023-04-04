@@ -19,7 +19,7 @@ _Lists all virtual corpora (VC) available to a user including SYSTEM VC defined 
 
 | Name          | Required  | Description           | 
 | :------------ | :-------- | :-------------------- | 
-| username      | yes       | the username of the authenticated user |
+| username      | no       | the username of the authenticated user |
 
 ## Examples
 
@@ -28,7 +28,7 @@ _Lists all virtual corpora (VC) available to a user including SYSTEM VC defined 
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
        TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
        hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-      http://localhost:8089/api/v1.0/vc?username=dory
+      http://localhost:8089/api/v1.0/vc
 </pre>
 
 **Request example with Basic authentication (for testing only)**
