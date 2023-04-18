@@ -51,6 +51,10 @@
 * [Plugin uninstallation](https://github.com/KorAP/Kustvakt/wiki/Plugin-uninstallation)
 * [Installed plugin list](https://github.com/KorAP/Kustvakt/wiki/Installed-Plugin-List)
 
+## User services 
+
+* [User info](https://github.com/KorAP/Kustvakt/wiki/User-Info)
+
 ## User group services 
 
 * [User group creation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Creation)
