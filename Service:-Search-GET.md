@@ -25,7 +25,7 @@ _This service can be used to retrieve public metadata of the query results only.
 | ql     | yes       | query language| String   | poliqarp, cosmas2, annis, cql, fcsql |
 | v      | no        | query language version number| String     |1.1 or 1.2, default: 1.2 (only applicable for CQL) |
 | context| no        | result context| String     | sentence <br/> paragraph <br/> [number]-[type],[number]-[type] <br/>    where type can be _token_ or _char_, and number defines the number of occurrences in left context (left of the comma) and right context (right of the comma), e.g. 3-token,3-token|
-c
+| count  | no       | page length| Integer     | e.g. 25, 50, 100 |
 | offset | no       | startindex parameter for paging| Integer     | default: 0 |
 | page   | no       | startPage parameter for paging (if together with startIndex, startIndex will be used)| Integer     | default: 1 |
 | cq     | no       | corpus query defining a collection of texts in which the search should be done| String     | e.g. corpusSigle=GOE & creationDate since 1820|
