@@ -16,9 +16,13 @@
 ## Search services
 
 * [Search](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET)
-* [Search Public Metadata](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-Public-Metadata)
 * [Search via Network Endpoint](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-via-Network-Endpoint)
 * [Match information](https://github.com/KorAP/Kustvakt/wiki/Service:-Match-Information)
+
+## Metadata services
+
+* [Metadata retrieval](https://github.com/KorAP/Kustvakt/wiki/Service:-Metadata-Retrieval)
+* [Search Public Metadata](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-Public-Metadata)
 
 ## Authentication and Authorization services
 
