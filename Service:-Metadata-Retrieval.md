@@ -29,7 +29,7 @@ _Retrieves metadata of an article by using text sigle consisting of corpus Id, d
 
 | Name          | Required  | Description           | Type      | Example     |
 | :------------ | :-------- | :-------------------- | :-------- |:----------- |
-| fields     | no       | Metadata fields to retrieve. Multiple fields are separated by comma. All fields are retrieve by default. | String | textTypeArt, title | 
+| fields     | no       | Metadata fields to retrieve. Multiple fields are separated by comma. All fields are retrieved by default. | String | textTypeArt, title | 
 
 
 
