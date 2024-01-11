@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Retrieves metadata of an article by using text sigle consisting of corpus Id, document Id and text Id separated by slash, e.g. `WUD17/E97/83448`._
+_Retrieves metadata of an article by using text sigle consisting of corpus Id, document Id and text Id separated by slash, e.g. `WUD17/E97/83448`. The response may include some legacy fields or properties._
 
 **Available in:** lite and full version
 
@@ -62,9 +62,6 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MT'
   ],
   "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
   "meta": {},
-  "textSigle": "WUD17/E97/83448",
-  "textTypeArt": "Benutzerdiskussion",
-  "title": "Benutzer Diskussion:Escadrille 3S/Schmierblatt/Seewerk 03 Stand vor Verschiebung",
   "document": {
     "@type": "koral:document",
     "fields": [
