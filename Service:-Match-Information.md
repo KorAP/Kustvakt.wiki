@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Returns annotation data of a specified match_
+_Returns annotation data of a specified match. The annotations are represented in HTML using span elements._
 
 **Available in:** lite and full version
 
@@ -35,7 +35,7 @@ _Returns annotation data of a specified match_
 | :----- | :-------- | :-----------| :--------- | :-------- |
 | foundry | yes      | a list of foundries of the match | String, List&lt;String&gt; | foundry=* (match all available foundries) <br> foundry=tt <br> foundry=corenlp&foundry=tt|
 | layer   | no       | a list of layers of the match| String, List&lt;String&gt;   | layer=p <br> layer=p&layer=l |
-| spans    | no       | determiner to retrieve with spans or not, default: false | Boolean     | false |
+| spans    | no       | determiner to retrieve annotation spans of tree structures, e.g. constituents, default: false | Boolean     | false |
 
 
 ## Examples
