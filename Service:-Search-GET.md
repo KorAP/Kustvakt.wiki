@@ -34,7 +34,7 @@ _This service can be used to retrieve public metadata of the query results only.
 | access-rewrite-disabled | no | determine if access rewrite should be disabled. If set true, searching within copyrighted data for unauthenticated users is allowed, but only the public metadata of the results (without text snippets) are included in the response. | boolean     | default = false |
 | show-tokens | no       | determine if the match snippets should be shown as tokens in the results | boolean     | default: false |
 | show-snippet | no       | determine if the match snippets should be shown | boolean     | default: true |
-| engine | no       | determine which search engine should be used | String     | lucene (default), network |
+| engine | no       | determine which search engine should be used. See [Search via Network Endpoint](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-via-Network-Endpoint). Network is currently not available. | String     | lucene (default), network |
 
 ## Examples
 
