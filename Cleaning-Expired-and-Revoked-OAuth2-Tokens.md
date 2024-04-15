@@ -31,18 +31,18 @@ URL-encoded form parameters
 
 Run the command on the root folder containing the admin token file:
 
-<pre>
+```
 curl -v -H 'Content-Type: application/x-www-form-urlencoded' \
      -d @adminToken \
      http://localhost:8089/api/v1.0/admin/oauth2/token/clean
-</pre>
+```
 
 or describe an adminToken explicitly in the command:
-<pre>
+```
 curl -v -H 'Content-Type: application/x-www-form-urlencoded'  \
      -d 'token=Rn8zb30nkqVlHd_Wxt2DpE' \
      http://localhost:8089/api/v1.0/admin/oauth2/token/clean
-</pre>
+```
 
 **Request with authorization header**
 
