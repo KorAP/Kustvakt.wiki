@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_This service enables system admin to remove expired and revoked access and refresh OAuth2 tokens from the database. It requires admin authentication either by using the Authorization header or including an admin token in the request body. At server starts-up, Kustvakt automatically generates an adminToken file at the root project folder, if it has not existed already._
+_This service enables system admin to remove expired and revoked access and refresh OAuth2 tokens from the database. It requires admin authentication either by using the Authorization header or including an admin token in the request body. At server starts-up, Kustvakt automatically generates an adminToken file at the data folder, if it has not existed already._
 
 
 **Available in:** full version
