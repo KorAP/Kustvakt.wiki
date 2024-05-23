@@ -1,4 +1,6 @@
-Kustvakt full version uses an Sqlite database by default. For production use, it can be switched with another database, such as MySQL.
+### **  WARNING: The task in this page is not maintained continuously and may contain obsolete information.
+
+Kustvakt uses SQLite by default, that can be changed with another database, such as MySQL.
 
 ## Customizing jdbc.properties
 
