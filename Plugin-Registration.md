@@ -1,8 +1,8 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Plugins should be registered as OAuth2 clients, although they may not necessarily need authorization. [OAuth2 client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration) describes the registration procedure including the required parameters._
+_Plugins are OAuth2 clients that have source describing their settings. Although plugins may not necessarily need authorization, they must be registered as OAuth2 clients. [OAuth2 client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration) describes the registration procedure including the required parameters._
 
-_Particularly for plugins, the registration requires parameter `source` describing the plugin settings. After registration, plugins have to be reviewed by admins and thus cannot be installed for a short time, until they are permitted._
+_Particularly for plugins, the registration requires parameter `source` describing the plugin settings. After registration, plugins have to be reviewed by admins and cannot be installed until they are permitted._
 
 _To ensure security, Kustvakt only supports confidential clients for the time being._
 
