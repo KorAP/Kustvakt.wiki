@@ -2,9 +2,16 @@
 
 _registers an application as an OAuth2 client. Before starting an authorization, applications have to be registered first. Only registered users are allowed to register applications._
 
-_OAuth2 clients may be plugins that can be installed within a super client, e.g. Kalamar. Plugins have an additional properties `source`._
+_OAuth2 clients may be plugins that can be installed within a super client, e.g. Kalamar. Plugins have an additional properties `source`. See [plugin registration](https://github.com/KorAP/Kustvakt/wiki/Plugin-Registration)._
 
-_OAuth2 client registration is usually done via Kalamar (see the settings menu)._
+_Kustvakt supports two types of clients according to the OAuth2 specification (see [RFC 6749 Section 2.1](https://tools.ietf.org/html/rfc6749#section-2.1))):_
+
+_1. Public clients that is not able to store and maintain client secret securely, e.g. browser and mobile applications._
+
+_2. Confidential clients that is able to maintain credentials, e.g. server-based applications._
+
+_OAuth2 client registration is usually done via KorAP web UI Kalamar (see the settings menu)._
+
 
 **Available in:** full version
 
