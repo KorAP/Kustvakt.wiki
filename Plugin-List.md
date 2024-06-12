@@ -2,6 +2,8 @@
 
 _List all plugins registered by all users (marketplace) including those that have not been reviewed by administrators and thus they cannot be installed yet. The list can be filtered by using `permitted-only` parameter restricting to only those that have been reviewed and can be installed._
 
+_Registration information is shown only for owned registered plugins._
+
 **Available in:** full version
 
 **Method:** POST
@@ -47,33 +49,40 @@ curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Bas
 ### Response
 
 ```
-[
-     {
-        "source": {"key": "value"},
-        "permitted": true,
-        "super": false,
-        "client_id": "52atrL0ajex_3_5imd9Mgw",
-        "client_name": "confidential client 2",
-        "client_type": "CONFIDENTIAL",
-        "client_description": "Nonsuper confidential client plugin without redirect URI",
-        "client_url": "http://example.client.de",
-        "registration_date": "2022-05-31T14:30:09+02:00[Europe/Berlin]",
-        "registered_by": "system",
-        "refresh_token_expiry": 31536000
-    },
-    {
-        "source": {"key": "value"},
-        "permitted": true,
-        "super": false,
-        "client_id": "8bIDtZnH6NvRkW2Fq",
-        "client_name": "public client plugin with redirect uri",
-        "client_type": "PUBLIC",
-        "client_description": "Public client plugin with a registered redirect URI",
-        "client_url": "http://third.party.client.com",
-        "client_redirect_uri": "https://third.party.client.com/redirect",
-        "registration_date": "2022-05-31T14:30:09+02:00[Europe/Berlin]",
-        "registered_by": "system",
-        "refresh_token_expiry": 0
-    }
-]
+[ {
+  "source" : {
+    "plugin" : "source"
+  },
+  "permitted" : false,
+  "super" : false,
+  "client_id" : "N9LHnbtL6RLmNJLfNFpRpm",
+  "client_name" : "Plugin",
+  "client_type" : "CONFIDENTIAL",
+  "client_description" : "This is a plugin test client.",
+  "registration_date" : "2024-06-06T12:16:58.885+02:00[Europe/Berlin]",
+  "registered_by" : "plugin-user",
+  "refresh_token_expiry" : 7776000
+}, {
+  "source" : {
+    "key" : "value"
+  },
+  "permitted" : true,
+  "super" : false,
+  "client_id" : "52atrL0ajex_3_5imd9Mgw",
+  "client_name" : "confidential client 2",
+  "client_type" : "CONFIDENTIAL",
+  "client_description" : "Nonsuper confidential client plugin without redirect URI",
+  "client_url" : "http://example.client.de"
+}, {
+  "source" : {
+    "key" : "value"
+  },
+  "permitted" : true,
+  "super" : false,
+  "client_id" : "8bIDtZnH6NvRkW2Fq",
+  "client_name" : "public client plugin with redirect uri",
+  "client_type" : "PUBLIC",
+  "client_description" : "Public client plugin with a registered redirect URI",
+  "client_url" : "http://third.party.client.com"
+} ]
 ```
