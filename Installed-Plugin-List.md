@@ -38,24 +38,20 @@ curl -H 'Content-Type: application/x-www-form-urlencoded' -H 'Authorization: Bas
 ### Response
 
 ```
-[
-    {
-        "name": "Plugin 1",
-        "description": "Confidential client plugin without redirect URI",
-        "url": "http://example.client.de",
-        "client_id": "52atrL0ajex_3_5imd9Mgw",
-        "super_client_id": "fCBbQkAyYzI4NzUxMg",
-        "installed_date": "2023-02-10T09:10:41.471+01:00[Europe/Berlin]"
-    },
-    {
-        "name": "Plugin 2",
-        "description": "Confidential plugin",
-        "url": "http://third.party.com/confidential",
-        "client_id": "9aHsGW6QflV13ixNpez",
-        "super_client_id": "fCBbQkAyYzI4NzUxMg",
-        "redirect_uri": "https://third.party.com/confidential/redirect",
-        "installed_date": "2023-02-10T09:10:40.549+01:00[Europe/Berlin]"
-    }
-]
+[ {
+   "name": "Plugin 1",
+   "description": "Confidential client plugin without redirect URI",
+   "url": "http://example.client.de",
+   "client_id": "52atrL0ajex_3_5imd9Mgw",
+   "super_client_id": "fCBbQkAyYzI4NzUxMg",
+   "installed_date": "2023-02-10T09:10:41.471+01:00[Europe/Berlin]"
+}, {
+   "name": "Plugin 2",
+   "description": "Confidential plugin",
+   "url": "http://third.party.com/confidential",
+   "client_id": "9aHsGW6QflV13ixNpez",
+   "super_client_id": "fCBbQkAyYzI4NzUxMg",        
+   "installed_date": "2023-02-10T09:10:40.549+01:00[Europe/Berlin]"
+}]
 
 ```
