@@ -6,6 +6,8 @@ _This service is not part of the general OAuth2 specification. Only super client
 
 _If ```authorized_only``` parameter is set ```true```, lists all authorized clients of a user having active refresh tokens (not revoked, not expired), except the requesting super clients. The list is intended to facilitate users revoking any suspicious and misused access or refresh tokens._
 
+_Some information are only shown for clients registered by the authenticated user, for instance registration info and refresh token expiry setting._
+
 **Available in:** full version
 
 **Method:** POST
@@ -57,43 +59,33 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 
 
 **Response**
-<pre>
-[
-    {
-        "permitted": true,
-        "super": false,
-        "client_id": "MfJMHP77FrM4pbN46rtHdM",
-        "client_name": "Confidential client",
-        "client_type": "CONFIDENTIAL",
-        "client_description": "This is a confidential test client.",
-        "client_url": "http://example.client.com",
-        "client_redirect_uri": "https://example.client.com/redirect",
-        "registration_date": "2022-05-04T13:04:34.415+02:00[Europe/Berlin]",
-        "registered_by": "username",
-        "refresh_token_expiry": 31536000
-    },
-    {
-        "permitted": true,
-        "super": false,
-        "client_id": "JR9JGf6FmTp7bNR4H7NbPb",
-        "client_name": "Public client",
-        "client_type": "PUBLIC",
-        "client_description": "This is a public client.",
-        "registration_date": "2022-05-04T13:02:38.558+02:00[Europe/Berlin]",
-        "registered_by": "username",
-        "refresh_token_expiry": 0
-    },
-    {
-        "source": {"plugin": "source"},
-        "permitted": false,
-        "super": false,
-        "client_id": "6PM7bhd9JrJ6rmJmLf9Jnr",
-        "client_name": "Plugin",
-        "client_type": "CONFIDENTIAL",
-        "client_description": "This is a plugin test client.",
-        "registration_date": "2022-05-04T12:59:48.826+02:00[Europe/Berlin]",
-        "registered_by": "username",
-        "refresh_token_expiry": 7776000
-    }
-]
-</pre>
+```
+[ {
+   "permitted": true,
+   "super": false,
+   "client_id": "MfJMHP77FrM4pbN46rtHdM",
+   "client_name": "Confidential client",
+   "client_type": "CONFIDENTIAL",
+   "client_description": "This is a confidential test client.",
+   "client_url": "http://example.client.com",
+   "client_redirect_uri": "https://example.client.com/redirect"        
+}, {
+   "permitted": true,
+   "super": false,
+   "client_id": "JR9JGf6FmTp7bNR4H7NbPb",
+   "client_name": "Public client",
+   "client_type": "PUBLIC",
+   "client_description": "This is a public client.",
+   "registration_date": "2022-05-04T13:02:38.558+02:00[Europe/Berlin]",
+   "registered_by": "username",
+   "refresh_token_expiry": 0
+}, {
+   "source": {"plugin": "source"},
+   "permitted": true,
+   "super": false,
+   "client_id": "6PM7bhd9JrJ6rmJmLf9Jnr",
+   "client_name": "Plugin",
+   "client_type": "CONFIDENTIAL",
+   "client_description": "This is a plugin test client."
+} ]
+```
