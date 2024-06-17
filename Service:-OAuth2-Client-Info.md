@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_retrieves information of a registered OAuth2 client. If the OAuth2 client is a plugin, the information includes the plugin source and registration information is only shown to the owner._ 
+_retrieves information of a registered OAuth2 client. Registration information is only shown to the owner. If the OAuth2 client is a plugin, the information includes the plugin source. _ 
 
 _This service is not part of the general OAuth2 specification. Only super clients are allowed to use this service. It requires super client authentications.._ 
 
