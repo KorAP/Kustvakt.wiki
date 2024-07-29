@@ -2,6 +2,8 @@
 
 _Lists all virtual corpora (VC) available to the authenticated user including PRIVATE VC created by the user, SYSTEM VC defined by system-admins, and PROJECT VC available to user-groups, wherein the user is a member of. The list can be filtered to show only SYSTEM VC or VC owned by the user._
 
+_This web-service requires OAuth2 access token with scope: vc_info._
+
 **Available in:** full version
 
 **Method:** GET
@@ -13,7 +15,7 @@ _Lists all virtual corpora (VC) available to the authenticated user including PR
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token | 
+| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token with scope: vc_info| 
 
 **Query Parameter**
 
