@@ -40,17 +40,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O'
         "status": "experimental",
         "description": "test vc",
         "requiredAccess": "FREE",
-        "createdBy": "dory",
-        "numberOfDoc": 5,
-        "numberOfParagraphs": 124,
-        "numberOfSentences": 3835,
-        "numberOfTokens": 108557,
-        "koralQuery": "{"collection": { "@type": "koral:docGroup", 
-           "operands": [ { "@type": "koral:doc", "key": "corpusSigle", 
-           "match": "match:eq", "value": "GOE" }, { "@type": 
-           "koral:doc", "key": "creationDate", "match": "match:geq", 
-           "type": "type:date", "value": "1820" } ], "operation": 
-           "operation:and" }}"
+        "createdBy": "dory"        
     },
     {
         "id": 2,
@@ -59,17 +49,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O'
         "status": "experimental",
         "description": "test vc",
         "requiredAccess": "PUB",
-        "createdBy": "dory",
-        "numberOfDoc": 4,
-        "numberOfParagraphs": 283,
-        "numberOfSentences": 14027,
-        "numberOfTokens": 386440,
-        "koralQuery": "{"collection": { "@type": "koral:docGroup", 
-           "operands": [ { "@type": "koral:doc", "key": "corpusSigle", 
-           "match": "match:eq", "value": "GOE" }, { "@type": 
-           "koral:doc", "key": "creationDate", "match": "match:leq", 
-           "type": "type:date", "value": "1810" } ], "operation": 
-           "operation:and" }}"
+        "createdBy": "dory"        
     },
     {
         "id": 3,
@@ -78,13 +58,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O'
         "status": "experimental",
         "description": "test vc",
         "requiredAccess": "ALL",
-        "createdBy": "system",
-        "numberOfDoc": 11,
-        "numberOfParagraphs": 772,
-        "numberOfSentences": 25074,
-        "numberOfTokens": 665842,
-        "koralQuery": "{"collection":{"@type":"koral:doc","value":"GOE",
-           "match":"match:eq","key":"corpusSigle"}}"
+        "createdBy": "system"
     },
     {
         "id": 4,
@@ -93,13 +67,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O'
         "status": "experimental",
         "description": "test vc",
         "requiredAccess": "ALL",
-        "createdBy": "marlin",
-        "numberOfDoc": 11,
-        "numberOfParagraphs": 772,
-        "numberOfSentences": 25074,
-        "numberOfTokens": 665842,
-        "koralQuery": "{"collection":{"@type":"koral:doc","value":"GOE",
-           "match":"match:eq","key":"corpusSigle"}}"
+        "createdBy": "marlin"
     }
 ]
 </pre>
@@ -123,17 +91,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O'
         "status": "experimental",
         "description": "test vc",
         "requiredAccess": "FREE",
-        "createdBy": "dory",
-        "numberOfDoc": 5,
-        "numberOfParagraphs": 124,
-        "numberOfSentences": 3835,
-        "numberOfTokens": 108557,
-        "koralQuery": "{"collection": { "@type": "koral:docGroup", 
-           "operands": [ { "@type": "koral:doc", "key": "corpusSigle", 
-           "match": "match:eq", "value": "GOE" }, { "@type": 
-           "koral:doc", "key": "creationDate", "match": "match:geq", 
-           "type": "type:date", "value": "1820" } ], "operation": 
-           "operation:and" }}"
+        "createdBy": "dory"
     },
     {
         "id": 2,
@@ -142,17 +100,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O'
         "status": "experimental",
         "description": "test vc",
         "requiredAccess": "PUB",
-        "createdBy": "dory",
-        "numberOfDoc": 4,
-        "numberOfParagraphs": 283,
-        "numberOfSentences": 14027,
-        "numberOfTokens": 386440,
-        "koralQuery": "{"collection": { "@type": "koral:docGroup", 
-           "operands": [ { "@type": "koral:doc", "key": "corpusSigle", 
-           "match": "match:eq", "value": "GOE" }, { "@type": 
-           "koral:doc", "key": "creationDate", "match": "match:leq", 
-           "type": "type:date", "value": "1810" } ], "operation": 
-           "operation:and" }}"
+        "createdBy": "dory"
     }
 ]
 
@@ -176,13 +124,7 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O'
         "status": "experimental",
         "description": "test vc",
         "requiredAccess": "ALL",
-        "createdBy": "system",
-        "numberOfDoc": 11,
-        "numberOfParagraphs": 772,
-        "numberOfSentences": 25074,
-        "numberOfTokens": 665842,
-        "koralQuery": "{"collection":{"@type":"koral:doc","value":"GOE",
-           "match":"match:eq","key":"corpusSigle"}}"
+        "createdBy": "system"
     }
 ]
 </pre>
