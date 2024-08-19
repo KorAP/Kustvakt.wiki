@@ -1,4 +1,4 @@
-### ** WARNING: This service is deprecated starting from version 0.75 and will be completely removed in API v1.1.
+### ** WARNING: This service is deprecated starting from Kustvakt version 0.75 and will be completely removed in API v1.1.
 
 _Invites users as members of a user-group. Only user-group admins and system admins are allowed. If mailing is enabled (see [mail setting](https://github.com/KorAP/Kustvakt/wiki/Mail-Setting#enabling-mail)), email notifications to join the group are sent to the users listed as members. Membership status PENDING is assigned to the invited users._
 
