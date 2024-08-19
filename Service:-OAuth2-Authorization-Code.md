@@ -1,4 +1,4 @@
-### ** WARNING: This service has been updated to use HTTP GET method. HTTP POST method has been deprecated and is only supported for a short period of time. 
+### ** WARNING: This service has been updated to use HTTP GET method. HTTP POST method has been deprecated and will be removed in API v1.1. 
 ### ** Client authentication is no longer required. _client_secret_ has been removed from the parameters.
 
 _redirects the user-agent to the client redirect URI with an authorization code. The authorization code should be exchanged with an access token at the token endpoint._ 
