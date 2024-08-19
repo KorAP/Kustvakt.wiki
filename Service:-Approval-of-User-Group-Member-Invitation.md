@@ -1,4 +1,4 @@
-### ** WARNING: This service is experimental and may change without any notice.
+### ** WARNING: This service is deprecated starting from Kustvakt version 0.75 and will be completely removed in API v1.1.
 
 _Sends a confirmation to join a user group._
 
