@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Returns statistics of a virtual corpus described in KoralQuery. If no KoralQuery is given, returns statistics of the whole corpus index._
+Returns statistics of a virtual corpus described in KoralQuery. If no KoralQuery is given, returns statistics of the whole corpus index.
 
 **Available in:** lite and full version
 
