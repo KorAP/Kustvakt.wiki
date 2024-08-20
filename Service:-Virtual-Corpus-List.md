@@ -1,8 +1,8 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Lists all virtual corpora (VC) available to the authenticated user including PRIVATE VC created by the user, SYSTEM VC defined by system-admins, and PROJECT VC available to user-groups, wherein the user is a member of. The list can be filtered to show only SYSTEM VC or VC owned by the user._
+Lists all virtual corpora (VC) available to the authenticated user including PRIVATE VC created by the user, SYSTEM VC defined by system-admins, and PROJECT VC available to user-groups, wherein the user is a member of. The list can be filtered to show only SYSTEM VC or VC owned by the user.
 
-_This web-service requires OAuth2 access token with scope: vc_info._
+This web-service requires OAuth2 access token with scope: `vc_info`.
 
 **Available in:** full version
 
@@ -15,7 +15,7 @@ _This web-service requires OAuth2 access token with scope: vc_info._
 
 | Name          | Required  | Authentication scheme | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token with scope: vc_info| 
+| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token with scope: `vc_info`| 
 
 **Query Parameter**
 
@@ -61,15 +61,6 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O'
         "description": "test vc",
         "requiredAccess": "ALL",
         "createdBy": "system"
-    },
-    {
-        "id": 4,
-        "name": "published-vc",
-        "type": "published",
-        "status": "experimental",
-        "description": "test vc",
-        "requiredAccess": "ALL",
-        "createdBy": "marlin"
     }
 ]
 </pre>
