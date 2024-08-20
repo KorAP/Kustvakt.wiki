@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Deletes a user-group member. Only the user-group admins of a group are allowed to delete members of that group. Group owner cannot be deleted._
+Deletes a user-group member. Only the user-group admins of a group are allowed to delete members of that group. Group owner cannot be deleted.
 
 **Available in:** full version
 
@@ -31,9 +31,7 @@ _Deletes a user-group member. Only the user-group admins of a group are allowed 
 
 <pre>
 curl -v --request delete
-     -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
-       TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
-       hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
+     -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE' 
      'http://localhost:8089/api/v1.0/group/@marlin-group/~pearl'
 </pre>
 
