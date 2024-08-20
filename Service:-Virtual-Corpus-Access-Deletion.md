@@ -1,6 +1,7 @@
+### ** WARNING: This web-service is DEPRECATED from Kustvakt version 0.75 and will be completely removed from API v1.1.
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_deletes a virtual corpus access. This service is only available to users having virtual corpus admin access for the VC._
+deletes a virtual corpus access. This service is only available to users having virtual corpus admin access for the VC.
 
 **Available in:** full version
 
