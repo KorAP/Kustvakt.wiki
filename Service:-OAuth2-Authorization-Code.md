@@ -41,7 +41,7 @@ Kalamar as the web user interface of KorAP provides the authorization endpoint a
 ```
 curl --verbose 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     'http://localhost:8089/api/oauth2/authorize?response_type=code      &client_id=fCBbQkA2YzIxYmY1Ng==&redirect_uri=http%3A%2F%2Fexample.client.com%2Fredirect
+     'http://localhost:8089/api/oauth2/authorize?response_type=code&client_id=fCBbQkA2YzIxYmY1Ng==&redirect_uri=http%3A%2F%2Fexample.client.com%2Fredirect
       &scope=search&state=8lv2i7stdgp5u1'
 ```
 
