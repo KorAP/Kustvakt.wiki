@@ -77,7 +77,7 @@
 * [Virtual corpus creation and update](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
 * [Virtual corpus deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Deletion)
 * [Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List)
-* [Virtual corpus retrieval](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Retrieval)
+* [Virtual corpus info](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Retrieval)
 * [Virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
 * [Virtual corpus statistics with KoralQuery](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics-with-KoralQuery)
 <!--* [Owner Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Owner-Virtual-Corpus-List)-->
