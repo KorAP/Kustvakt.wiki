@@ -1,6 +1,8 @@
+### ** WARNING: Group member status is DEPRECATED and has been removed starting from Kustvakt version 0.75.
+
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Lists all user-groups in which a user is an active or a pending member. Information about members of a user-group is restricted only to active members with USER_GROUP_ADMIN role._
+Lists all user-groups in which a user is an active or a pending member. Information about members of a user-group is restricted only to active members with USER_GROUP_ADMIN role._
 
 **Available in:** full version
 
@@ -19,9 +21,7 @@ _Lists all user-groups in which a user is an active or a pending member. Informa
 
 **Request with cURL:**
 <pre>
-curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
-       TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
-       hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
+curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOj' 
       http://localhost:8089/api/v1.0/group
 </pre>
 
