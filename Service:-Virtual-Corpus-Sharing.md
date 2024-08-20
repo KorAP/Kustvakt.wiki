@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_allows users to share their virtual corpora (VC) with a group of users. This service is only available for group members with VC-access admin rights._
+allows users to share their virtual corpora (VC) with a group of users. This service is only available for group admins._
 
 **Available in:** full version
 
@@ -33,9 +33,7 @@ Sharing marlin-vc to marlin-group
 
 <pre>
 curl --request POST 
-     -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
-       TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
-       hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
+     -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE' 
      http://localhost:8089/api/v1.0/vc/~marlin/marlin-vc/share/@marlin-group
 </pre>
 
