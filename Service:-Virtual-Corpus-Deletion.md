@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_Deletes a virtual corpus of a user._
+Deletes a virtual corpus of a user.
 
 **Available in:** full version
 
@@ -29,8 +29,6 @@ _Deletes a virtual corpus of a user._
 **Request**
 <pre>
 curl --request DELETE 
-     -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
-       TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
-       hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
+     -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE' 
      http://localhost:8089/api/v1.0/vc/~dory/dory-vc
 </pre>
