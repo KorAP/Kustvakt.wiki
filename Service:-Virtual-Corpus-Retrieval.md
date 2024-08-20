@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-returns a virtual corpus with name ```vc_name``` and created by the given ```vc_creator```.
+returns a virtual corpus with name ```vc_name``` and created by the given ```vc_creator```. This service requires an OAuth2 access token with scope `vc_info`.
 
 **Available in:** full version
 
@@ -33,6 +33,7 @@ curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ='
 </pre>
 
 **Response**
+
 <pre>
    {
         "id": 3,
