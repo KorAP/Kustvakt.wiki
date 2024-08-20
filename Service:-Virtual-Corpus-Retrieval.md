@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_returns a virtual corpus with name ```vc_name``` and created by the given ```vc_creator```._
+returns a virtual corpus with name ```vc_name``` and created by the given ```vc_creator```.
 
 **Available in:** full version
 
@@ -26,14 +26,6 @@ _returns a virtual corpus with name ```vc_name``` and created by the given ```vc
 
 ## Examples
 
-**Request with cURL**
-<pre>
-curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O
-       TAxMzQsInN1YiI6InVzZXJuYW1lIiwiaXNzIjoiaHR0cDpcL1wva29yYXAuaWRzLW1
-       hbm5oZWltLmRlIn0.p4jHIGeVwTpYAPFiWAd0R8Zcazyg7e9_tUGxOyFGUlo' 
-      http://localhost:8089/api/v1.0/vc/~system/system-vc
-</pre>
-
 **Request with Basic authentication (for testing only)**
 <pre>
 curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
@@ -53,8 +45,6 @@ curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ='
         "numberOfDoc": 11,
         "numberOfParagraphs": 772,
         "numberOfSentences": 25074,
-        "numberOfTokens": 665842,
-        "koralQuery": "{"collection":{"@type":"koral:doc","value":
-          "GOE","match":"match:eq","key":"corpusSigle"}}"
+        "numberOfTokens": 665842        
     }
 </pre>
