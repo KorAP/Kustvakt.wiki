@@ -1,9 +1,9 @@
 ### ** WARNING: This service has been updated to use HTTP GET method. HTTP POST method has been deprecated and will be removed in API v1.1. 
 ### ** Client authentication is no longer required. _client_secret_ has been removed from the parameters.
 
-_redirects the user-agent to the client redirect URI with an authorization code. The authorization code should be exchanged with an access token at the token endpoint._ 
+redirects the user-agent to the client redirect URI with an authorization code. The authorization code should be exchanged with an access token at the token endpoint.
 
-_Kalamar as the web user interface of KorAP provides the authorization endpoint and a user authentication interface. This service requires user authentication token in the Authorization header of the request sent by Kalamar._ 
+Kalamar as the web user interface of KorAP provides the authorization endpoint and a user authentication interface. This service requires user authentication token in the Authorization header of the request sent by Kalamar.
 
 
 
@@ -31,7 +31,7 @@ _Kalamar as the web user interface of KorAP provides the authorization endpoint 
 | client_id   | yes       | The client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |  |
 | ~~client_secret~~   | ~~yes, for confidential clients~~ | ~~The client secret obtained on client registration.~~| ~~String~~     |  |
 | redirect_uri   | no, if it has been registered | The callback URI where the authorization code will be sent. It must be identical to the redirect URI registered on client registration. The URI must be encoded by using URL / Percent encoding. | String     |  |
-| scope   | yes      | The requested authorization scopes separated by space. | String     | search match_info |
+| scope   | yes      | The requested authorization scopes separated by space. | String     | search <br/> match_info <br/> vc_info|
 | state   | no, recommended | Any string value encoded in Base64 used to store specific data and/or prevent Cross-Site Request Forgery (CSRF) attacks. It will be returned unmodified and should be verified at the client side. | String     |  |
 
 ## Examples
