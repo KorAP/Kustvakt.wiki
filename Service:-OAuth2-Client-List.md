@@ -1,12 +1,12 @@
+### ** DEPRECATED: _`authorized_only`_ is deprecated and will be removed in the upcoming API v1.1. Please use _`filter_by`_ instead.
+
 ### ** WARNING: This service is experimental and may change without any notice.
 
-_lists all clients registered by a user for client management._ 
+This service returns a list of all user registered or authorized clients. It is not part of the general OAuth2 specification. Only super clients are allowed to use this service for client management, e.g.to facilitate users revoking any suspicious and misused access or refresh tokens. User and super client authentications are required.
 
-_This service is not part of the general OAuth2 specification. Only super clients are allowed to use this service. It requires user and super client authentications._ 
+The client list can be filtered by using the parameter ```filter_by``` with value ```authorized_only``` to show only authorized clients having active refresh tokens (not revoked, not expired), except the requesting super clients. Alternatively, it can show only user-registered (user-owned) clients by setting ```filter_by``` with value ```owned_only```.
 
-_If ```authorized_only``` parameter is set ```true```, lists all authorized clients of a user having active refresh tokens (not revoked, not expired), except the requesting super clients. The list is intended to facilitate users revoking any suspicious and misused access or refresh tokens._
-
-_Some information are only shown for clients registered by the authenticated user, for instance registration info and refresh token expiry setting._
+Some information are only shown for clients registered by the authenticated user, for instance registration info and refresh token expiry setting.
 
 **Available in:** full version
 
@@ -27,18 +27,19 @@ _Some information are only shown for clients registered by the authenticated use
 **Request body** 
 URL-encoded form parameters
 
-| Name        | Required  | Description | Type       | 
-| :---------- | :-------- | :-----------| :--------- | 
+| Name        | Required  | Description | Type       | Value       | 
+| :---------- | :-------- | :-----------| :--------- | :--------- | 
 | super_client_id   | yes       | A super client identifier obtained on [client registration](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Client-Registration).| String     |
 | super_client_secret | yes, for confidential clients | A super client secret obtained on client registration.| String     |
-| authorized_only | no, default:false | Determines if only user-authorized clients should be listed, instead of all user-registered clients | Boolean     |
+| filter_by | no | Filter the list to show user-authorized or user-owned only clients. |String| authorized_only <br/> owned_only| 
+| authorized_only (**DEPRECATED**)| no, default:false | If true, list user-authorized clients only, otherwise list all user-registered (user-owned) clients. | Boolean     |
 
 
 ## Examples
 
 **Request**
 
-List all clients registered by an authenticated user
+List both owned and authorized clients
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
@@ -47,13 +48,24 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
      http://localhost:8089/api/v1.0/oauth2/client/list
 </pre>
 
-List all clients authorized by an authenticated user
+List clients registered and owned by an authenticated user with `filter_by=owned_only`
+<pre>
+curl -H 'Content-Type: application/x-www-form-urlencoded' 
+     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
+     -d 'filter_by=owned_only&super_client_id=fCBbQkA2YzIxYmY1Ng==
+         &super_client_secret=Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADw
+         HhFLNIeOARoF0T47gc4hPXm9fwHV' 
+     http://localhost:8089/api/v1.0/oauth2/client/list
+</pre>
+
+List clients authorized by an authenticated user with `filter_by=authorized_only`
 
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     -d 'authorized_only=true&super_client_id=fCBbQkA2YzIxYmY1Ng==&super_client_secret=
-         Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV' 
+     -d 'filter_by=authorized_only&super_client_id=fCBbQkA2YzIxYmY1Ng==
+     &super_client_secret=Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeO
+     ARoF0T47gc4hPXm9fwHV' 
      http://localhost:8089/api/v1.0/oauth2/client/list
 </pre>
 
