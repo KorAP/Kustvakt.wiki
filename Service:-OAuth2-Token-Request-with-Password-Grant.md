@@ -1,8 +1,8 @@
-_OAuth2 token request with password grant requires username and password for user authentication, therefore it is only allowed for trusted or super clients, e.g. KorAP web-UI Kalamar._
+OAuth2 token request with password grant requires username and password for user authentication, therefore it is allowed **only for trusted or super clients**, e.g. KorAP web-UI Kalamar.
 
-_It is a necessary part in KorAP OAuth2 authorization process as it provides initial user authentication token required in an [authorization request](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code). The authorization request is a per-requisite for [OAuth2 token request with authorization code grant](https://github.com/KorAP/Kustvakt/wiki/Service%3A-OAuth2-Token-Request-with-Authorization-Code-Grant). Thus, OAuth2 token request with authorization code grant depends on that with password grant._
+It is a necessary part in KorAP OAuth2 authorization process as it provides initial user authentication token required in an [authorization request](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code). The authorization request is a per-requisite for [OAuth2 token request with authorization code grant](https://github.com/KorAP/Kustvakt/wiki/Service%3A-OAuth2-Token-Request-with-Authorization-Code-Grant). Thus, OAuth2 token request with authorization code grant depends on that with password grant.
 
-_This service requires client authentication for confidential clients. Client credentials should be included either in Authorization header or in the request body._
+This service requires client authentication for confidential clients. Client credentials should be included either in the authorization header or in the request body.
 
 **Available in:** full version
 
