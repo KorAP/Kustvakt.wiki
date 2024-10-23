@@ -1,4 +1,4 @@
-### ** WARNING: Role addition service and parameter _roleIds_ are DEPRECATED starting from Kustvakt version 0.75 and will be completely removed in API v1.1.
+### ** WARNING: Role addition service and parameters _memberUsername_ and _roleIds_ are DEPRECATED starting from Kustvakt version 0.75 and will be completely removed in API v1.1.
 
 ### ** WARNING: This service is experimental and may change without any notice. 
 
@@ -32,7 +32,8 @@ Adds or deletes roles of active user-group members. Only user-group admins and s
 
 | Name          | Required  | Description         | Type   | 
 | :------------ | :-------- | :------------------ | :----- |
-| memberUsername | yes       | the username of a group member      | String    |
+| member | yes       | the username of a group member      | String    |
+| memberUsername **(DEPRECATED)** | yes       | the username of a group member      | String    |
 | roleId **(DEPRECATED)**      | yes       | role id that should be assign to the member, multiple roles can be assigned by specifying the parameters multiple times       | List<Integer>    |
 | role| yes | member roles to be removed | List<PredefinedRole> see [de.ids_mannheim.korap.constant.PredefinedRole](https://github.com/KorAP/Kustvakt/tree/master/src/main/java/de/ids_mannheim/korap/constant/PredefinedRole.java)|
 
@@ -43,7 +44,7 @@ Adds or deletes roles of active user-group members. Only user-group admins and s
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
-     -d 'memberUsername=nemo&role=GROUP_ADMIN'
+     -d 'member=nemo&role=GROUP_ADMIN'
      http://localhost:8089/api/v1.0/group/@dory-group/role/delete
 </pre>
 
@@ -51,7 +52,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
-     -d 'memberUsername=nemo&roleId=1&roleId=2' 
+     -d 'member=nemo&roleId=1&roleId=2' 
      http://localhost:8089/api/v1.0/group/@dory-group/role/add
 </pre>
 
@@ -59,7 +60,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
-     -d 'memberUsername=nemo&roleId=2'
+     -d 'member=nemo&roleId=2'
      http://localhost:8089/api/v1.0/group/@dory-group/role/delete
 </pre>
 
