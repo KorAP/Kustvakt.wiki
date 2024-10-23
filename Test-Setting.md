@@ -15,7 +15,7 @@ BasicAuthentication is included in the test suite, see the Spring XML [test conf
 		...
 	</util:list>
 
-BasicAuthentication can also be used for testing a Kustvakt.jar. See [### Running Kustvakt jar in the Test Environment](https://github.com/KorAP/Kustvakt/wiki/Test-Setting/_edit#running-kustvakt-jar-with-the-test-environment)
+BasicAuthentication can also be used for testing a Kustvakt.jar. See [Running Kustvakt jar in the Test Environment](https://github.com/KorAP/Kustvakt/wiki/Test-Setting/_edit#running-kustvakt-jar-with-the-test-environment)
 
 
 ### Data folder
