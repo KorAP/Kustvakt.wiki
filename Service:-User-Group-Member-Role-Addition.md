@@ -36,7 +36,7 @@ _Only user-group admins and system admins are allowed to use this service._
 
 | Name          | Required  | Description         | Type   | 
 | :------------ | :-------- | :------------------ | :----- |
-| memberUsername | yes       | the username of a group member      | String    |
+| member | yes       | the username of a group member      | String    |
 
 
 ## Examples
@@ -46,7 +46,7 @@ _Only user-group admins and system admins are allowed to use this service._
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic ZG9yeTpwYXNzd29yZA==' 
-     -d 'memberUsername=nemo' 
+     -d 'member=nemo' 
      http://localhost:8089/api/v1.0/group/@dory-group/role/add/admin
 </pre>
 
