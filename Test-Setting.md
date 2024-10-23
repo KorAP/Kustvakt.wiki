@@ -1,4 +1,4 @@
-### Using BasicAuthentication for Testing
+### BasicAuthentication
 
 BasicAuthentication is an dummy authentication method intended **for testing only**. It uses [HTTP Basic Authentication](https://github.com/KorAP/Kustvakt/wiki/HTTP-Basic-Authentication) protocol.
 
@@ -15,8 +15,23 @@ BasicAuthentication is included in the test suite, see the Spring XML [test conf
 		...
 	</util:list>
 
-BasicAuthentication can also be used for testing a Kustvakt.jar. 
+BasicAuthentication can also be used for testing a Kustvakt.jar. See [### Running Kustvakt jar in the Test Environment](https://github.com/KorAP/Kustvakt/wiki/Test-Setting/_edit#running-kustvakt-jar-with-the-test-environment)
+
+
+### Data folder
+
+For testing a Kustvakt jar with the test environment, all custom configuration files should be located at the data folder:
+
+* Spring XML config: `test-config.xml`
+* Kustvakt config: `kustvakt-test.conf`
+* JDBC config: `test-jdbc.properties`
+* Hibernate config: `test-hibernate.properties`
+
+since these files are not included in the jar.
+
+### Running Kustvakt jar in the Test Environment
 
 ```
-java -jar Kustvakt-*.jar --spring-config basic-config.xml
+java -jar Kustvakt-full-[versionNumber].jar --spring-config data/test-config.xml
 ```
+
