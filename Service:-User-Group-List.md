@@ -2,7 +2,7 @@
 
 ### ** WARNING: This service is experimental and may change without any notice.
 
-Lists all user-groups in which a user is an active or a pending member. Information about members of a user-group is restricted only to active members with USER_GROUP_ADMIN role._
+Lists all user-groups in which the authenticated user is a member. Information about members is restricted only to group admins with _GROUP_ADMIN role._
 
 **Available in:** full version
 
@@ -36,7 +36,9 @@ curl -H 'Authorization: Basic bWFybGluOnBhc3N3b3Jk'
 
 **Response**
 
-Since marlin has member status ```PENDING``` and does not have any role in ```dory group```, members of ```dory group``` are not shown. User in ```userMemberStatus``` and ```userRoles``` refers to the user requesting the service. In this example, they describe marlin's member status and roles in the corresponding user-groups.
+User marlin has send the request to list user-groups. The first group belongs to him so he has the GROUP_ADMIN role and may see the members of the group. The status of the group is active.
+
+In the 2nd group, marlin is not a group admin, so members are not shown.
 
 <pre>
 [
@@ -44,36 +46,34 @@ Since marlin has member status ```PENDING``` and does not have any role in ```do
         "id": 1,
         "name": "marlin group",
         "owner": "marlin",
+        "description" : "This group belongs to marlin."
+        "status": "ACTIVE",
         "members": [
             {
                 "userId": "marlin",
-                "status": "ACTIVE",
                 "roles": [
-                    "USER_GROUP_ADMIN",
-                    "VC_ACCESS_ADMIN"
+                    "GROUP_ADMIN"
+                ],
+                "privileges" : [
+                    "READ_MEMBER",
+                    "WRITE_MEMBER",
+                    "DELETE_MEMBER",
+                    "SHARE_QUERY",
+                    "DELETE_QUERY"
                 ]
             },
             {
                 "userId": "dory",
-                "status": "ACTIVE",
                 "roles": [
-                    "USER_GROUP_ADMIN",
-                    "VC_ACCESS_ADMIN"
+                    "GROUP_ADMIN"
                 ]
             }
-        ],
-        "userMemberStatus": "ACTIVE",
-        "userRoles": [
-            "USER_GROUP_ADMIN",
-            "VC_ACCESS_ADMIN"
         ]
     },
     {
         "id": 2,
         "name": "dory group",
-        "owner": "dory",
-        "userMemberStatus": "PENDING",
-        "userRoles":[]
+        "owner": "dory"        
     }
 ]
 </pre>
