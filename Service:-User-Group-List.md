@@ -38,6 +38,13 @@ curl -H 'Authorization: Basic bWFybGluOnBhc3N3b3Jk'
 
 **Response**
 
+| HTTP Status Code    | Description  | 
+| :-----------------  | :----------- |
+| 200 OK              | successful request |
+| 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in. |
+
+**Example**
+
 User marlin has send the request to list user-groups. The first group belongs to him so he has the GROUP_ADMIN role and may see the members of the group. The status of the group is active.
 
 In the 2nd group, marlin is not a group admin, so members are not shown.
