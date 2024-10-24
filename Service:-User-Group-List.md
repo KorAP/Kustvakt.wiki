@@ -2,7 +2,9 @@
 
 ### ** WARNING: This service is experimental and may change without any notice.
 
-Lists all user-groups in which the authenticated user is a member. Information about members is restricted only to group admins with _GROUP_ADMIN role._
+Lists all user-groups in which the authenticated user is a member. Information about members is restricted only to group admins with _GROUP_ADMIN role. 
+
+To use this service, authorization scope `user_group_info` is required.
 
 **Available in:** full version
 
