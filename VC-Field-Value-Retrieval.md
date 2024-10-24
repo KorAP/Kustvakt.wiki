@@ -32,7 +32,7 @@ _Lists field values of a virtual corpus. This service is restricted for system a
 | :--------- | :-------- | :-----------| :--------- | :-------- |
 | fieldName  | yes       | a field name  | String     | for example: textSigle |
 
-## Examples
+## Request
 
 **Request with cURL**
 <pre>
@@ -47,7 +47,17 @@ curl -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ='
      'http://localhost:8089/api/v1.0/vc/field/~system/named-vc1?fieldName=textSigle'
 </pre>
 
-**Output example:**
+
+## Response
+
+| HTTP Status Code    | Description  | 
+| :-----------------  | :----------- |
+| 200 OK              | successful request |
+| 400 Bad Request     | when fieldName is null |
+| 401 Unauthorized    | when the operation is not permitted, e.g. user is not a system-admin. |
+
+
+**Example:**
 ```
 {
     "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
