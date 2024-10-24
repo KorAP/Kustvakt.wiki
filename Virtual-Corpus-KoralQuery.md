@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-retrieve the KoralQuery of a virtual corpus with name ```vc_name``` created by the given ```vc_creator```. This service requires an OAuth2 access token with scope `vc_info`.
+retrieve the KoralQuery of a virtual corpus with name _vc_name_ created by the given _vc_creator_. This service requires an OAuth2 access token with scope `vc_info`.
 
 **Available in:** full version
 
