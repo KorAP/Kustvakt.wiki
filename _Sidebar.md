@@ -72,14 +72,16 @@
 * [Rejection of member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-Rejection-of-User-Group-Member-Invitation)
 * [Member role management](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Role-Management)
 
-## Virtual corpus services
+## Virtual corpus (VC) services
 
-* [Virtual corpus creation and update](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
-* [Virtual corpus deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Deletion)
-* [Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List)
-* [Virtual corpus info](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Retrieval)
-* [Virtual corpus statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
-* [Virtual corpus statistics with KoralQuery](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics-with-KoralQuery)
+* [VC creation and update](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Creation)
+* [VC deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Deletion)
+* [VC list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List)
+* [VC info](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Retrieval)
+* [VC KoralQuery](https://github.com/KorAP/Kustvakt/wiki/Virtual-Corpus-KoralQuery)
+
+* [VC statistics](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics)
+* [VC statistics with KoralQuery](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics-with-KoralQuery)
 <!--* [Owner Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Owner-Virtual-Corpus-List)-->
 
 ### Virtual corpus access services
