@@ -96,8 +96,8 @@
 * [VC field value retrieval](https://github.com/KorAP/Kustvakt/wiki/VC-Field-Value-Retrieval)
 * [Administrative user group list](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List-(System-Admin))
 * [Administrative user group retrieval](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Retrieval-(System-Admin))
-* [Administrative virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List-(System-Admin))
-* [Load-cache system vc](https://github.com/KorAP/Kustvakt/wiki/Service:-Load-and-Cache-System-VC-(System-Admin))
+* [Administrative VC list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List-(System-Admin))
+* [Load-cache system VC](https://github.com/KorAP/Kustvakt/wiki/Service:-Load-and-Cache-System-VC-(System-Admin))
 
 ## Description services
 
