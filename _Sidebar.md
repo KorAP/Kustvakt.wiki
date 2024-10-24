@@ -93,7 +93,7 @@
 
 * [Cleaning OAuth2 tokens](https://github.com/KorAP/Kustvakt/wiki/Cleaning-Expired-and-Revoked-OAuth2-Tokens)
 * [Closing index reader](https://github.com/KorAP/Kustvakt/wiki/Service:-Closing-Index-Reader)
-* [Retrieving field values](https://github.com/KorAP/Kustvakt/wiki/Field-Value-Retrieval)
+* [VC field value retrieval](https://github.com/KorAP/Kustvakt/wiki/VC-Field-Value-Retrieval)
 * [Administrative user group list](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List-(System-Admin))
 * [Administrative user group retrieval](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Retrieval-(System-Admin))
 * [Administrative virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-List-(System-Admin))
