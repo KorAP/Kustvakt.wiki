@@ -10,6 +10,8 @@ There are four types of VC:
 
 When a PRIVATE or PROJECT VC be made available for public, its type changed to PUBLISHED. This service allows creating and publishing VC simultaneously by setting the type PUBLISHED.
 
+This service requires authorization scope: `create_vc`.
+
 **Available in:** full version
 
 **Method:** PUT
