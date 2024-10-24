@@ -19,9 +19,10 @@ Returns statistics of a virtual corpus defined by a corpus query. If no corpus q
 ## Examples
 
 **Request**
-<pre>
+```
 http://localhost:8089/api/v1.0/statistics?cq=corpusSigle%3DGOE
-</pre>
+```
+
 
 **Response**
 <pre>
