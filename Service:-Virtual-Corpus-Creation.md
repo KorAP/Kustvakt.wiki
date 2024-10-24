@@ -65,8 +65,9 @@ curl --request PUT -H 'Content-Type: application/json'
 | :-----------------  | :----------- |
 | 201 Created         | when creating a new VC |
 | 204 No Content      | when updating an existing VC
-| 400 Bad request     | when the maximum number of VC has been reached, <br /> the corpus query is invalid, or <br /> VC name is invalid|
-| 401 Unauthorized    | when the operation is not permitted, e.g. a user tries to create a SYSTEM VC |
+| 400 Bad request     | when the request entity in JSON is not specified, the maximum number of VC has been reached, <br /> the corpus query is invalid, or <br /> VC name is invalid|
+| 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in, tries to create a SYSTEM VC |
+| 415 Unsupported Media Type | when content-type is not specified |
 
 
 
