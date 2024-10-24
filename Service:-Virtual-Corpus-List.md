@@ -23,16 +23,25 @@ This web-service requires OAuth2 access token with scope: `vc_info`.
 | :------------ | :-------- | :-------------------- | :-------- |
 | filter-by     | no       | Filters the virtual corpus available to the authenticated user. <br> `system` only shows corpora created by system. <br> `own` only shows corpora created by the authenticated user. <br> `empty` (default) shows all corpora available to the authenticated user. | emtpy (default) <br> system <br> own |
 
+## Response Codes
+
+| HTTP Status Code    | Description  | 
+| :-----------------  | :----------- |
+| 200 OK              | successful request |
+| 400 Bad Request     | when fieldName is null |
+| 401 Unauthorized    | when the operation is not permitted, e.g. user is not a system-admin. |
+
+
 ## Examples
 
-**Listing all available virtual corpora for the authenticated user (dory)**
+**Request: Listing all available virtual corpora for the authenticated user (dory)**
+
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O' 
       http://localhost:8089/api/v1.0/vc
 </pre>
 
-
-**Output example**
+**Response example**
 <pre>
 [
     {
@@ -66,14 +75,14 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O'
 </pre>
 
 
-**Filtering list to show owned virtual corpora only**
+**Request: Filtering list to show owned virtual corpora only**
 
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O' 
       http://localhost:8089/api/v1.0/vc?filter-by=own
 </pre>
 
-**Output example**
+**Response example**
 
 <pre>
 [
@@ -99,14 +108,14 @@ curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O'
 
 </pre>
 
-**Filtering list to show system virtual corpora only**
+**Request: Filtering list to show system virtual corpora only**
 
 <pre>
 curl -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTM1MzI3O' 
       http://localhost:8089/api/v1.0/vc?filter-by=system
 </pre>
 
-**Output example**
+**Respone example**
 
 <pre>
 [
