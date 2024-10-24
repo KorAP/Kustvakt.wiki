@@ -24,12 +24,12 @@ KoralQuery defining a virtual corpus.
 ## Examples
 
 **Request**
-<pre>
+```
 curl -H 'Content-Type: application/json'
      -d '{"collection": {"@type": "koral:doc","key": "availability",
         "match": "match:eq","type": "type:regex","value": "CC-BY.*"}}'
      http://localhost:8089/api/v1.0/statistics
-</pre>
+```
 
 **Response**
 <pre>
