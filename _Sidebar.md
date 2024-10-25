@@ -27,7 +27,7 @@
 ## Authentication and Authorization services
 
 * [HTTP Basic Authentication](https://github.com/KorAP/Kustvakt/wiki/HTTP-Basic-Authentication)
-* [OAuth2 authorization scope](https://github.com/KorAP/Kustvakt/wiki/OAuth2-Authorization-Scope)
+* [OAuth2 authorization scopes](https://github.com/KorAP/Kustvakt/wiki/OAuth2-Authorization-Scope)
 * [OAuth2 authorization request](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Authorization-Code)
 * [OAuth2 token request](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token)
 * [OAuth2 token revocation](https://github.com/KorAP/Kustvakt/wiki/Service:-OAuth2-Token-Revocation)
@@ -52,7 +52,7 @@
 
 ## Plugin services
 * [Plugin registration](https://github.com/KorAP/Kustvakt/wiki/Plugin-Registration)
-* [Plugin list (Marketplace)](https://github.com/KorAP/Kustvakt/wiki/Plugin-List)
+* [Plugin list (marketplace)](https://github.com/KorAP/Kustvakt/wiki/Plugin-List)
 * [Plugin installation](https://github.com/KorAP/Kustvakt/wiki/Plugin-Installation)
 * [Plugin uninstallation](https://github.com/KorAP/Kustvakt/wiki/Plugin-uninstallation)
 * [Installed plugin list](https://github.com/KorAP/Kustvakt/wiki/Installed-Plugin-List)
@@ -66,11 +66,13 @@
 * [User group creation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Creation)
 * [User group deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Deletion)
 * [User group list](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-List)
-* [Member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation)
+* [Member role management](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Role-Management)
+<!-- * [Member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation)
 * [Member deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Deletion)
 * [Approval of member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-Approval-of-User-Group-Member-Invitation)
 * [Rejection of member invitation](https://github.com/KorAP/Kustvakt/wiki/Service:-Rejection-of-User-Group-Member-Invitation)
-* [Member role management](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Role-Management)
+-->
+
 
 ## Virtual corpus (VC) services
 
