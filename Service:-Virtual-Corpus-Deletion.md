@@ -37,6 +37,6 @@ curl --request DELETE
 
 | HTTP Status Code    | Description  | 
 | :-----------------  | :----------- |
-| 200 Created         | successful request |
+| 200 OK         | successful request |
 | 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in|
 | 415 Unsupported Media Type | when content-type is not specified or incorrect |
