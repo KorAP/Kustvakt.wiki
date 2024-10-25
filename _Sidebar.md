@@ -87,8 +87,8 @@
 
 * [VC sharing](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Sharing)
 * [VC access deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-Deletion)
-* [VC access list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-List)
-
+<!-- [VC access list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-List)
+-->
 ## Administrative services
 
 * [Cleaning OAuth2 tokens](https://github.com/KorAP/Kustvakt/wiki/Cleaning-Expired-and-Revoked-OAuth2-Tokens)
