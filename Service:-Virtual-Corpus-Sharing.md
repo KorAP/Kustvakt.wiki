@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-allows users to share their virtual corpora (VC) with a group of users. This service is only available for group admins._
+allows users to share their virtual corpora (VC) with a group of users. This service is only available for group admins and requires authorization scope `share_vc`.
 
 **Available in:** full version
 
