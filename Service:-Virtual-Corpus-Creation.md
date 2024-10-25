@@ -49,6 +49,17 @@ A JSON object with the following attributes:
 | isCached      | no        | determine if the VC is to be cached | boolean    | default false           |
 | queryType     | no        | determine if the query is a virtual corpus or query reference. Default: VIRTUAL_CORPUS | String (see [QueryType](https://github.com/KorAP/Kustvakt/blob/master/src/main/java/de/ids_mannheim/korap/constant/QueryType.java) ) | VIRTUAL_CORPUS <br /> QUERY| 
 
+## Response Codes
+
+| HTTP Status Code    | Description  | 
+| :-----------------  | :----------- |
+| 201 Created         | when creating a new VC |
+| 204 No Content      | when updating an existing VC
+| 400 Bad request     | when the request entity in JSON is not specified, the maximum number of VC has been reached, <br /> the corpus query is invalid, or <br /> VC name is invalid|
+| 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in, tries to create a SYSTEM VC |
+| 415 Unsupported Media Type | when content-type is not specified |
+
+
 ## Examples
 
 **Request with [Basic Authentication](https://github.com/KorAP/Kustvakt/wiki/HTTP-Basic-Authentication)  (for testing only)**
@@ -60,16 +71,4 @@ curl --request PUT -H 'Content-Type: application/json'
         since 1820"}' 
      http://localhost:8089/api/v1.0/vc/~username/Goethe-VC
 </pre>
-
-**Response**
-
-| HTTP Status Code    | Description  | 
-| :-----------------  | :----------- |
-| 201 Created         | when creating a new VC |
-| 204 No Content      | when updating an existing VC
-| 400 Bad request     | when the request entity in JSON is not specified, the maximum number of VC has been reached, <br /> the corpus query is invalid, or <br /> VC name is invalid|
-| 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in, tries to create a SYSTEM VC |
-| 415 Unsupported Media Type | when content-type is not specified |
-
-
 
