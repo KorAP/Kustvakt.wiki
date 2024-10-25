@@ -23,6 +23,14 @@ Deletes a user-group. Only group owners and system admins can delete user-groups
 | :----- | :-------- | :-----------| :--------- |
 | group_name   | yes    | the user-group name | String     |
 
+## Response Codes
+
+| HTTP Status Code    | Description  | 
+| :-----------------  | :----------- |
+| 200 OK              | successful request |
+| 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in |
+
+
 ## Examples
 
 **Request**
@@ -32,12 +40,6 @@ curl --request DELETE
      http://localhost:8089/api/v1.0/group/@korap-group
 </pre>
 
-**Response**
-
-| HTTP Status Code    | Description  | 
-| :-----------------  | :----------- |
-| 200 OK              | successful request |
-| 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in. |
 
 
 
