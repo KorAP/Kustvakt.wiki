@@ -36,6 +36,17 @@ A group creator is the group owner and automatically granted with the ```GROUP_A
 | :------- | :-------- | :-------------------- | :-------- |
 | description | no       | description about the group | String |
 
+## Response Codes
+
+| HTTP Status Code    | Description  | 
+| :-----------------  | :----------- |
+| 201 Created         | when creating a new user-group |
+| 204 No Content      | when updating an existing user-group |
+| 400 Bad request     | when group name is invalid |
+| 401 Unauthorized    | when the operation is not permitted because, for instance, user doesn't log in |
+| 415 Unsupported media types | when content-type is not specified or the request method is incorrect | 
+
+
 ## Examples
 
 **Request with cURL**
@@ -56,11 +67,3 @@ curl --request PUT -H 'Content-Type: application/x-www-form-urlencoded'
       http://localhost:8089/api/v1.0/group/@korap-group
 </pre>
 
-**Response**
-
-| HTTP Status Code    | Description  | 
-| :-----------------  | :----------- |
-| 201 Created         | when creating a new user-group |
-| 204 No Content      | when updating an existing user-group |
-| 400 Bad request     | when group name is invalid |
-| 401 Unauthorized    | when the operation is not permitted because, for instance, user doesn't log in. |
