@@ -24,6 +24,15 @@ retrieve the KoralQuery of a virtual corpus with name _vc_name_ created by the g
 | vc_creator     | yes       | username of the vc creator |
 | vc_name        | yes       | a virtual corpus name   |
 
+## Response Codes
+
+| HTTP Status Code    | Description  | 
+| :-----------------  | :----------- |
+| 200 OK              | successful request |
+| 400 Bad Request     | when fieldName is null |
+| 401 Unauthorized    | when the operation is not permitted, e.g. user is not a system-admin. |
+| 415 Unsupported Media Type | when content-type is not specified or incorrect |
+
 ## Examples
 
 **Request with Basic authentication (for testing only)**
@@ -32,14 +41,8 @@ curl -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ='
       http://localhost:8089/api/v1.0/vc/koralQuery/~system/system-vc
 </pre>
 
+
 **Response**
-
-| HTTP Status Code    | Description  | 
-| :-----------------  | :----------- |
-| 200 OK              | successful request |
-| 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in. |
-
-**Example**
 
 ```
 {
