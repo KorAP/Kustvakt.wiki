@@ -83,11 +83,11 @@
 * [VC statistics with KoralQuery](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Statistics-with-KoralQuery)
 <!--* [Owner Virtual corpus list](https://github.com/KorAP/Kustvakt/wiki/Service:-Owner-Virtual-Corpus-List)-->
 
-### VC access services
+### VC sharing services
 
 * [VC sharing](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Sharing)
-* [VC access deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-Deletion)
-<!-- [VC access list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-List)
+<!-- * [VC access deletion](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-Deletion)
+[VC access list](https://github.com/KorAP/Kustvakt/wiki/Service:-Virtual-Corpus-Access-List)
 -->
 ## Administrative services
 
