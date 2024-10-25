@@ -1,6 +1,6 @@
 ### ** WARNING: This service is experimental and may change without any notice.
 
-Deletes a virtual corpus of a user.
+Deletes a virtual corpus of a user. This service requires authorization scope: `delete_vc`.
 
 **Available in:** full version
 
@@ -32,3 +32,11 @@ curl --request DELETE
      -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE' 
      http://localhost:8089/api/v1.0/vc/~dory/dory-vc
 </pre>
+
+## Response
+
+| HTTP Status Code    | Description  | 
+| :-----------------  | :----------- |
+| 200 Created         | successful request |
+| 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in|
+| 415 Unsupported Media Type | when content-type is not specified or incorrect |
