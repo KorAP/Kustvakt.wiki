@@ -30,7 +30,7 @@ This web-service requires OAuth2 access token with scope: `vc_info`.
 | 200 OK              | successful request |
 | 400 Bad Request     | when fieldName is null |
 | 401 Unauthorized    | when the operation is not permitted, e.g. user is not a system-admin. |
-
+| 415 Unsupported Media Type | when content-type is not specified or incorrect |
 
 ## Examples
 
