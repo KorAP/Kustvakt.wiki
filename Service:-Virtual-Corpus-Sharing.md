@@ -45,7 +45,7 @@ curl --request POST
      http://localhost:8089/api/v1.0/vc/~marlin/marlin-vc/share/@marlin-group
 </pre>
 
-** Response **
+### Response
 
 | HTTP Status Code    | Description  | 
 | :-----------------  | :----------- |
