@@ -24,6 +24,14 @@ Deletes a virtual corpus of a user. This service requires authorization scope: `
 | vc_creator   | yes     | the username of the virtual corpus creator, must be the same as the authenticated user| String     |
 | vc_name   | yes     | the name of the virtual corpus| String     |
 
+## Response Codes
+
+| HTTP Status Code    | Description  | 
+| :-----------------  | :----------- |
+| 200 OK         | successful request |
+| 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in|
+| 415 Unsupported Media Type | when content-type is not specified or incorrect |
+
 ## Examples
 
 **Request**
@@ -33,10 +41,3 @@ curl --request DELETE
      http://localhost:8089/api/v1.0/vc/~dory/dory-vc
 </pre>
 
-## Response
-
-| HTTP Status Code    | Description  | 
-| :-----------------  | :----------- |
-| 200 OK         | successful request |
-| 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in|
-| 415 Unsupported Media Type | when content-type is not specified or incorrect |
