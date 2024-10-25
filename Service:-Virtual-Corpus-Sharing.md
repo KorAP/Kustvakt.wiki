@@ -44,3 +44,12 @@ curl --request POST
      -H 'Authorization: Basic bWFybGluOnBhc3N3b3Jk' 
      http://localhost:8089/api/v1.0/vc/~marlin/marlin-vc/share/@marlin-group
 </pre>
+
+** Response **
+
+| HTTP Status Code    | Description  | 
+| :-----------------  | :----------- |
+| 200 OK              | successful request |
+| 400 Bad Request     | when fieldName is null |
+| 415 Unsupported Media Type | when the request method (e.g. GET) is incorrect. |
+| 401 Unauthorized    | when the operation is not permitted, e.g. user doesn't log in. |
