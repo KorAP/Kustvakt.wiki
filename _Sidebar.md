@@ -2,16 +2,18 @@
 
 * [Setting LDAP](https://github.com/KorAP/Kustvakt/wiki/LDAP-Setting)
 * [Setting initial super client](https://github.com/KorAP/Kustvakt/wiki/Setting-Initial-Super-Client-for-User-Authentication)
+* [Setting a custom environment](https://github.com/KorAP/Kustvakt/wiki/Setting-a-Custom-Environment)
 * [Disabling query rewrites](https://github.com/KorAP/Kustvakt/wiki/Disabling-Query-Rewrites)
-* [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
+<!-- * [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
 * [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
+-->
 
 ## Developer Setting
 
 * [Importing Kustvakt to Eclipse](https://github.com/KorAP/Kustvakt/wiki/Cloning-Kustvakt-and-Importing-Sub-projects-to-Eclipse)
 * [Installing Lombok](https://github.com/KorAP/Kustvakt/wiki/Installing-Lombok)
 * [Setting annotation processors](https://github.com/KorAP/Kustvakt/wiki/Setting-Annotation-Processors)
-* [Setting test environment](https://github.com/KorAP/Kustvakt/wiki/Test-Setting)
+* [Setting a test environment](https://github.com/KorAP/Kustvakt/wiki/Test-Setting)
 
 ## Search services
 
