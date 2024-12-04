@@ -1,4 +1,6 @@
-Kustvakt full version includes some query rewrites that may not be relevant for systems other than KorAP. The query rewrites can be disabled in the spring configuration file, which is located at: /Kustvakt-full/src/main/resources/default-config.xml
+Kustvakt full version includes some query rewrites that may not be relevant for systems other than KorAP. The query rewrites can be disabled in the spring configuration file.
+
+Copy `/src/main/resources/default-config.xml` to the data folder.
 
 Go to the lines populating the query rewrites as shown below.
 
