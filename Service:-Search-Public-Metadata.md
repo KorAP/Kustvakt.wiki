@@ -1,6 +1,6 @@
-_Returns only public metadata of the query results (without actual text of the matches)._
+_Returns only public metadata of the query results (without actual text of the matches). It allows searching on all corpora with all access, but only the metadata are returned._
 
-_This service is integrated within the [Search](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET) service and can be used by setting `access-rewrite-disabled=true`._
+_This service is integrated within the [Search](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-GET) service and can be used by setting `access-rewrite-disabled=true`. The parameters `show-snippets` and `show-tokens` are automatically set to `false`._
 
 ### ** WARNING: **
 
