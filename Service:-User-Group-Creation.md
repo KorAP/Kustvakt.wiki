@@ -1,7 +1,7 @@
 ### ** WARNING: Member invitation and VC access are DEPRECATED from Kustvakt version 0.75 and will be completely removed in API v1.1.
 ### ** WARNING: This service is experimental and may change without any notice.
 
-Creates a user group with the group creator (the authenticated user) as the only member, or updates the user-group if it exists. Other members can be invited to the group by using the [group-member invitation API](https://github.com/KorAP/Kustvakt/wiki/Service:-User-Group-Member-Invitation). In the service URL, ```groupName``` is marked with @ as a prefix. If the specified user-group exists, the service returns HTTP status 204 No Content, otherwise 201 Created.
+Creates a user group with the group creator (the authenticated user) as the only member, or updates the user-group if it exists. In the service URL, ```groupName``` is marked with @ as a prefix. If the specified user-group exists, the service returns HTTP status 204 No Content, otherwise 201 Created.
 
 A group creator is the group owner and automatically granted with the ```GROUP_ADMIN``` role. Group admins have privileges to manage group members and virtual corpora, such as listing members, grant the admin role to a member, and sharing a virtual corpus to the group.
 
