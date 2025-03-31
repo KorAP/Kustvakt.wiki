@@ -4,6 +4,8 @@
 * [Setting initial super client](https://github.com/KorAP/Kustvakt/wiki/Setting-Initial-Super-Client-for-User-Authentication)
 * [Setting a custom environment](https://github.com/KorAP/Kustvakt/wiki/Setting-a-Custom-Environment)
 * [Disabling query rewrites](https://github.com/KorAP/Kustvakt/wiki/Disabling-Query-Rewrites)
+* [Named virtual corpora](https://github.com/KorAP/Kustvakt/wiki/Named-Virtual-Corpora)
+
 <!-- * [Changing database](https://github.com/KorAP/Kustvakt/wiki/Changing-Database)
 * [Mail settings](https://github.com/KorAP/Kustvakt/wiki/Mail-Settings)
 -->
