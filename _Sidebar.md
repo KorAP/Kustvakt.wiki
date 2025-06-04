@@ -3,6 +3,7 @@
 * [Setting LDAP](https://github.com/KorAP/Kustvakt/wiki/LDAP-Setting)
 * [Setting initial super client](https://github.com/KorAP/Kustvakt/wiki/Setting-Initial-Super-Client-for-User-Authentication)
 * [Setting a custom environment](https://github.com/KorAP/Kustvakt/wiki/Setting-a-Custom-Environment)
+* [Setting resources for CLARIN FCS](https://github.com/KorAP/Kustvakt/wiki/Setting-FCS-Resources)
 * [Disabling query rewrites](https://github.com/KorAP/Kustvakt/wiki/Disabling-Query-Rewrites)
 * [Named virtual corpora](https://github.com/KorAP/Kustvakt/wiki/Named-Virtual-Corpora)
 
