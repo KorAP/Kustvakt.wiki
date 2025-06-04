@@ -6,7 +6,7 @@ Resources and virtual corpora (VC) provided for CLARIN Federated Content Search 
 
 | Property          | Required  | Description | Example     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| id | yes       | The resource or VC identifier that will be stored in the query database table. It is used as a reference to a VC, for instance when searching on a specific VC. | WPD17 | 
+| id | yes       | The resource or VC identifier _must_ contain at least 3 characters. It will be stored in the query database table and is used as a reference to a VC, for instance when searching on a specific VC.  | WPD17 | 
 | pid  | yes       | Ideally the persistent identifier link of a resource stored in a repository. It is required to describe a resource or a match in FCS. | http://hdl.handle.net/10932/00-03B6-558F-4E10-6201-1 |
 | de_title | no       |  The resource or VC name in German. |Deutsche Wikipedia Artikel 2017  | 
 | en_title | yes       | The resource or VC name in English. | German Wikipedia Articles 2017 | 
