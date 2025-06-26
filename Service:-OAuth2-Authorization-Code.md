@@ -18,7 +18,7 @@ Kalamar as the web user interface of KorAP provides the authorization endpoint a
 
 | Name          | Required  | Description           | Value     |
 | :------------ | :-------- | :-------------------- | :-------- |
-| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token | 
+| Authorization | yes       | HTTP authentication with scheme: Bearer | OAuth2 access token of a user | 
 | ~~Content-Type~~  | ~~yes~~       | ~~content type of the input data~~ | ~~application/x-www-form-urlencoded~~|
 
 <br />
@@ -38,14 +38,18 @@ Kalamar as the web user interface of KorAP provides the authorization endpoint a
 
 **Request**
 
+Request example including a ``redirect_uri``.
+
 ```
 curl --verbose 
-     -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
-     'http://localhost:8089/api/oauth2/authorize?response_type=code&client_id=fCBbQkA2YzIxYmY1Ng==&redirect_uri=http%3A%2F%2Fexample.client.com%2Fredirect
+     -H 'Authorization: Bearer 4dcf8784ccfd26fac9bdb82778fe60e2' 
+     'http://localhost:8089/api/v1.0/oauth2/authorize?response_type=code&client_id=fCBbQkA2YzIxYmY1Ng==&redirect_uri=http%3A%2F%2Fexample.client.com%2Fredirect
       &scope=search&state=8lv2i7stdgp5u1'
 ```
 
 **Response**
+
+A response example returning a redirect URL with an authorization code.
 
 ```
 < HTTP/1.1 307 Temporary Redirect
