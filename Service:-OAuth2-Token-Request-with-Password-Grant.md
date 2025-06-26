@@ -61,7 +61,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
          &client_id=dRJnpFH6RHTr6L7bNhrn7F
          &username=dory&password=dorypass
          &scope=search match_info' 
-     http://localhost:8089/api/oauth2/token
+     http://localhost:8089/api/v1.0/oauth2/token
 ```
 
 **Passwort grant with client credentials in the request body**
@@ -73,7 +73,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded'
          &client_secret=_IGaQqvUUrPTzRKJvqPYnA&redirect_uri=http://example.client.com/redirect
          &username=dory&password=dorypass
          &scope=search match_info'
-     http://localhost:8089/api/oauth2/token
+     http://localhost:8089/api/v1.0/oauth2/token
 ```
 
 **Response**
