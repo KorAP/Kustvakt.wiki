@@ -39,13 +39,13 @@ URL-encoded form parameters
 
 **Request**
 
-List both owned and authorized clients
+List both owned and authorized clients (v1.1)
 <pre>
 curl -H 'Content-Type: application/x-www-form-urlencoded' 
      -H 'Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=' 
      -d 'super_client_id=fCBbQkA2YzIxYmY1Ng==&super_client_secret=
          Z0yTxWfoVPT3APmkU8mQoc7lyA9LvUmJQADwHhFLNIeOARoF0T47gc4hPXm9fwHV' 
-     http://localhost:8089/api/v1.0/oauth2/client/list
+     http://localhost:8089/api/v1.1/oauth2/client/list
 </pre>
 
 List clients registered and owned by an authenticated user with `filter_by=owned_only`
