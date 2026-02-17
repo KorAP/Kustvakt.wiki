@@ -22,19 +22,19 @@ _This service can be used to retrieve public metadata of the query results only.
 | Name   | Required  | Description | Type       | Value     |
 | :----- | :-------- | :-----------| :--------- | :-------- |
 | q      | yes       | search query| String     | depends on ql |
-| ql     | yes       | query language| String   | poliqarp, cosmas2, annis, cql, fcsql |
-| v      | no        | query language version number| String     |1.1 or 1.2, default: 1.2 (only applicable for CQL) |
-| context| no        | result context| String     | sentence <br/> paragraph <br/> [number]-[type],[number]-[type] <br/>    where type can be _token_ or _char_, and number defines the number of occurrences in left context (left of the comma) and right context (right of the comma), e.g. 3-token,3-token|
+| ql     | yes       | query language| String   | `poliqarp`, `cosmas2`, `annis`, `cql`, `fcsql` |
+| v      | no        | query language version number| String     |`1.1` or `1.2`, default: 1.2 (only applicable for CQL) |
+| context| no        | result context| String     | `sentence` <br/> `paragraph` <br/> `[number]-[type],[number]-[type]` <br/>    where type can be _token_ or _char_, and number defines the number of occurrences in left context (left of the comma) and right context (right of the comma), e.g. 3-token,3-token|
 | count  | no       | page length| Integer     | e.g. 25, 50, 100 |
 | offset | no       | startindex parameter for paging| Integer     | default: 0 |
 | page   | no       | startPage parameter for paging (if together with startIndex, startIndex will be used)| Integer     | default: 1 |
 | cq     | no       | corpus query defining a collection of texts in which the search should be done| String     | e.g. corpusSigle=GOE & creationDate since 1820|
 | cutoff | no       | true to limit search results to one page only, false otherwise| Boolean    | default: false |
-| fields | no      | only the specified metadata fields names are to be included in the results | String | multiple fields are separated by comma e.g author,textClass |
+| fields | no      | only the specified metadata fields names are to be included in the results | String | `@all` returns all fields <br/> multiple fields are separated by comma e.g author,textClass |
 | access-rewrite-disabled | no | determine if access rewrite should be disabled. If set true, searching within copyrighted data for unauthenticated users is allowed, but only the public metadata of the results (without text snippets) are included in the response. | boolean     | default = false |
 | show-tokens | no       | determine if the match snippets should be shown as tokens in the results | boolean     | default: false |
 | show-snippet | no       | determine if the match snippets should be shown | boolean     | default: true |
-| engine | no       | determine which search engine should be used. See [Search via Network Endpoint](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-via-Network-Endpoint). Network is currently not available. | String     | lucene (default), network |
+| engine | no       | determine which search engine should be used. See [Search via Network Endpoint](https://github.com/KorAP/Kustvakt/wiki/Service:-Search-via-Network-Endpoint). Network is currently not available. | String     | `lucene` (default), `network` |
 
 ## Examples
 
