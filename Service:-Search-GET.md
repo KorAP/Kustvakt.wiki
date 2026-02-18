@@ -59,101 +59,193 @@ curl -H 'Authorization: Bearer 9zJGaHfIY.aNesHjol36R4a2lsBp7KDnlaro'
 
 **Response**
 
-<pre>
+```
 {
-    "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
-    "meta": {
-        "count": 25,
-        "startIndex": 0,
-        "timeout": 10000,
-        "context": {
-            "left": [
-                "token",
-                6
-            ],
-            "right": [
-                "token",
-                6
-            ]
-        },
-        "fields": [
-            "textSigle",
-            "author",
-            "docSigle",
-            "availability",
-            "title",
-            "pubDate",
-            "UID",
-            "corpusID",
-            "textClass",
-            "subTitle",
-            "layerInfos",
-            "ID",
-            "pubPlace",
-            "corpusSigle"
-        ],
-        "version": "0.58.3",
-        "benchmark": "76.44206299999999 ms",
-        "totalResults": 29,
-        "serialQuery": "tokens:s:Wasser",
-        "itemsPerPage": 25
+  "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
+  "meta": {
+    "count": 25,
+    "startIndex": 0,
+    "timeout": 10000,
+    "context": {
+      "left": [
+        "token",
+        6
+      ],
+      "right": [
+        "token",
+        6
+      ]
     },
-    "query": {
-        "@type": "koral:token",
-        "wrap": {
-            "@type": "koral:term",
-            "match": "match:eq",
-            "layer": "orth",
-            "key": "Wasser",
-            "foundry": "opennlp",
-            "rewrites": [{
-                "@type": "koral:rewrite",
-                "src": "Kustvakt",
-                "operation": "operation:injection",
-                "scope": "foundry"
-            }]
-        }
-    },
-    "collection": {
-        "@type": "koral:doc",
-        "match": "match:eq",
-        "type": "type:regex",
-        "value": "CC-BY.*",
-        "key": "availability",
-        "rewrites": [{
-            "@type": "koral:rewrite",
-            "src": "Kustvakt",
-            "operation": "operation:insertion",
-            "scope": "availability(FREE)"
-        }]
-    },
-    "matches": [
+    "fields": [
+      "ID",
+      "UID",
+      "textSigle",
+      "corpusID",
+      "author",
+      "title",
+      "subTitle",
+      "textClass",
+      "pubPlace",
+      "pubDate",
+      "availability",
+      "layerInfos",
+      "docSigle",
+      "corpusSigle"
+    ],
+    "version": "0.64.5",
+    "benchmark": "1.073475922 s",
+    "totalResources": 136830,
+    "totalResults": 264435,
+    "serialQuery": "SpanMultiTermQueryWrapper(tokens:/s:Wasser/)",
+    "itemsPerPage": 25
+  },
+  "query": {
+    "@type": "koral:token",
+    "wrap": {
+      "@type": "koral:term",
+      "match": "match:eq",
+      "type": "type:regex",
+      "layer": "orth",
+      "key": "Wasser",
+      "foundry": "opennlp",
+      "rewrites": [
         {
-            "field": "tokens",
-            "pubPlace": "München",
-            "textSigle": "GOE/AGA/01784",
-            "docSigle": "GOE/AGA",
-            "corpusSigle": "GOE",
-            "title": "Belagerung von Mainz",
-            "author": "Goethe, Johann Wolfgang von",
-            "availability": "CC-BY-SA",
-            "layerInfos": "corenlp/c=spans corenlp/p=tokens corenlp/s=spans 
-              dereko/s=spans malt/d=rels marmot/m=tokens marmot/p=tokens 
-              opennlp/p=tokens opennlp/s=spans tt/l=tokens tt/p=tokens",
-            "startMore": true,
-            "endMore": true,
-            "license": "CC-BY-SA",
-            "snippet": "&lt;span class=\"context-left\">&lt;span class=\"more\">
-              &lt;\/span>feuerte unausgesetzt in Prellschüssen auf dem &lt;\/span>
-              &lt;span class=\"match\">&lt;mark>Wasser&lt;\/mark>&lt;\/span>&lt;span class=
-              \"context-right\">; für mich ein ganz neues Schauspiel&lt;span 
-              class=\"more\">&lt;\/span>&lt;\/span>",
-            "matchID": "match-GOE/AGA/01784-p3819-3820",
-            "pubDate": "1982",
-            "UID": 0
+          "@type": "koral:rewrite",
+          "src": "Kustvakt",
+          "editor": "Kustvakt",
+          "operation": "operation:injection",
+          "scope": "foundry",
+          "_comment": "Default foundry has been added."
+        }
+      ]
+    }
+  },
+  "collection": {
+    "@type": "koral:doc",
+    "match": "match:eq",
+    "type": "type:regex",
+    "value": "CC.*",
+    "key": "availability",
+    "rewrites": [
+      {
+        "@type": "koral:rewrite",
+        "src": "Kustvakt",
+        "editor": "Kustvakt",
+        "operation": "operation:injection",
+        "_comment": "Free corpus access policy has been added."
+      }
+    ]
+  },
+  "matches": [
+    {
+      "@context": "http://korap.ids-mannheim.de/ns/KoralQuery/v0.3/context.jsonld",
+      "meta": {},
+      "hasSnippet": true,
+      "hasTokens": false,
+      "matchID": "match-WUD17/D96/99578-p1829-1830x_3Ele4W8k68ffVSDzGB1K-MGTBhZUdCdBNPWdiqk6x9M",
+      "context": {
+        "left": [
+          "token",
+          6
+        ],
+        "right": [
+          "token",
+          6
+        ]
+      },
+      "snippet": "<span class=\"context-left\"><span class=\"more\"></span>Handelshafen bildet ein Kopfbau, der im </span><span class=\"match\"><mark>Wasser</mark></span><span class=\"context-right\"> steht. Er bildet einen markanten Abschluss<span class=\"more\"></span></span>",
+      "fields": [
+        {
+          "@type": "koral:field",
+          "key": "ID"
         },
+        {
+          "@type": "koral:field",
+          "key": "textSigle",
+          "type": "type:string",
+          "value": "WUD17/D96/99578"
+        },
+        {
+          "@type": "koral:field",
+          "key": "corpusID"
+        },
+        {
+          "@type": "koral:field",
+          "key": "author",
+          "type": "type:text",
+          "value": "Dr. Karl-Heinz Hochhaus, u.a."
+        },
+        {
+          "@type": "koral:field",
+          "key": "title",
+          "type": "type:text",
+          "value": "Benutzer Diskussion:Dr. Karl-Heinz Hochhaus/Archiv"
+        },
+        {
+          "@type": "koral:field",
+          "key": "subTitle"
+        },
+        {
+          "@type": "koral:field",
+          "key": "textClass",
+          "type": "type:keywords",
+          "value": [
+            "staat-gesellschaft",
+            "biographien-interviews"
+          ]
+        },
+        {
+          "@type": "koral:field",
+          "key": "pubPlace",
+          "type": "type:string",
+          "value": "URL:http://de.wikipedia.org"
+        },
+        {
+          "@type": "koral:field",
+          "key": "pubDate",
+          "type": "type:date",
+          "value": "2017-07-01"
+        },
+        {
+          "@type": "koral:field",
+          "key": "availability",
+          "type": "type:string",
+          "value": "CC-BY-SA"
+        },
+        {
+          "@type": "koral:field",
+          "key": "layerInfos",
+          "type": "type:store",
+          "value": "corenlp/c=spans corenlp/p=tokens corenlp/s=spans dereko/s=spans malt/d=rels marmot/m=tokens marmot/p=tokens opennlp/p=tokens opennlp/s=spans tt/l=tokens tt/p=tokens"
+        },
+        {
+          "@type": "koral:field",
+          "key": "docSigle",
+          "type": "type:string",
+          "value": "WUD17/D96"
+        },
+        {
+          "@type": "koral:field",
+          "key": "corpusSigle",
+          "type": "type:string",
+          "value": "WUD17"
+        }
+      ],
+      "textSigle": "WUD17/D96/99578",
+      "author": "Dr. Karl-Heinz Hochhaus, u.a.",
+      "title": "Benutzer Diskussion:Dr. Karl-Heinz Hochhaus/Archiv",
+      "textClass": "staat-gesellschaft biographien-interviews",
+      "pubPlace": "URL:http://de.wikipedia.org",
+      "pubDate": "2017-07-01",
+      "availability": "CC-BY-SA",
+      "layerInfos": "corenlp/c=spans corenlp/p=tokens corenlp/s=spans dereko/s=spans malt/d=rels marmot/m=tokens marmot/p=tokens opennlp/p=tokens opennlp/s=spans tt/l=tokens tt/p=tokens",
+      "docSigle": "WUD17/D96",
+      "corpusSigle": "WUD17"
+    },
         ... 
     ]
 }
+
+```
 
  
