@@ -4,7 +4,7 @@ _Returns a JSON-LD query serialization of the given search query. The JSON-LD se
 
 **Method:** GET
 
-**Service URL:** _root/query_
+**Service URL:** _root/serialize_
 
 ## Parameters
 **Query Parameters**
